@@ -1,9 +1,34 @@
 # Fantasy City Builder
-## Game design document • Foundations • v0.2
+## Game design document • Full design draft • v0.2
 
-December 18, 2026 | Working draft for design review | Companion to the v0.1 requirements outline
+**Review 45 • Full game design draft** | December 18, 2026
 
-**Review status** • Six foundations confirmed on December 18, 2026. Chapter 1, Game Vision, is complete at the vision level. Chapter 2, World Structure, is in discussion. Chapters 3 through 6 await detailed review. “From the brief” records the original direction. Specific mechanics, examples, tests and prototype scope remain proposals unless marked confirmed.
+**The game in one sentence.** Draw a road, decide who can build beside it and follow the lives, goods and memories that turn a founding camp into a civilization.
+
+**Decision status.** The six foundations, Chapters 1 and 2 and RC01 through RC04 contain the player's approved direction. The remainder is the recommended design developed under the instruction to proceed with the full GDD. Earlier explicit approvals still apply wherever those systems recur. Examples, numerical values, content lists and playtest targets illustrate the design. They remain adjustable. Earlier questions identify where a choice originated. Later chapters supply the working answer unless an issue is explicitly reserved for testing.
+
+### Reading guide
+
+| Chapter | Where to start |
+| --- | --- |
+| 1. Game vision | Player authority, progression, magic, danger, settings and the first hour |
+| 2. World structure | World generation, physical layers, time, property, exploration, history and editors |
+| 3. Road construction | Master planning, paths, Lantern Street, customs, engineering and maintenance |
+| 4. Zoning | Community rules, mixed buildings, land use and eligibility |
+| 5. Automatic development | Why a developer builds, waits, expands or closes |
+| 6. Population simulation | Daily routines, careers, families, migration and ancestry |
+| 7. Production, commerce and public finance | Supply chains, enterprise transfers, taxes and recovery |
+| 8. Logistics, travel and international trade | Cargo, transfers, vehicles and customs |
+| 9. Public services, utilities and magic | Coverage, capacity, mana and emergencies |
+| 10. Government, diplomacy and cultural life | Governors, agreements, succession and festivals |
+| 11. Knowledge, adventure and defense | Research, parties, modular castles and optional conflict |
+| 12. History, scenarios and creator tools | Archives, books, time-lapses, visual events and shared worlds |
+| 13. Player interface, art and sound | Navigation, accessibility, visual language and audio |
+| 14. Delivery scope, balance and validation | Playable milestones, trial values, scale and risks |
+
+**Core loop.** Notice a need, inspect who is affected, plan a change, compare cost and impact, authorize work and watch citizens respond. A vacant shop can lead to a missing flour shipment, a blocked gate or an unaffordable lease. The next decision follows the evidence. Optional stories grow from those same decisions.
+
+**Three ways to read this document.** For the opening experience, read GV05 and 14.2. For a complete commercial journey, read RC03, RC04 and Chapters 7–8. For a centuries-long story, read WS12, PPL16 and Chapters 10–12.
 
 ### Confirmed foundations
 
@@ -61,7 +86,7 @@ Citizens choose where to live, where to work and whether to start a business. Th
 
 **Proposed checks.** Buy a working forge, run it at a loss to maintain tool supplies, then sell it to a citizen. Verify that each transfer changes ownership and records payment once. Future income and expenses follow the new owner. Favorite the smith and their family separately. After a job change, both favorites should still lead to the correct people.
 
-**Open details for later chapters.** Decide which businesses qualify for transfer, how prices and offers work, what happens to employees and contracts, and which family events merit optional notifications.
+**Original design question • See 7.3 and Chapter 6 for the working direction.** Decide which businesses qualify for transfer, how prices and offers work, what happens to employees and contracts, and which family events merit optional notifications.
 
 ### Examples of player and simulation decisions | Proposed
 
@@ -92,7 +117,7 @@ Civilizations progress through a combination of population milestones, research,
 
 **Proposed checks.** Compare two identical towns over the same season. Leave one undirected and prioritize agriculture in the other. Both should gain knowledge in fields their citizens practice. With capacity for directed study, the second should make more progress in agriculture. Switching priorities should preserve accumulated knowledge.
 
-**Open for detailed design.** Decide how priorities allocate effort, how many can be active, how institutions contribute and which unlocks require multiple conditions. Population figures, prestige thresholds, technology costs and unlock examples remain illustrative.
+**Original design question • See 11.1 for the working direction.** Decide how priorities allocate effort, how many can be active, how institutions contribute and which unlocks require multiple conditions. Population figures, prestige thresholds, technology costs and unlock examples remain illustrative.
 
 ### GV02.2 • Goals and measures of success | Confirmed
 
@@ -130,7 +155,7 @@ Players can select a separate mode with predefined starting conditions and expli
 
 **Example for review.** Inherit a river town after a flood. Restore a freight crossing and maintain reliable food deliveries to both banks for one full season. The objective panel shows which bank is short of food and how long service has been maintained.
 
-**Open details.** Decide how titles can be lost, how chronicle entries are selected, and whether players can continue a completed scenario as an open-ended city.
+**Original design question • See 12.1 and 12.2 for the working direction.** Decide how titles can be lost, how chronicle entries are selected, and whether players can continue a completed scenario as an open-ended city.
 
 ### GV03.1 • Everyday magic | Confirmed
 
@@ -150,7 +175,7 @@ A town uses a well in the valley and a mana-powered pump uphill. At dusk, enchan
 - The utility view distinguishes insufficient generation, depleted storage and a local distribution bottleneck.
 - A citizen’s profile distinguishes natural aptitude from acquired skill. Following a favorite citizen reveals how training and practical work affected their development.
 
-**Open details.** Decide which activities draw from public mana, how individual spellcasting works, how schools of magic differ, and how players discover promising students. Specific technologies and balancing values remain proposals.
+**Original design question • See 9.2 and 11.1 for the working direction.** Decide which activities draw from public mana, how individual spellcasting works, how schools of magic differ, and how players discover promising students. Specific technologies and balancing values remain proposals.
 
 ### GV03.2 • Adventure and danger | Confirmed
 
@@ -173,7 +198,7 @@ A player following a favorite party can watch its members cross the city, travel
 2. Return to the city during a fight. When the player checks again, elapsed simulation time is reflected in the party’s location, injuries and progress. Switching views never restarts a fight or grants combat commands.
 3. Follow a party that loses a member. The player can see the remaining resurrection window, cost and any missing requirements. If the window expires, the death remains part of the adventurer’s history.
 
-**Open details.** Decide camera controls, visibility of unexplored rooms, combat alerts, time controls while watching, and whether resurrection requires recovering the body.
+**Original design question • See 11.2 for the working direction.** Decide camera controls, visibility of unexplored rooms, combat alerts, time controls while watching, and whether resurrection requires recovering the body.
 
 #### GV03.2b • Dungeons and exploration | Confirmed
 
@@ -237,7 +262,7 @@ A player following a favorite party can watch its members cross the city, travel
 
 **Proposed review scenario.** During an evacuation, residents cross the drawbridge while supply wagons approach the same gate. The player orders the garrison to hold the crossing and opens a side entrance for deliveries. Commanders deploy their soldiers. Compare both layouts by watching the queue, time to shelter and remaining supplies. A player should be able to identify which design decision made a difference.
 
-**Open for the construction chapter.** Choose how much control players have over rooms, floors, stairs and interiors, whether they can tour the completed castle as their ruler, and whether reusable plans help beginners get started.
+**Original design question • See 11.3 for the working direction.** Choose how much control players have over rooms, floors, stairs and interiors, whether they can tour the completed castle as their ruler, and whether reusable plans help beginners get started.
 
 #### GV03.2e • Rival civilizations and warfare | Confirmed
 
@@ -262,7 +287,7 @@ A player following a favorite party can watch its members cross the city, travel
 
 **Proposed checks.** Run a prosperous city through late-game research without recruiting an army, acquiring foreign territory or founding another settlement. In a second game, delegate the mining town while keeping warfare disabled. Verify that its workers, goods and treasury remain accounted for when switching back to direct management. Confirm that distant rulers retain their identities and agreements when their settlements become nearby.
 
-**Open for the government chapter.** Decide who qualifies to serve, how governors are appointed and replaced, which powers can be delegated, and when a governor must seek approval.
+**Original design question • See 10.1 for the working direction.** Decide who qualifies to serve, how governors are appointed and replaced, which powers can be delegated, and when a governor must seek approval.
 
 #### GV03.2f • Good, evil and moral alignment | Confirmed
 
@@ -289,7 +314,7 @@ A player following a favorite party can watch its members cross the city, travel
 - Repair the road and negotiate restitution. The grievance can ease without deleting the broken promise from the record.
 - With warfare disabled, disputes can still affect trust, trade and diplomacy without forcing combat.
 
-**Open for later design.** Decide which events become shared memories, who passes them on and what causes their influence to fade or return.
+**Original design question • See 10.2 for the working direction.** Decide which events become shared memories, who passes them on and what causes their influence to fade or return.
 
 ### GV04 • Difficulty, challenges and failure | Confirmed
 
@@ -386,7 +411,7 @@ The ruins should be recognizable as the castle the player built. Its location an
 - If an earlier expedition removed the banner, a later party cannot recover it again. Preserve its history even if it changes hands.
 - Allow a peaceful single-city player to experience succession and rediscovery without requiring conquest.
 
-**Open decisions.** Determine what records, maps, skills and claims pass to a successor, how quickly ruins change, and whether a player can let centuries pass before founding again.
+**Original design question • See 12.1 for the working direction.** Determine what records, maps, skills and claims pass to a successor, how quickly ruins change, and whether a player can let centuries pass before founding again.
 
 ### GV05 • First-time player experience | Confirmed
 
@@ -499,7 +524,7 @@ When the player arrives, earlier generations have already shaped the landscape a
 
 **Proposed checks.** Pause and revise a road while a cart is moving. The cart stays put until play resumes. Cancel a district plan and verify that funds and existing homes are untouched. Skip all tips and decline the encounter. Verify that normal development continues and that the simulation does not manufacture a shortage to advance a lesson.
 
-**Open for detailed design.** Balance the grace period and its clock, determine how far undo extends once citizens move in, and set refund rules for completed work. Disabled threats remain disabled after protection expires.
+**Original design question • See 14.2 for the working direction.** Balance the grace period and its clock, determine how far undo extends once citizens move in, and set refund rules for completed work. Disabled threats remain disabled after protection expires.
 
 ### Success and recovery
 
@@ -571,7 +596,7 @@ The first review covers the decisions that shape a city. Detailed combat, spell 
 - When no viable site remains, explain the constraint before setup. Never clear an existing settlement silently to make room.
 - Reproduce a generated world with the same seeds, settings and generator version. Reroll history with geography locked and verify that coastlines, rivers and mountain passes remain in place.
 
-**Open details.** Decide how to handle missing custom assets, version compatibility, attribution, resharing permissions and what imported history a newly founded civilization can see.
+**Original design question • See 12.3 and 12.1 for the working direction.** Decide how to handle missing custom assets, version compatibility, attribution, resharing permissions and what imported history a newly founded civilization can see.
 
 ### WS03 • Continents, oceans, islands and waterways | Confirmed
 
@@ -651,7 +676,7 @@ A town fills a reservoir upriver from a foreign port. Falling water leaves a car
 - Route the surplus into storage. Verify that only 100 blocks remain available in the example and that restoring the slope requires fill. Repeated excavation cannot duplicate stone.
 - Open Greywatch’s chronicle entry and compare the original mountainside with the finished plateau, keep and walls. Preserve that comparison after the castle becomes a ruin.
 
-**Open for detailed design.** Determine surveying accuracy, processing yields, handling costs and how undo works once materials have been sold or incorporated into buildings.
+**Original design question • See RC05, RC11 and 14.2 for the working direction.** Determine surveying accuracy, processing yields, handling costs and how undo works once materials have been sold or incorporated into buildings.
 
 ### WS05 • Biomes, climates and ecosystems | Confirmed
 
@@ -865,7 +890,7 @@ The guild identifies Sylvara as a former visitor. Her recollection places the st
 - Preserve the memory through historical advancement and save/reload. If Sylvara dictates her account to an archivist, later generations can consult the dated testimony after her death.
 - Keep a separate route to discovery through ordinary surveys and excavation so the city remains discoverable if no witness survives.
 
-**Open details.** Decide how memories fade, who can request testimony, and how inheritance interacts with a pending resurrection.
+**Original design question • See 10.2 and 11.2 for the working direction.** Decide how memories fade, who can request testimony, and how inheritance interacts with a pending resurrection.
 
 #### WS09.3 • Seasons, agriculture and environmental cycles | Confirmed
 
@@ -933,7 +958,7 @@ During world generation, players can create recurring celestial events that temp
 - Link each visit to the recurring event in the chronicle. Preserve travelers, cargo, artifacts and ownership across crossings. A second visit cannot duplicate a unique artifact.
 - Respect disabled warfare and disaster settings even when a portal opens. Let players commemorate a crossing with a recurring festival.
 
-**Open decisions.** Determine who controls each endpoint, what happens to travelers and cargo when the gate closes, how far-side settlements evolve between openings, and whether portals support permanent colonies. The example’s dates and treaty rules are illustrative.
+**Original design question • See 8.2 for the working direction.** Determine who controls each endpoint, what happens to travelers and cargo when the gate closes, how far-side settlements evolve between openings, and whether portals support permanent colonies. The example’s dates and treaty rules are illustrative.
 
 ### WS10 • Territory, borders and land ownership | Confirmed
 
@@ -1157,7 +1182,7 @@ During world generation, players can create recurring celestial events that temp
 - Validate a founding site against conditions in that year. If a valley is occupied, offer alternative sites without erasing its residents or advancing time.
 - Save during generation, reload and resume. Check the year, selected settings, existing checkpoints and historical continuity.
 
-**Open details.** Decide automatic checkpoint frequency, whether arbitrary dates can be reconstructed for play, how to handle missing records in older eras and how much disk space to reserve. No maximum age or generation speed is guaranteed.
+**Original design question • See 12.1 and 14.3 for the working direction.** Decide automatic checkpoint frequency, whether arbitrary dates can be reconstructed for play, how to handle missing records in older eras and how much disk space to reserve. No maximum age or generation speed is guaranteed.
 
 #### WS12.2 • Ancient civilizations, dynasties and historical figures | Confirmed
 
@@ -1274,9 +1299,46 @@ During world generation, players can create recurring celestial events that temp
 - Remove an unprotected optional recording in a test save. Preserve the chronicle, book sources and protected recordings. Offer only supported visual alternatives for the affected clip.
 - Measure storage and export time on a long-lived world before committing to output limits. A canceled export leaves the save and archive unchanged.
 
-### WS13 • World editor and custom maps | Current discussion
+### WS13 • World editor and custom maps | Confirmed
 
-Decide how creators shape new geography, customize generated worlds and prepare independent scenarios without changing the source world.
+| ID | Decision | Creator experience |
+| --- | --- | --- |
+| EDIT01 | Dedicated world editor | Start from a blank map, generated terrain, template, historical checkpoint or independent copy of a living world. |
+| EDIT02 | Terrain sculpting and import | Shape mountains, coasts and waterways, import external heightmaps and preview elevation changes. Exact formats require validation. |
+| EDIT03 | Environmental painting | Paint biomes, resource distributions and local environmental conditions. |
+| EDIT04 | All elevations editable | Edit caverns, geology, deposits, underground routes, canopy networks and floating settlements with layer and cross-section views. |
+| EDIT05 | Civilization creation | Configure governments, cultures, borders, settlements, populations and starting conditions. |
+| EDIT06 | Authored and generated history | Pin historical events and generate compatible surrounding history. Flag contradictions for the creator to resolve. |
+| EDIT07 | Dungeon editor | Build or revise generated rooms, routes, encounters, hazards, artifacts and entrances in the physical world. |
+| EDIT08 | People and families | Create citizens, rulers, families and historical figures with relationships, skills, property and recorded lives. |
+| EDIT09 | Scenario editor | Define starting conditions, objectives, optional goals, restrictions, messages, deadlines, rewards and victory or failure conditions without code. |
+| EDIT10 | Visual event scripting | Connect triggers, conditions and outcomes visually to create branching scenarios and historical events without programming. |
+| EDIT11 | Publication validation | Check geography, history, dependencies, technical limits and gameplay feasibility. Identify the affected area, object or event and explain possible corrections. |
+| EDIT12 | Isolated Test mode | Play a scenario on a temporary copy and return to editing without changing the source world. |
+| EDIT13 | Community versioning | Track creators, attribution, revisions, change notes, dependencies, compatibility and derivative permissions. |
+| EDIT14 | Shareable content | Share blueprints, templates, scenarios and complete living worlds. Distribution platform remains open. |
+| EDIT15 | Editing productivity | Provide dockable panels, grouping, snapping, selection tools, shortcuts, undo history, autosave and crash recovery. |
+
+**Scope.** The visual authoring experience is confirmed. Advanced scripting and extensive historical editing may arrive in later development phases. No release sequence has been fixed.
+
+#### Building a historical scenario without code • Design priority
+
+**Confirmed experience.** A creator can define what happened before the player arrives, then build events that respond to the player’s actions. Keep authored history distinct from simulated outcomes and link both to their sources in the chronicle.
+
+**Proposed walkthrough • The Last Kingdom of Ironcrest**
+
+| Step | Creator action | Result |
+| --- | --- | --- |
+| 1. Establish the past | Place Ironcrest Keep, select House Ironcrest and pin the evacuation in year 1,842. Mark the crown as missing and place the authentic item in a sealed vault. | History generation preserves the chosen events and checks the dynasty, dates and artifact identity. |
+| 2. Choose a start | Set the founding year to 4,721. Select the ruins, evacuation register and royal seal impression as evidence. | The player can investigate without seeing the vault location in the opening briefing. |
+| 3. Add a trigger | Select “Evidence examined” and choose the register and seal impression. | Examining either item causes the scenario to check what the player knows. |
+| 4. Branch | Add “Both clues verified?” Connect No to “Record missing clue” and Yes to “Reveal vault entrance.” | Both discovery orders work. The entrance is revealed once. |
+| 5. Define success | Require authentication of the crown, restoration of the great hall and recognition by three neighboring governments. | The objective panel updates in any order. Victory records the restoration and links the crown and rebuilt hall. |
+| 6. Test | Run each branch, reload after the first clue and test a replica crown. | An event log shows which condition passed or failed. Resetting the test restores the original world. |
+
+**Proposed safeguards.** Use menus and map selection for people, objects, locations and dates. Let creators preview each rule in plain language. Warn about missing targets, unreachable objectives, repeated rewards, contradictory dates and circular requirements. For example, flag a rule requiring a crown to open the only vault containing that crown. Offer to highlight the conflicting steps. Test mode remains necessary for complex interactions that automated checks cannot prove.
+
+### World structure review examples
 
 ### Before founding
 
@@ -1305,7 +1367,42 @@ For the first playable valley, use one hillside entrance with an inspectable hou
 
 **From the brief.** Draw roads, choose surfaces including dirt and cobblestone, and see development follow the network. Carts, horses and oxen give the streets a different rhythm from modern traffic.
 
-### The road tool
+### RC01 • Road drawing and planning | Confirmed
+
+**Player promise.** From the founding encampment, a player can lay out an entire capital before placing the first permanent building. A player who prefers to grow one street at a time can begin with two clicks. Both approaches work in the same settlement.
+
+| ID | Decision | Required behavior |
+| --- | --- | --- |
+| RC01.01 | Drawing modes | Offer straight segments, curves with handles, continuous freeform drawing, smoothed freehand strokes, contour following, parallel and perpendicular offsets, circles, arcs, grids, radial spokes, automatic connections and upgrades. Preview smoothing before committing. |
+| RC01.02 | Snapping | Toggle endpoints, junctions, segments, centerlines, edges, grid, angles, buildings, parcel lines, shorelines, contours and walls independently. Highlight the active target and allow a temporary override. |
+| RC01.03 | Shared controls | Use remappable shortcuts with consistent meanings across construction tools. Show the current bindings next to the actions and provide mouse controls. |
+| RC01.04 | Precision | Enter and lock length, direction, grade, elevation, radius and offset individually. Identify conflicting locks and let the player choose which to release. |
+| RC01.05 | Units | Support metric and imperial display and entry. Switching units preserves the alignment and dimensions of saved plans. |
+| RC01.06 | Route alternatives | Compare feasible routes by distance, cost, travel time or environmental impact. Allow avoidance of occupied land, foreign territory, protected trees, major excavations and bridges. Explain when no route satisfies the constraints. |
+| RC01.07 | Impact preview | Show upfront and recurring cost, materials required and recovered, labor, duration, earthworks, affected households and businesses, lost access and permission issues. Highlight uncertain estimates and let players inspect individual stretches. |
+| RC01.08 | Hybrid construction, Option D | Start work directly, keep an individual project as a draft or assemble a master plan. Save and compare alternatives, reserve land, assign phases and dependencies, estimate funding and approve selected works or the whole plan. |
+| RC01.09 | Editing | Insert, move or remove control points, split and merge segments and adjust offsets. Recalculate reconstruction costs, property impacts and connections as the player edits. Keep the existing road operating during preview. |
+| RC01.10 | Neighborhood generation | Generate editable streets within a boundary. Offer rectangular, irregular medieval, radial, concentric, waterfront and terraced patterns with anchors such as markets, gardens and castle gates. Every generated street remains individually editable. |
+| RC01.11 | Reuse | Copy, paste, rotate, mirror and save layouts as reusable blueprints. Recheck terrain, access, land rights, costs and conflicts at each destination. |
+| RC01.12 | Historical records | Retain the original names, routes, construction milestones, major changes and eventual closure of significant roads and infrastructure. Connect records to their places, projects and participating citizens where known. |
+
+**Suggested default bindings for testing.** Shift draws straight, Ctrl holds elevation and both together do both. Alt toggles terrain following, N toggles snapping, Page Up and Page Down adjust height, Home resets elevation and Tab cycles alternatives. Delete removes a selection, Ctrl+Z and Ctrl+Y undo and redo, and Escape cancels the active preview. Existing construction refund rules apply.
+
+#### Planning the capital from the founding camp
+
+**Worked example.** The founders pitch tents beside a ford. While paused, the player marks a hilltop castle with a moat, aligns its gate with the future river crossing and draws a boulevard between them. A market square sits halfway up the hill. A separate freight route connects the quarries to the castle site. The player generates side streets around the square, paints mixed residential zones and reserves space for a future dwarven lift and an elven canopy landing.
+
+| Stage | What the player does | What changes in the city |
+| --- | --- | --- |
+| Compare designs | Save a direct boulevard and a longer curve around a protected oak. Compare the stone recovered from the cut, the grade for loaded carts and the affected trees. | The camp remains the only settlement. Neither drawing spends funds, clears trees, creates road access or attracts private development. |
+| Protect the route | Choose the curved plan and explicitly reserve the future boulevard width and bridge approaches on eligible land. | Private builders leave the reserved strip clear. The remainder of the draft stays advisory. A reservation grants no rights over another owner's land. |
+| Open the first street | Approve a narrow dirt road to the ford, the market and the first housing plots. Leave the outer wards and castle in draft. | Only approved work draws labor and materials. Households can settle once the plots have functioning access and meet development requirements. |
+| Build the castle | Open the quarry road, then start the foundations and gatehouse. Review the actual recovered stone before funding the walls. | Builders can use delivered stone. A projected surplus cannot supply a project until it exists and reaches the site. |
+| Complete the avenue | Widen and pave within the reserved strip. Connect the bridge and open the far bank for development. | Recheck entrances, ownership and costs against current conditions. Show which parts of the original design survived and where the city diverged. |
+
+**Proposed acceptance check.** Save and reload the camp with both alternatives. Approve only the first street, then advance a generation. A new household has built on an unreserved approach. Returning to the old plan must reveal the conflict before work begins. The player can reroute, pursue acquisition or defer that stretch while keeping the completed street. Compare the original plan with the built city in the historical view. Distinguish proposed routes from roads that actually existed.
+
+### The road tool | Proposed interaction checks
 
 Pick a road, click a start, stretch the preview and click to commit a segment. Continue from the endpoint or cancel the remaining preview. Show an optional curve handle, angle guides, snapping to existing roads and a way to turn snapping off. Allow planning while paused. A first-time player should be able to draw a useful street with two clicks.
 
@@ -1318,7 +1415,60 @@ Pick a road, click a start, stretch the preview and click to commit a segment. C
 | R05 | Removing a road previews households, workplaces and facilities losing their last connection. Existing travelers seek another route or wait at a safe point. | Cut a bridge with an ore cart en route. Its cargo remains accounted for. Reconnect the road and watch the delivery finish once. |
 | R06 | Selecting a segment shows traffic by travel mode, average trip delay and common destinations. Highlight a route in both directions. | Trace a bakery shortage to carts queuing outside a gate even though the road beyond is clear. |
 
-### Travel rights
+### RC02 • Road types, materials and classifications | Confirmed
+
+**Player promise.** A player can pick a ready-made street, design a road from its foundation up or follow the evidence of where people already walk. The path that grows between the first cottages and the market can survive as the oldest street in the capital.
+
+| ID | Decision | Required behavior |
+| --- | --- | --- |
+| RC02.01 | Hybrid classification, Option D | Offer ready-made presets with independently editable purpose, surface, foundation, width, capacity, style, access rules, infrastructure, decoration, enchantments, ownership and upkeep. Keep detailed controls optional. |
+| RC02.02 | Purpose | Group trails, paths, alleys, local streets, market streets, farm and haul roads, military routes, avenues, promenades, highways, caravan routes, service roads, private drives and ceremonial ways by use. Purpose supplies editable defaults. A dirt highway and a paved footpath are both valid. |
+| RC02.03 | Materials | Support an expandable range of conventional and fantasy materials. Obtain them through local production, trade, salvage or magic as appropriate. Show supply and cost before placement. |
+| RC02.04 | Construction layers | Account for terrain, subgrade, supporting foundation, drainage, travel surface and finish. Select suitable foundations automatically by default. Allow minimal, standard, reinforced, freight, waterproof, magical and custom configurations. |
+| RC02.05 | Performance | Summarize suitability by traveler and load. Inspection exposes walking, riding and cart speeds, capacity, load limit, wear, upkeep, noise, dust, drainage, traction, comfort, prestige, safety, magical conductivity and environmental impact. Explain the limiting factor. |
+| RC02.06 | Environment | Apply seasonal, weather and disaster effects according to world settings. Show how mud, erosion, snow, ice, flooding, heat, sand, leaves, roots, earthquakes, lava and magical disruption affect availability, safety and upkeep. Preview remedies. |
+| RC02.07 | Cultural design | Offer regional and cultural styles that can be learned, combined and saved. A street may combine dwarven stonework, human paving, elven planting, gnomish drainage and Draconian lamps. Culture guides defaults and allows individual variation. |
+| RC02.08 | Specialized routes | Support mountain roads, boardwalks, ice roads, mining corridors, spiral descents, canopy walks, living branches, floating or concealed bridges, timed crossings and portals. Show dependencies, warn of interruptions and provide safe closure and evacuation behavior for travelers in transit. |
+| RC02.09 | Organic paths | Let repeated journeys wear visible paths into suitable ground. Allow continued informal use, player-directed improvements, designated restrictions, optional automatic formalization and gradual reclamation after abandonment. |
+| RC02.10 | Hybrid progression, Option D | Combine practical experience, directed research, skilled workers, equipment, resources, trade, cultural exchange, study of discoveries and magical knowledge. Distinguish missing knowledge from missing supplies. Permit a sandbox knowledge unlock. |
+| RC02.11 | Custom road designs | Save, name, describe, preview, categorize, favorite, duplicate, version, import, export and share designs. Set civilization defaults. Check local availability and show substitutions, costs and performance changes before building. |
+| RC02.12 | Continuity | Preserve significant roads across changes in name, alignment, material and use. Connect earlier tracks to later streets when evidence exists. Support protection, restoration, excavation, reconstruction, pedestrian conversion, pilgrimage and inclusion in illustrated histories. |
+
+#### Desire paths • From a shortcut to a street
+
+**Worked example.** Three farming families walk around the edge of a common meadow to sell produce at the eastern market. Once a second market gate opens, the diagonal across the meadow becomes a shorter legal walk. A few people try it. Repeated footfalls flatten the grass along the line they actually take, curving around a wet hollow. The worn strip becomes easy to follow. The farmers still send their loaded wagons along the longer road.
+
+| What the player sees | What the player can do |
+| --- | --- |
+| A faint line through the grass | Select it to see who uses it, where they are going and how much walking time it saves. Follow a traveler on the next market day. |
+| A well-used track, muddy after rain | Leave it alone, improve drainage, surface the path, redirect it around sensitive ground or prohibit informal crossings in a designated area. |
+| A suggestion to maintain the route | Preview a footpath along the worn curve. Adjust individual points, review ownership and costs, then approve, defer or dismiss. A paved footpath still excludes loaded carts. |
+| A new market entrance changes the preferred route | Watch the unused branch grow over while the busy branch remains visible. A maintained segment follows normal maintenance rules. |
+| A historic market street centuries later | Compare its present alignment with the original crossing. Show the earliest documented users and the date of public adoption separately. Leave unknown origins unidentified. |
+
+**Proposed operating rules for testing**
+
+- Let citizens consider permissible open ground before a trail exists. Exclude impassable slopes, locked gates and forbidden crossings. Existing wear conveys no new property rights.
+- Compare recent passage with local recovery. A single festival may flatten grass, while steady market traffic can sustain a trail. Tune wear and recovery by terrain, season and traveler type. Animal trails, hunting tracks, pilgrimages, military marches, smuggling and caravan routes can leave distinct traces.
+- Keep suggestions occasional. Group nearby tracks serving the same destinations. Show the expected benefit, affected area and maintenance cost. By default the player approves spending. Optional automation follows a chosen budget, eligible areas and permitted path types.
+- Require normal development access checks. A worn track alone cannot create buildable frontage, authorize a land purchase or establish a freight route.
+- Preserve the original curve when converting a track. Where a wider route would remove a protected tree or displace a household, highlight the conflict and let the player adjust that stretch.
+
+**Acceptance checks.** Open the gate and observe repeated walks before a visible path forms. Close it and verify that the old track fades while trips find a valid alternative. Reopen it and formalize the walk. Confirm that carts still use the freight entrance, the approved cost is charged once and the original track remains discoverable in the significant street's history after repaving.
+
+#### Example material choices and progression
+
+| Setting | Candidate materials | Decision to communicate |
+| --- | --- | --- |
+| Founding camp | Earth, compacted dirt, sand, gravel, crushed stone | Can deliveries reach the camp after heavy rain? |
+| Wetland or hillside | Planks, logs, local stone | Will a raised walk or drainage solve the seasonal interruption? |
+| Town or capital | Cobble, brick, flagstone, limestone, granite, basalt, marble | Which finish and supporting layers meet the expected loads and civic budget? |
+| Mine or fortress | Reinforced stone, metal plating, dwarven alloy, shadowstone | Does the entire route support the heaviest loaded wagon? |
+| Specialized settlement | Living wood, World Tree roots, enchanted stone, crystal, runestone, volcanic glass, eternal ice, bone, mana-infused or floating stone | What local skills, environmental conditions or continuous utilities keep it usable? |
+
+**Progression example.** Studying a buried highway reveals a drainage technique. A visiting engineer helps local crews learn it while the player prioritizes civil engineering. The city can now design the improved road. If the quarry has closed, the construction estimate identifies the missing stone and offers import, salvage or a locally available substitute for review.
+
+#### Travel rights | Proposed examples
 
 | Link | Walkers | Mounted riders | Loaded carts | Planning consequence |
 | --- | --- | --- | --- | --- |
@@ -1329,9 +1479,162 @@ Pick a road, click a start, stretch the preview and click to commit a segment. C
 | Freight lift | Yes | By design | By weight | Queues can make a second entrance worthwhile. |
 | Haul tunnel | Yes | Yes | Yes | An expensive connection can take heavy traffic around a town center. |
 
-Treat surface, width and allowed traffic as separate properties. Start with two road presets. Add traffic restrictions only after players have a reason to divert carts. A walking route alone cannot satisfy a bulk delivery. A staffed landing can receive goods from a cart and send them up by porter. Show both legs when tracing cargo.
+Treat surface, width and allowed traffic as separate properties. For the first usability test, start with two road presets. Add traffic restrictions only after players have a reason to divert carts. A walking route alone cannot satisfy a bulk delivery. A staffed landing can receive goods from a cart and send them up by porter. Show both legs when tracing cargo.
 
 **Decision to test.** Put a farm and a mine on one side of a bridge and their customers on the other. A wider approach should help only if the approach is the bottleneck. Compare a second crossing with an alternative workshop location. Both should be viable in at least one layout.
+
+### RC03 • Road widths, lanes and cross-section customization | Confirmed
+
+**Player promise.** Walk the same street at dawn, midday and dusk and see three different parts of the city's economy at work. A player can get started with a ready-made street and return later to design the use of every strip of ground throughout the day.
+
+| ID | Decision | Required behavior |
+| --- | --- | --- |
+| RC03.01 | Hybrid editor, Option D | Basic mode places presets. Advanced mode edits widths, lanes, materials and roadside features. Designer mode exposes the full cross-section. Switching views preserves custom settings. |
+| RC03.02 | Widths | Offer standard sizes, numeric entry and draggable edges. Lock components, cap the total footprint, distribute spare space and save preferred dimensions. Permit widening on one side only. |
+| RC03.03 | Modular components | Compose travel lanes, shoulders, sidewalks, medians, loading bays, planting, furnishings, drainage and utilities. Account for occupied space, construction cost and upkeep. Include walkers, riders, carts, carriages, livestock, freight, military, emergency, service and magical travel where compatible. |
+| RC03.04 | Visual designer | Drag, reorder, resize and resurface components. Show a live 3D preview with people, animals, vehicles and neighboring buildings for scale. Preview day, night, rain and snow. |
+| RC03.05 | Direction and access | Support one-way, two-way, shared, reversible and timed lanes. Set eligible users, travel side and right of way through civilization defaults and local overrides. Provide transitions between different travel customs. |
+| RC03.06 | Shared streets | Allow informal movement, shared rights of way, partial regulation, dedicated lanes and restricted access. Travelers on shared ground negotiate passing and yielding according to available space, size, speed and priority. |
+| RC03.07 | Variable sections | Place width controls along a continuous road. Let components begin, end, widen or merge. Generate editable transitions at gates, squares, junctions and loading areas. |
+| RC03.08 | Asymmetry | Mirror a layout, lock either edge or change each side independently. Preserve a fixed waterfront, cliff, wall or building line while editing the opposite side. |
+| RC03.09 | Functional streets | People use benches, wells, fountains, troughs, hitching posts, stops, shrines, noticeboards and loading areas. Provide working stalls, food carts, performance spaces, lighting, guard posts and postal facilities. Tie vendors to actual businesses, inventories and ownership histories. |
+| RC03.10 | Scheduled uses | Schedule access, deliveries, markets, entertainment, maintenance and temporary furnishings by hour, weekday, date, season, weather, emergency, festival or custom event. Account for existing travelers, diversions, emergency access and return to ordinary use. |
+| RC03.11 | Physical compatibility | Check actual traveler, mount, load and vehicle dimensions against width, headroom, weight, turning space, grade, surface and structural limits. Provide a route overlay for a selected traveler or vehicle and identify the first obstruction. |
+| RC03.12 | Utilities | Reserve, build or retrofit shared and dedicated corridors for water, sewage, drainage, mana, heating, communication, mechanical power, freight, maintenance and wards. Compare initial expense with later excavation and access requirements. |
+| RC03.13 | Appearance and age | Vary paving, wear, ruts, moss, repairs and weather deposits according to local use and conditions. Customize borders, colors, crests, planting, banners and lighting. Support restoration, selective modernization and preservation of aged features. |
+| RC03.14 | Validation | Separate information, warnings and blocking errors. Allow inefficient designs where feasible. Show the affected travelers, properties, costs and consequences of suggested corrections before applying them. Make advisory help configurable. |
+
+#### A day on Lantern Street
+
+**Worked example.** The founders' old market shortcut has become a 14 m commercial street. Each side has a 2 m sidewalk and a 2 m strip for loading or stalls. Two 3 m cart lanes occupy the center. The player applies a daily schedule to the block between the east gate and the fountain. The stone, drains and building entrances stay in place as people change how they use the street.
+
+| Local time | Street use | What a player walking through sees |
+| --- | --- | --- |
+| 04:00–07:00 | Deliveries | Farmers unload produce into the edge strips. Porters carry flour to the bakery. The brewer takes empty barrels back through the gate. |
+| 07:00–09:00 | General traffic and setup | Commuters pass through. Traders wheel folded stalls into cleared bays. Approaching drivers see the upcoming closure and available alternative. |
+| 09:00–18:00 | Pedestrian market | Merchants sell the goods delivered that morning. Customers spill into the former cart lanes. Through freight follows the riverside road. Doorways remain accessible. |
+| 18:00–20:00 | Pack-down and general access | Traders load unsold stock and clear the street. Reopened stretches admit carts once the route through is safe. Tavern staff receive supplies for the evening. |
+| 20:00–23:00 | Entertainment | Lanterns light the street. Musicians perform near the fountain, food carts occupy vacated pitches and taverns set out tables. Residents on the upper floors experience the noise. |
+| 23:00–04:00 | Cleaning and maintenance | Vendors depart. Crews remove refuse, clear drains and repair damaged paving. At dawn, the loading bays open again. |
+
+**Follow one business.** Favorite a farmer's daughter unloading apples at dawn. At noon, watch her sell some of them at the family stall. In the evening, follow a pie seller who bought the remainder. Inspect the stall to see sales, rent and stock. If the family later buys a shop, its business history can lead back to this pitch.
+
+**Proposed transition rules for testing**
+
+- Before confirming a schedule, preview the street at any hour, including setup time, alternate routes and properties losing access. Offer a ready-made market-day schedule so the player can start without setting every interval.
+- At 08:58 a flour wagon breaks an axle. At 09:00 the gate stops admitting ordinary carts. Traders can open clear pitches while guards keep pedestrians away from the disabled wagon. The driver, wagon and flour remain together until help arrives or the cargo is transferred. Show the delay and its cause.
+- A late wagon arriving from outside sees the nearest legal unloading point and onward porter route. If neither is available it waits safely or reschedules. Undelivered goods remain unavailable for sale.
+- Keep a clear route for emergency responders. If an emergency interrupts a festival, pause the affected activity. When the override ends, evaluate the current calendar and resume the appropriate use for that hour.
+- Let the player inspect diverted cart delays, stall occupancy, sales, noise and missed deliveries. A quiet residential block may be a poor choice for evening performances even if the market thrives.
+
+**Acceptance check.** Follow the flour wagon through the morning closure, save during the delay and reload. Check that the bakery receives exactly the quantity delivered, the occupied space remains unavailable until cleared and a second delivery is never created. Advance through a Founding Day procession and confirm the ordinary schedule resumes at the correct hour. Repeat at accelerated speed.
+
+#### Cross-section examples for scale testing
+
+| Preset | Components from left to right | Total |
+| --- | --- | --- |
+| Village road | 0.5 m shoulder, 4 m shared road, 0.5 m shoulder | 5 m |
+| Market street | 2 m sidewalk, 2 m stalls, two 3 m cart lanes, 2 m stalls, 2 m sidewalk | 14 m |
+| Dwarven haul corridor | 2 m walk, 1 m drain, two 4 m freight lanes, 1 m drain, 2 m walk | 14 m |
+| Royal avenue | Each side has a 3 m walk, 2 m planting strip and three 3 m lanes for horses, carts and carriages. A 6 m median separates the sides. | 34 m |
+| Quayside | 3 m sidewalk, 6 m roadway, 2 m planting strip, 5 m promenade, 0.25 m railing | 16.25 m |
+
+Widths, times and the example operating rules are tuning proposals. The approved design supports custom dimensions and scheduling.
+
+### RC04 • Intersections, junctions and roundabouts | Confirmed
+
+| ID | Decision | Required behavior |
+| --- | --- | --- |
+| RC04.01 | Hybrid creation, Option D | Connect compatible crossings automatically. Offer presets and manual design. Preserve locked features when rebuilding adjacent streets. |
+| RC04.02 | Junction families | Support forks, T, Y, offset, multiway, merges, turning heads, circles and separated crossings. Extend to caverns, canopy platforms, magical routes and portals. |
+| RC04.03 | Organic crossroads | Fit arbitrary feasible angles, widths and materials around existing wells, trees and buildings. Allow edits to individual corners and optional gradual improvement under local policy. |
+| RC04.04 | Public squares | Draw a boundary, through routes, entrances, gathering areas, pitches and event facilities. Model pedestrian access, capacity and nearby commercial, cultural and safety effects. |
+| RC04.05 | Roundabouts | Edit shape, size, entrances, direction, lanes, priority and crossings. Protect central features and provide access to occupied islands. |
+| RC04.06 | Hybrid control, Option D | Start with automatic yielding. Allow road priority, delays, turn restrictions, scheduled closures and emergency exceptions. Support signs, guards, bells, mechanisms and magical signals. |
+| RC04.07 | Turning movements | Connect lanes by direction, traveler and schedule. Preview the full swept path of a loaded vehicle, including its team and trailer. Mark conflicts and unreachable destinations. |
+| RC04.08 | Gates | Configure arches, clearances, gatehouses, portcullises, drawbridges, wards, staff, hours, permissions, inspections, holding areas and emergency access. Name and inspect each entrance. |
+| RC04.09 | Revenue | Authorize public or private tolls and customs collection. Set charges, exemptions and concessions. Show beneficiaries, treaty constraints, expiry, buyout terms and diversion to competing routes. |
+| RC04.10 | Processing | Observe queues and inspections. Vary service with staffing, cargo, trust, risk and policy. Offer trusted lanes, separate flows, waiting yards and simplified administration. |
+| RC04.11 | Vertical transfers | Link accessible levels through stairs, ramps, lifts, inclines or portals. Show each handoff, carrier, waiting cargo and onward destination. |
+| RC04.12 | Safety | Offer informal, marked, staffed and separated crossings. Make incidents independently adjustable, including disabling them. Show disruption and response. |
+| RC04.13 | Analysis | Inspect movements, queues, waits, origins, destinations, capacity, collisions, fees and operating expense over time. Separate temporary project traffic from recurring demand. |
+| RC04.14 | History | Preserve significant crossings, gates and squares through alterations. Link names, ceremonies, disasters, reconstructions, participants, artifacts and available replays. |
+| RC04.15 | Reuse | Save, share and adapt junction designs with approaches, utilities, decoration and rules. Generate editable alternatives from constraints such as five entrances, a protected oak and thirty stalls. |
+
+#### A foreign caravan at the East Gate
+
+**Illustrative transaction.** Follow a merchant from Copperdeep with twelve crates of tools. At the gate the player can stay at street level and watch the inspection, or select the wagon from the map. An inspector directs the driver into a bay. Opening the manifest shows the origin, owner, declared quantities, assessed values and the treaty behind the rate. Routine processing needs no player input.
+
+| Entry | Calculation in crowns | Recipient |
+| --- | --- | --- |
+| Assessed cargo | 12 crates × 25 = 300 | Valuation only |
+| Import duty | 5% of 300 = 15 | Gross assessment before treaty credit |
+| Negotiated treaty rebate | 40% of 15 = 6 returned as a credit before collection | Merchant saves 6 |
+| Net customs payment | 15 − 6 = 9 | City treasury receives 9 |
+| Separate bridge toll | 2 per wagon, previously paid | Bridge guild receives 2 |
+| Cost of entry including approach | 9 + 2 = 11 | Merchant pays 11 in all |
+
+Select the receipt to open the applicable treaty clause, the treasury entry or the caravan's accounts. The goods remain merchant property through inspection. At 09:00 Lantern Street closes to through carts. The wagon proceeds to a riverside depot. Porters take eight crates to a shop and four remain in storage. The merchant uses proceeds to buy cloth for the return journey. Follow the wagon home or request an arrival alert.
+
+**Recommended exceptions and checks.** When funds are insufficient, offer legal waiting, bonded storage where available or withdrawal before admission. A blocked lane redirects a cleared wagon without charging it again. Save after payment and before release. Reload, divert the wagon and verify one receipt, twelve crates, the correct two beneficiaries and no duplicate levy. A later treaty change applies to future assessments. Summarize routine traffic as records age and retain historically significant or protected transactions under WS12.
+
+### RC05–RC17 • Building and operating the network | Recommended
+
+#### RC05 • Elevation, slopes and terrain
+
+Show the route in plan and side profile together. Drag height controls or lock grade between stations. Compare following contours, balanced excavation and fill, a short steep cut and a longer switchback. Mark where a loaded ox team must rest or cannot proceed. Include headroom under other structures, drainage, retaining walls, exposed slopes and runoff onto neighboring land. Keep original ground visible during preview.
+
+**Mountain pass check.** A direct ascent suits a courier. The quarry's carts need a longer route. Choose the switchback, allocate suitable cut stone to the castle and use soil for the approach. Early surveys give ranges. Test cuts narrow them. Trial yields depend on stone quality, equipment and breakage. The estimate reports recovered, consumed, hauled and discarded amounts separately. If the cut exposes a cavern, stop the affected crew and offer support, sealing, investigation or rerouting. Unaffected sections can proceed.
+
+#### RC06 • Bridges, viaducts and causeways
+
+Draw bank to bank and compare ford, ferry, timber span, masonry arch, high viaduct, lifting span and causeway. Show flood marks, channel width, foundations, current, clearance at high water, load rating and approaches. Edit deck, piers, abutments and openings. Respect navigable channels and ownership on both banks. A causeway may need culverts to preserve flow.
+
+Schedule openings around ships and peak road traffic. Clear the moving span before lifting it. A delayed ship can miss a tide or convoy. Compare the road queue with the port delay. If a support fails, close affected spans, account for travelers, dispatch help under enabled hazards and offer ferry service during repairs. Test passage of the tallest scheduled ship and the heaviest authorized wagon.
+
+#### RC07 • Tunnels and underground roads
+
+Place portals or start inside an existing chamber. Preview known geology, cover, water, support, ventilation and escape routes. Mark unexplored stretches as uncertain. Offer staged surveying and headings from either end. Spoil leaves through a working entrance. Seepage, a failed pump or a discovery can isolate one heading. Show safe exits per crew. A crossing tunnel connects only through a deliberate junction. Test an underground settlement operating without any surface exit.
+
+#### RC08 • Elevated and canopy links
+
+Anchor segments to towers, cliffs, branches or magical supports. Include deck, crowd, freight and permitted environmental loads. Offer alternative anchors around protected growth. Preview lost connections before pruning, felling or removing a tower. A public lift needs a queue at both ends and a destination for undelivered cargo. On loss of mana, close admissions and use a reserve descent, refuge or independent exit. Test an occupied link during an outage.
+
+#### RC09 • Walking, trails and public space
+
+Connect doors, alleys, stairs, ramps, covered walks, landings and squares into one walkable network. Show actual walking time to a service, including crossings, queues and opening hours. A stair shortcut helps walkers while a ramp can also accommodate a handcart. Let players formalize individual sections of desire paths and leave other sections wild. Festival crowds must leave a route to homes and responders.
+
+#### RC10 • Frontage and access
+
+Assign front doors, side gates, service yards and shared easements independently. Preview entrances by floor and travel mode. A shop above a dock may receive deliveries from below and customers from a plaza. A private drive requires permission. When the last suitable connection disappears, show affected occupants and stock, offer a temporary entrance and recheck access on restoration.
+
+#### RC11 • Construction logistics
+
+A funded order reserves a budget and requests crews, tools, material and delivery access. Sequence clearance, ground preparation, utilities, foundation, surface and inspection. Permit partial opening at reduced capacity when a continuous safe route exists. A remote job can start with a temporary track, water delivery or local camp. Cancel unbuilt work, return unused goods and price salvage separately. Never count projected excavation as available stock.
+
+#### RC12 • Upgrades and redevelopment
+
+Offer resurface, strengthen, widen, realign, add utilities and replace. Lock a frontage, median or historical feature. Compare working one side at a time with full closure. List acquisitions, displaced households, lost trade access, relocation offers and detours before commitment. Maintain stable addresses where possible and preserve former addresses as aliases. Recheck an old plan if a new tenant has moved in.
+
+#### RC13 • Maintenance
+
+Inspect surface, structure and drainage separately. Estimate remaining service from condition, use, loads, weather and past repairs. Set district standards, budgets, seasonal tasks and priority routes. Crews travel from depots with supplies. A neglected road slows traffic before closure where warning is possible. Distinguish blocked drains from worn paving so a player can choose a cheaper intervention. With wear disabled, routine upkeep can remain a budget abstraction.
+
+#### RC14 • Network policy
+
+Set settlement rules, district exceptions and individual restrictions with effective times. Show which rule wins and the next scheduled change. Let players compare freight windows, bypasses, resident access, tolls and carriage service. Route choices consider waiting, permission, expected price, reliability and suitability. Prevent constant rerouting for trivial savings. Test a market closure with a full gate queue and an ambulance equivalent such as a healer's cart.
+
+#### RC15 • Street furnishings and utilities
+
+Place individual objects or repeat along one or both edges at chosen intervals. Skip doors, junction sight lines and loading zones. Show seats, water availability, lighting reach, staffing and resource use. Retain named trees and custom placements when refreshing a preset. When a drain lies under a historic mosaic, compare disruptive excavation with access through a service gallery.
+
+#### RC16 • Names, addresses and memory
+
+Support local naming traditions, manual names, translations, districts, building numbers, levels and unit identifiers. Resolve duplicate names with district and elevation. Keep a dated chain when streets split, merge, move or change names. Opening an ancestor's tenancy finds the original address on the period map and its present location even after demolition.
+
+#### RC17 • Blueprints and master plans
+
+Save geometry, sections, junctions, policy schedules, utilities and explicit preservation constraints. Preview rotation, mirroring and terrain adaptation. Remap local materials, legal authority and cultural styles before commitment. Exclude original inhabitants, live treasury balances and rights from copied patterns. A new blueprint version offers a comparison before modifying placed work. Test transplanting a coastal district inland and identify every missing water connection.
 
 ## 4. Zoning | GDD-007
 
@@ -1383,6 +1686,29 @@ Z08. Show a label and pattern for each land use. Switch to a community overlay f
 
 **Acceptance example.** Paint a shared market. Give one block a dwarven override. With one human merchant and one dwarf merchant seeking leases, only the dwarf qualifies for that block under a strict rule. Both may open elsewhere. Removing the override changes the next lease without displacing either merchant.
 
+### Z09–Z15 • District planning and mixed communities
+
+| ID | Player decision | Rule and visible outcome |
+| --- | --- | --- |
+| Z09 | Draw a district | Use a boundary, connected streets or selected parcels. Store administrative borders separately from use. Split a district without erasing leases. Preview population, budget and service changes. |
+| Z10 | Combine uses | Mark permitted uses by floor, frontage or attached yard. An inn may share a building with rented rooms and a stable. Allocate each unit once. Show conflicts such as smoke entering housing above a forge. |
+| Z11 | Shape development | Set height, setbacks, maximum units, frontage, coverage, gardens, arcades, roof style and protected views. Presets supply a coherent village or capital without editing each constraint. Show a feasible example envelope before painting. |
+| Z12 | Choose community eligibility | Default to open. Preference breaks competition among suitable applicants. Strict rules require a qualifying applicant. Default household qualification accepts any qualifying permanent member and keeps dependents together. Show how mixed families and shared owners qualify before applying. |
+| Z13 | Coordinate layers | Paint one layer by default. Require explicit selection for stacked changes. Check access rights, excavations, supports and shared lift capacity across levels. Owning the shop above a tunnel grants no automatic right to excavate below it. |
+| Z14 | Reserve or protect | Reserve future streets, parks, food land, heritage fronts and habitats. Display foregone development capacity. A plan may include temporary uses with visible expiry terms and relocation requirements. |
+| Z15 | Delegate | Let governors fill vacant parcels within a charter, budget and growth boundary. Require review for changes to protected sites, forced acquisition or exceptions beyond the charter. Show a dated reason for each accepted or refused proposal. |
+
+#### Parcel workflow
+
+1. Select the layer and use. Drag along a street, paint a polygon, fill a block or trace a field. Preview parcel splits, entrances, capacity and active restrictions.
+2. Accept automatic boundaries, move a boundary, consolidate sites with permission or lock a historic plot. A redraw cannot discard an existing title, easement or household.
+3. Review three separate counts for physically possible sites, eligible applicants and funded proposals. Select a count to locate the limiting parcels.
+4. Confirm the change. Show occupied exceptions and conversion dates. Undo uncommitted changes freely. After commitment show any compensation or work already incurred.
+
+**Worked block.** A dwarven cooperative leases the ground-floor forge. An elven and human household rents the upper floor through an outside stair. A freight lift opens below under a separate easement. Changing the commercial preference affects the next shop applicant. Blocking the stair affects the residents even while freight continues. Closing the lift affects ore deliveries even while customers can enter.
+
+**Recovery check.** Paint a strict enclave with no eligible households. The dashboard identifies the empty applicant pool. Compare widening eligibility, attracting qualified settlers or keeping the reservation. Each option previews affected parcels without silently changing the policy.
+
 ## 5. Automatic development | GDD-007 and GDD-008
 
 **From the brief.** People and businesses build in areas the player designates. A city's appearance should tell the story of who lives there, what they make and how prosperous the neighborhood has become.
@@ -1424,6 +1750,26 @@ Distinguish a hard obstacle from a less attractive site. An invalid site needs a
 3. **No instant collapse.** A missed grain cart briefly affects stocks. Restore access during the warning period and verify that the bakery recovers without rebuilding.
 4. **No permanent lockout.** Cancel a stalled project. Its site and unspent resources must become available again.
 5. **No forced architecture change.** A new tenant can occupy a suitable existing building. A change of owner alone does not replace the building overnight.
+
+### D09–D15 • Private development and redevelopment
+
+**Decision order.** First eliminate illegal, unreachable or physically impossible options. Next compare viable leases, reuse, expansion and new construction. Consider expected income, operating costs, household preferences and uncertainty. Show the closest alternative and what changed since the last review. Avoid an unexplained global desirability score.
+
+| ID | Requirement | Failure and recovery |
+| --- | --- | --- |
+| D09 | Local demand by catchment | Separate solvent buyers, unmet essential needs and speculative interest. Poor families without purchasing power appear in housing need even when builders expect no profit. Offer public housing, grants or cheaper designs. |
+| D10 | Financing | Identify sponsor, capital, borrowing, expected sales or rent, contingency and promised subsidy. A business unable to borrow can reduce scale, seek a partner or postpone. Expired offers release reserved funds. |
+| D11 | Building selection | Fit doors, loading, roof, supports, services and usable rooms inside the site. Weight local craft traditions, climate, available materials and adjoining forms. Keep protected features when selecting a renovation. |
+| D12 | Construction queue | Reserve project capacity once. Request actual materials and crew access. Show which supplier is late. Priority changes identify displaced work. Allocate scarce supplies fairly among equal-priority orders. |
+| D13 | Completion | Inspect safe occupancy per unit. A shop may open before upstairs rooms when separate exits and services work. Register actual vacancies, leases and jobs independently. |
+| D14 | Renewal | Sustained pressure can prompt added floors, extensions, conversion or parcel assembly. Owners need authority and financing. Give existing occupants a visible relocation or return arrangement where required. |
+| D15 | Decline | Distinguish closed for the day, seasonal closure, temporary stoppage, insolvency, vacancy, dereliction and ruin. Offer repair, sale, new tenancy, public acquisition, salvage or preservation. An empty building retains its history. |
+
+#### Example • A bakery that never opens
+
+Thirty households buy imported bread. Grain is abundant and the proposed shop has customers, yet a baker cannot obtain flour. The inspection panel follows the missing input to a mill with no reachable unloading bay. A handcart lane, a riverside mill or a flour import contract can each restore supply. Once the bakery opens, local bread orders replace some imports. Compare household prices, the merchant's lost sales and the mill's new jobs.
+
+**Demand arithmetic for testing.** Ten households seek homes. Two suitable vacancies and four committed units leave four unmet requests when all six are appropriate matches. If two committed units become unreachable, show two at risk and prevent further reservations for the same households until reassignment or cancellation. A restored project must reconcile any reassigned applicants before restarting.
 
 ## 6. Population simulation | GDD-009 through GDD-012
 
@@ -1478,6 +1824,285 @@ At the end of the day, the player should be able to follow this story from eithe
 
 **Population check.** Begin with 40 residents. Six arrive, two permanently depart and five adventurers visit. The resident total is 44. Moving three residents to a different district changes district counts only. If one visiting adventurer settles, the resident total rises to 45 and four visitors remain.
 
+### PPL09–PPL16 • Lives across generations
+
+| ID | System | Observable design |
+| --- | --- | --- |
+| PPL09 | Identity | Keep name history, ancestry, people, culture, languages, birthplace, legal status and affiliations distinct. Respect the world’s compatibility settings. Show what the current civilization knows about a lineage. |
+| PPL10 | Household formation | Support partnerships, children, adoption, dependents, shared lodgings, separation and reunification. Reserve adequate living space and preserve family links across moves. |
+| PPL11 | Education and work | Children learn from households, schools and apprenticeships as appropriate. Adults can retrain. Track aptitude, experience, access and qualifications. Show why a promising apprentice is ineligible for an office today. |
+| PPL12 | Daily routine | Reserve time for travel, sleep, meals, care, work, worship, study and recreation. Routines adjust to shift times, weather and closures. A missed market trip can lead to buying nearby or using household stores. |
+| PPL13 | Health and welfare | Track food, water, shelter, rest, injury and care. Expose the strongest current pressure and its duration. Adapt consequences to difficulty. Missing one luxury purchase should have little lasting effect. |
+| PPL14 | Relationships | Repeated contact, shared work, family stories and significant events shape trust. Preserve witnesses and sources. Descendants can challenge a family grudge through new experiences. |
+| PPL15 | Migration | Compare realistic destinations using known conditions, costs, kin, safety and access. Track applicants, journeys, arrivals, refugees, return migration and departures separately. Never teleport a family into an isolated vacancy. |
+| PPL16 | Aging and legacy | Use species-appropriate life stages on the shared calendar. Transfer assets, debts, offices and dependents under applicable rules. Preserve histories and mark disputed succession. Allow retirement, mentoring and long-lived eyewitnesses. |
+
+#### Favorites and inspection
+
+A citizen card opens with current activity, destination, household, occupation and immediate concern. Expand to inspect finances, skills, relationships, beliefs, property, notable memories and genealogy. Pin a person, a household or a family line. Choose event alerts and whether to follow the next generation. Favorites retain agency and receive no economic bonus.
+
+**Ordinary life check.** Follow a founder's granddaughter from school to survey work and council appointment. Her appointment leaves a staffing gap in the survey office. If she later emigrates, preserve her family links and notify the player according to available information. A distant descendant can discover an inherited claim through a surviving deed. Display any gaps in the evidence.
+
+**Continuity check.** Reconcile the population between any two dates using births, deaths, settlement arrivals and permanent departures. A legal transfer of territory changes the reporting boundary. List that adjustment separately so the player can tell it apart from migration.
+
+## 7. Production, commerce and public finance
+
+### 7.1 • Who owns what
+
+Households receive wages, rents, distributions and support. Businesses hold cash, inventory, debts, equipment, premises rights and contracts. Governments collect authorized levies and fund works, wages, services, grants and debt. Keep municipal and realm budgets distinct. Show transfers between them once when consolidating. Use one accounting currency in the initial design. Local names and denominations can vary.
+
+**Operating rule.** At sale, identify seller, buyer, quantity, agreed price, point of transfer, payer of freight and taxes. Available stock excludes reserved orders. Dispatch moves goods into transit. Delivery updates the receiver and releases the reservation. Show where losses occurred. A road closure changes the arrival forecast and leaves the shipment with its current custodian.
+
+### 7.2 • From pasture to port
+
+| Chain | Intermediate decisions | Customer or consequence |
+| --- | --- | --- |
+| Grain → flour → bread | Reserve seed, harvest, store, mill and bake | Households and inns buy food. Poor storage can waste an excellent harvest. |
+| Pasture → wool → cloth | Allocate grazing, shearing, spinning and loom labor | Tailors, ships and exporters compete for cloth. |
+| Woodland → logs → timber | Balance regrowth, habitat, sawmill access and river haulage | Builders and shipwrights compete with winter fuel demand. |
+| Ore and fuel → metal → tools | Manage furnace capacity, smoke, skilled smiths and heavy freight | Better tools increase output where labor is limiting. |
+| Quarry → dressed stone → masonry | Inspect quality, waste, handling and shipment | Reuse excavation for walls or sell it to finance construction. |
+| Spider silk → thread → enchanted cloth | Choose trade, controlled harvest or expedition supply | Rare inputs can support an artisan district without making adventuring mandatory. |
+
+Farmers choose suitable crops and rotations within policy. Offer manual fields, livestock capacity, seasonal labor and reserve targets. Forecast food coverage using accessible edible stock divided by expected daily consumption. Show future harvests, expiry and uncertain imports separately. An isolated founder needs a reachable source before reserves expire. Warn during site selection.
+
+**Price and employment.** Sellers consider replacement cost, stock age, demand and competing offers. Buyers compare delivered cost, quality, arrival and trust. Use gradual adjustment and contracts to damp repeated swings. A workshop posts actual vacancies at offered wages. Report shortages of skilled applicants separately from low wages or inaccessible housing. Show production capacity beside actual throughput and the binding constraint.
+
+### 7.3 • Government intervention
+
+| Instrument | Player control | Consequence to preview |
+| --- | --- | --- |
+| Tax or tariff | Base, rate, exemptions, beneficiary, start and sunset | Expected collections, households affected and trade at risk |
+| Contract | Goods, quality, volume, deadline, destination and payment | Committed funds, capacity diverted and penalty terms |
+| Subsidy | Eligible purpose, ceiling, duration and review | Remaining authority, private contribution and effect after expiry |
+| Public enterprise | Prices, wage budget, supply priority and loss limit | Service delivered, cash subsidy, competition and vacancy risk |
+| Debt | Issuer, principal, repayment schedule, rate and collateral | Future obligations, missed-payment risk and affected services |
+
+**Purchase and resale.** Transfer lawful private enterprises with consent and transferable public businesses through sale or tender. Separate licenses, leased land and protected civic duties from transferable assets. Show an indicative range based on assets less liabilities, recent sustainable earnings and comparable sales. Owners can refuse or counter. Verify buyer funds and required approvals. Preserve staff, outstanding orders and transferable contracts unless revised terms were agreed. Record any retained debts explicitly.
+
+**Check.** Buy a forge for 600 crowns with 90 crowns of disclosed debt assumed separately. The seller receives 600. The business still owes 90. Deliver a pending tool order once. Sell the forge to its apprentice with a supply covenant. Future profits flow to the new owner and the property record preserves both sales.
+
+### 7.4 • Distress and recovery
+
+Forecast cash, committed purchases and due dates alongside operating surplus. Offer reserve policies, emergency procurement, deferral of discretionary works, negotiated repayment, loans, bonds, asset sales and external aid. A bank considers repayment capacity, collateral and past defaults. Missed obligations trigger notice, renegotiation and eventual enforcement according to the contract. Preserve privately held inventory during municipal insolvency. Give a failing town a route to relief, evacuation or orderly abandonment under GV04.3.
+
+## 8. Logistics, travel and international trade
+
+### 8.1 • Moving people and goods
+
+Choose direct trips or recurring services. A route specifies stops, service calendar, eligible cargo or passengers, vehicle, crew, fare, minimum reserve and fallback. Provide automatic operation for routine commerce. A player can fund public ferries, contract private carriage or grant a guild a route. Show access walks, boarding time, transfers and final delivery.
+
+| Mode | Valuable when | What can go wrong |
+| --- | --- | --- |
+| Porter or pack animal | Streets are narrow or steep | Limited load, rest and return time |
+| Horse, coach or ox wagon | Routes need speed, seats or payload | Fodder, stables, gradients, queues and turning clearance |
+| Barge or seagoing ship | Bulky goods cross long distances | Draft, tides, storms, crew, berth and warehouse limits |
+| Lift or inclined haulage | Levels differ sharply | Shared capacity, power, refuge and transfer delay |
+| Aerial or magical service | Distance or terrain justifies scarce resources | Landing access, weather, mana and opening windows |
+
+**Operating example.** A barge reaches a full grain warehouse. It can wait, divert to an authorized store or unload into available carts. The grain cannot feed households while still aboard. A convoy delayed at customs may miss a ship. Link the missed booking to the actual queue. Follow a vessel from shipyard through voyages, sale, renaming, retirement or salvage.
+
+### 8.2 • Cross-border trade
+
+Compare known destinations by expected net proceeds after purchase, freight, crew, loss, tolls, duties and return cargo. Time-stamp reported prices. Let a charter specify allowed goods, minimum margin, forbidden regions and how long a merchant may wait. Merchants make decisions from information they possess. A player watching a foreign market does not automatically inform a caravan.
+
+A treaty may waive import duty while preserving a private bridge toll. Show the clause and collector beside each charge. If borders close, apply safe-conduct terms to travelers already inside. Otherwise offer lawful storage, departure or negotiation. Each portal endpoint follows its local authority. The far side continues on the same calendar while disconnected. A recurring portal checks both endpoints before dispatch. Close new admissions before expiry, complete admitted crossings safely and retain stranded travelers in their actual settlement until a return route exists.
+
+**Check.** Follow a twelve-crate order by wagon, ship and lift. Sell eight and store four. Inspect all three carriers, the customs assessment and final buyer. Compare the same journey with and without observation. Inventory, scheduled fees and settlement knowledge must agree.
+
+## 9. Public services, utilities and magic
+
+### 9.1 • Coverage through real capacity
+
+A service needs a staffed provider, operating supplies, a reachable route or network and room for another user. Display eligible, reachable, served and waiting populations separately. Explain an unserved home by following the first missing link. Let governors target a service standard and spend within a cap.
+
+| Service | What the player builds or funds | When coverage fails |
+| --- | --- | --- |
+| Water and sanitation | Wells, aqueducts, cisterns, drains, sewers and waste crews | Distinguish a dry source, interrupted delivery and downstream contamination. Offer carts and temporary collection. |
+| Health and relief | Clinics, healers, shelters, food stores and care teams | Show wait time, missing supplies and unreachable patients. Prioritize urgent cases. |
+| Fire and rescue | Watch posts, bells, pumps, crews and firebreaks | Trace response and water availability. A second watch post may outperform a larger distant station. |
+| Safety and justice | Patrol areas, courts, mediation and holding facilities | Show reported incidents, unresolved cases, trust and access to hearings. |
+| Learning and faith | Schools, apprenticeships, temples, libraries and shrines | Explain language, cost, travel and staffing barriers. Provide secular alternatives for essential services. |
+| Recreation and culture | Taverns, commons, parks, theaters, archives and museums | Compare attendance, opening hours, crowding, revenue and neighboring noise. |
+
+### 9.2 • Mana distribution
+
+Distinguish personal casting, stored charges and sustained network loads. A trained healer can use personal reserves. A ward protecting a district draws continuous supply. Sustained effects require sufficient generation, storage discharge and local conduit capacity. The inspector traces source, bottleneck and destination. Reserve enough power to bring occupied lifts to safety before shedding decorative lighting.
+
+**Worked outage.** Sources provide 100 units per interval. An eastern conduit passes 30. The clinic requests 12, the lift 15 and lanterns 10. Local demand exceeds capacity by 7 even with abundant generation. Offer a wider conduit, a local store, conventional lamps or a revised schedule. Show storage depletion time. A mundane response remains viable without training another wizard.
+
+### 9.3 • Disaster response
+
+Detect a threat using available knowledge. Show uncertainty and likely affected sites. Offer prepare, shelter, evacuate, isolate and recover actions. Allocate beds, carts, responders and safe destinations. Reunite households and account for displaced people. Compare restoring the same street with relocating away from a floodplain. Respect disabled causes and preset protections, including during time jumps. A scenario must disclose any mandatory exception before play.
+
+## 10. Government, diplomacy and cultural life
+
+### 10.1 • The council table
+
+Choose who holds offices under the civilization's charter. Display eligibility, consent, skill, interests, conflicts and replacement rules. Appoint a qualified willing resident, hold an election where required or leave the office vacant. Advisors continue to age, maintain relationships and hold property. Record their recommendations, forecasts and outcomes for later review.
+
+| Scope | Delegable work | Escalate by default |
+| --- | --- | --- |
+| District | Repairs, stall permits, refuse schedules | Protected sites and forced relocation |
+| Settlement | Hiring, supply contracts, approved zoning and services | Debt, new taxes, large acquisitions and emergency spending above cap |
+| Realm | Intercity reserves, trade standards and shared funding | Treaty changes, succession, war and territorial transfers |
+
+Appoint or replace a governor from the settlement panel. Confirm authority, term, budget and reporting thresholds. A governor may refuse an unlawful order and must explain the relevant charter clause. On removal, preserve legal contracts and transfer the work queue to the successor. During a vacancy, essential operations continue under standing orders. Let players stay with one town indefinitely.
+
+### 10.2 • Agreements and political memory
+
+Propose clauses with named parties, territory, rates, responsibilities, access, term, remedies and renewal. Show affected roads, gates, households and revenue before signing. Each party accepts, rejects or counters according to knowledge, needs, trust and internal politics. Link a disputed payment to the exact amendment in force when it occurred. Offer restitution, arbitration, a replacement agreement or withdrawal. Keep negotiation viable with warfare disabled.
+
+A witnessed rescue, betrayal or prolonged exchange can change relationships. Witnesses teach descendants, guilds preserve contracts and annual festivals refresh shared memory. Show whose account survives and why an old grievance still matters. Personal memories may weaken while a signed deed persists. A long-lived elf can provide testimony to a guild or public inquiry with consent. Conflicting accounts remain visible.
+
+### 10.3 • A living civic calendar
+
+Create a commemoration from a historical entry. Choose organizers, date, recurrence, budget, venue, procession path, closures and alternatives for bad weather. Reserve performers, provisions and staff. Show which ordinary services lose workers. A family may hold a small observance even when the city cancels its parade. Display participation, spending, unmet demand and the event's later cultural significance.
+
+**Succession check.** Change rulers during a treaty dispute and a governor's infrastructure project. Verify that offices change hands according to the chosen mode, outstanding liabilities remain visible and a prior signatory stays in the historical record. A full dragon ordinarily negotiates from a lair. Default to independent status unless a world charter explicitly permits an exceptional civic arrangement. Draconians use ordinary residency rules.
+
+## 11. Knowledge, adventure and defense
+
+### 11.1 • Research through work and study
+
+Everyday practice supplies observations. Schools, libraries, guilds and mentors turn observations into techniques that can spread. Start with one optional research priority per council and let institutions split their funded effort across additional subjects as they grow. Display who is studying, what evidence is missing and what local work continues independently. Changing a priority preserves past discoveries.
+
+A surveyor studies a buried aqueduct. Masons understand its arches but the settlement lacks waterproof mortar. Options include local experiments, recruiting a specialist, learning under treaty or importing the relevant material. Track discovery, local ability to build, available supplies and actual adoption separately. Magical traditions can specialize in healing, enchantment, living structures, protection or transport. Each requires practice and instruction appropriate to the task.
+
+### 11.2 • Expeditions and breaches
+
+1. A mine opens into a spider cavern. Pause affected work and show what witnesses saw. Keep unexplored chambers hidden from ordinary reports.
+2. Seal the opening, divert a passage, fund containment, negotiate where possible or post a contract. Specify the objective, maximum reward, deadline, acceptable risk and salvage rights.
+3. Volunteers assemble at a tavern or guild. Warriors protect, rogues scout, clerics heal, wizards counter hazards and druids interpret habitats. Preview likely weaknesses. Allow alternate compositions.
+4. Follow a member or the whole party. Pan, orbit, cut away floors, pause or change global speed. Offer alerts for discoveries, retreat, casualties and return. The party chooses its tactics. The observational camera grants no extra knowledge to officials.
+5. Resolve rescue, payment, recovered property, injuries and access. A surviving colony may migrate. A sealed passage remains physically present. With hostile encounters disabled, offer survey, rescue and salvage objectives.
+
+**Death and estates.** For a first balance trial, allow three game days to bring a recoverable body or authorized magical anchor to a qualified cleric with sufficient resources. Show the deadline and travel estimate. Hold irreversible distribution of disputed assets until resolution, appoint temporary caretakers and keep dependents supported. Success restores the same person and closes the pending estate. Expiry completes succession. Respect mortality settings and pause preferences.
+
+### 11.3 • Castles designed by the player
+
+Start with a keep or draw a custom perimeter. Set floors, foundations, towers, gates, walls, stairs, corridors, courtyards and moat connections. Paint room purposes such as hall, kitchen, armory, treasury, archive, barracks, apartments and infirmary. Offer furnished templates and optional manual placement. Preview stairs, service doors, sight lines, potable water, storage, staffing and evacuation. Tour accessible rooms on foot and ride through courtyards.
+
+**Greywatch in three phases.** Build a stone yard and gatehouse using the hillside excavation. Open a secure store and cistern before adding the keep. Finish a public outer court while keeping private rooms restricted. Test a closed main gate with food deliveries, an evacuation order and reduced staffing. In peaceful play the same castle serves government, festivals, tourism and collections.
+
+### 11.4 • Optional conflict
+
+Maintain standing forces or reserves. Mobilization removes workers and competes for transport, provisions, healers and animals. Assign objectives, patrols, fallback lines, evacuation priorities and supply routes. Commanders manage engagements. Offer surrender, withdrawal, diplomacy and reconstruction. Preserve residents, titles, damaged sites and conflicting claims through occupation. Disable conquest and warfare independently of civic construction. No required progression path depends on victory.
+
+## 12. History, scenarios and creator tools
+
+### 12.1 • A world that remembers
+
+The archive links people, places, events, sources and surviving objects. Record permanent milestones, firsts, ownership changes, significant decisions, protected favorites and exceptional outcomes. Group routine activity into summaries. A player can pin an otherwise ordinary lantern. If it later becomes famous, preserve supported earlier facts and mark any unknown owners. Never manufacture a continuous chain of custody.
+
+Switch between world history and what a particular civilization knew on a chosen date. Date-stamp discovery separately from occurrence. In a successor game, inherit records physically recovered, taught by survivors or transferred under an agreement. An ancestral claim requires evidence under current law. An omniscient replay cannot grant the new settlement a map of a buried vault.
+
+| Output | Player controls | Integrity rule |
+| --- | --- | --- |
+| Illustrated book | Period, subjects, chapter order, captions, maps, portraits and family trees | Preview pages, identify reconstructions, credit the world creator and separate player commentary from records. |
+| Time-lapse video | Start and end, camera, speed, borders, routes, labels and chapter pauses | Show available coverage before export. Mark gaps and changes of timeline. |
+| Historical replay | Witness, location, event, camera and speed | Label captured footage, reconstructed scenes and text-only evidence distinctly. |
+| Playable branch | Available checkpoint, founding date, settlement or successor | Keep the original intact. Show the earliest playable checkpoint and the cost of advancing to a requested date. |
+
+Recommend seasonal rolling checkpoints and named era saves for testing. Display storage estimates, protect manually pinned records and let players review pruning before it affects optional recordings. Time jumps stop at configured events. A date may be viewable even when insufficient state remains to resume play.
+
+### 12.2 • Scenarios without programming
+
+Build a scenario by selecting a world or region, starting date, playable government, resources, allowed settings, objectives, failure conditions, branches and completion text. Link visual event cards using map selections and plain-language conditions. Preview next occurrences, missing references, repeated triggers, conflicts and unreachable goals. Test changes in a disposable copy. Publish dependencies and attribution with the scenario.
+
+**Scenario • The Last Ferry**
+
+| Event | Condition and action | Player evidence |
+| --- | --- | --- |
+| Start | A spring flood closes the old bridge. A ferry and two food stores survive. | Each bank shows residents, stores, safe access and expected shortage date. |
+| First warning | If either bank drops below three days of usable food, request council advice once per shortage. | Compare extra sailings, emergency purchase, a temporary crossing or local production. |
+| Recovery | Once both banks have dependable food access, start a continuous 90-day count. Reset on a qualifying interruption and explain why. | Show progress by bank and the last interruption. |
+| Completion | After one full season, award the title Keeper of the Crossing and preserve a commemorative entry. | Continue freely, export the story or replay from the initial checkpoint. |
+
+Separate enduring honors from offices or titles contingent on current conditions. Explain a revocation and preserve the dates of tenure. A scenario may offer partial success, recovery or an explicit end. In standard open play allow recovery or founding again after collapse.
+
+### 12.3 • Sharing and continuity
+
+Export worlds, scenarios, presets and blueprints separately. Include version, dependencies, creator credit, redistribution permissions, content summary and preview images. Inspect documents and data before import. Offer substitutions for missing decoration. Block activation of a missing rule or essential asset with an actionable dependency list. Keep original worlds untouched. Local copies diverge independently. Live multiplayer is outside this draft's assumed scope.
+
+## 13. Player interface, art and sound
+
+### 13.1 • From the realm to one doorway
+
+| View | Primary question | Primary actions |
+| --- | --- | --- |
+| Realm | Which settlements need attention? | Compare trends, open a governor's report, trace a route, inspect borders |
+| City | Where should I build next? | Draw, zone, budget, inspect demand, compare plans |
+| District | Why is growth or service failing here? | Filter sites, inspect rules, trace delays, delegate |
+| Street | What happens here throughout the day? | Follow, walk, ride, inspect a crossing, preview another hour |
+| Interior or underground | How do people reach this place? | Select floor, cut away obstructions, trace access, return to surface |
+| Archive | How did this happen? | Scrub dates, compare sources, open a participant, return to current time |
+
+Keep date, speed, treasury trend, residents, food cover and urgent issues visible by default. Let players pin other measures. Selecting a warning opens the affected place with the causal overlay. Preserve the previous camera, time setting and selection when leaving an inspection. A history scrub displays a conspicuous date and disables live construction until returning to the present.
+
+**Example notification.** “West Market has food for two days. Grain is waiting at East Gate. Inspect the queue, open the riverside depot or request another inspector.” Group related symptoms under that cause. Suppress repeated alerts until severity changes. Allow optional pausing for a favorite family, shipment or imminent deadline.
+
+### 13.2 • Interaction and accessibility
+
+Design first for PC mouse and keyboard. Provide remapping, accessible menus for shortcut actions, scalable text and interface density, independent audio levels, captions for informative sound, persistent alerts, camera sensitivity, reduced motion, adjustable panning and alternatives to long holds. Pair color with symbols, labels and patterns. Offer pause during planning and step-by-step previews. Test a complete founding session with audio off and without relying on hue.
+
+### 13.3 • Visual and audio direction
+
+Use a readable, stylized three-dimensional world with recognizable silhouettes at city scale and tactile materials at street level. Districts acquire character through climate, local craft, prosperity, maintenance and age. Distinguish active, closed, planned, damaged and protected structures through visible details. Use cutaways and quiet backgrounds to separate stacked levels. Keep the same entrances and landmarks recognizable when changing camera scale.
+
+Build sound from nearby activity. At dawn Lantern Street has wheels, harnesses and porters. During market hours voices, coins and stall awnings dominate. At dusk musicians start beside the fountain. Underground spaces soften distant surface noise. Music changes with season, place and civic occasion. Important alarms also have directional visual cues. Offer a clean capture mode that hides the interface and preserves playback controls on demand.
+
+## 14. Delivery scope, balance and validation
+
+### 14.1 • Recommended sequence
+
+The complete design describes the intended experience. Each playable milestone answers a specific question before adding more simulation cost. The sequence is a planning recommendation with no fixed release dates.
+
+| Milestone | Included work | Evidence required to advance |
+| --- | --- | --- |
+| A • The market road | One valley, founding camp, humans and dwarves, dirt and cobble, homes, farm, market, external supplier, basic treasury, one closure, saving and following a citizen | A first-time player can house and feed a family, explain an empty plot and restore a delayed delivery. |
+| B • Three neighborhoods | Forest, elves, underground halls, canopy, layered property, employment, family records, mixed zoning, lifts and desire paths | A closure affects the intended level. A player can diagnose it and walk the same route afterward. |
+| C • Lantern Street | Scheduled streets, customs, businesses, cargo transfers, tariffs, public ownership, utilities, working stalls and a foreign town | Follow the caravan and reconcile its goods, payment and return cargo through a save and reload. |
+| D • The breach | Surveying, castle construction, excavation, mana, parties, living creatures and optional hazards | A discovered cavern creates different viable outcomes with danger enabled and disabled. |
+| E • Generations | Governors, changing borders, succession, treaties, ships, historical records and successor civilizations | Recover a significant artifact from a player-built ruin and trace a family across a change of government. |
+| F • Creator and release testing | World sharing, scenarios, accessibility, exports, compatibility, extended balance and performance testing | Another player can open a copy, settle, complete an objective and export a truthful illustrated account without damaging the original. |
+
+Test vertical navigation, large population simulation and centuries of historical storage alongside the first milestone. Their feasibility affects every later stage. A production scope decision follows those results.
+
+### 14.2 • Starting values for a paper playtest
+
+| Variable | Trial value | What to learn |
+| --- | --- | --- |
+| Expedition | 24 residents in 8 households with 12 temporary household spaces | Can players experiment before needing permanent shelter? |
+| Food | 720 person-days at ordinary consumption, first local food available by day 15 on the recommended site | Can an isolated founder recover from one missed delivery? |
+| Starting funds | 1,000 crowns with a suggested road, water and food plan costing 600 before upkeep | Do players retain a meaningful second choice? |
+| Grace | First 30 calendar days, adjustable | Does protection expire with enough warning, including under acceleration? |
+| Early assistance | Aim for food access and one permanent household within ten minutes of active play | Can a newcomer discover the tools unaided? |
+| Undo | Full reversal for drafts and unstarted orders. Completed work uses visible salvage and restitution estimates. | Can players correct mistakes without duplicating paid wages, sold stone or occupied property? |
+
+These values are experiments. Check every origin for a viable opening. A buried settlement might rely on fungi and water storage, while a merchant expedition depends on a known road. Report the earliest expected shortage before departure.
+
+### 14.3 • Save integrity and simulation scale
+
+- Offer named saves, rotating autosaves, separate branches and recovery from an interrupted write. Preview world date, ruler, settlement, required content and version before loading. Keep an untouched copy when upgrading older saves.
+- Preserve identities, relationships, agreements, ownership, cargo, pending orders and the calendar across save and load. A change in camera or favorite status must never create resources or alter outcomes by itself.
+- Benchmark 100, 1,000 and 10,000 active residents, then test higher populations and distant settlements. Measure responsiveness, delayed decisions, route recalculation, save size, load time and historical growth. These are test sizes, not promised limits.
+- Compare a watched and unwatched shipment, a paused and uninterrupted customs transaction, and ten years at different speed settings. Preserve contractual and physical outcomes where the same decisions apply. Explain any coarse historical estimates.
+- Exercise a thousand-year archive containing branching families, renamed buildings, seasonal festivals, ships and amendments. Verify that protected evidence remains accessible and that a new civilization cannot use undiscovered facts.
+
+### 14.4 • Decisions that depend on evidence
+
+| Risk | Experiment | Fallback to evaluate |
+| --- | --- | --- |
+| Too many controls | Watch newcomers build without coaching. Record the first point of hesitation. | Collapse infrequent settings and improve contextual examples. |
+| Unmanageable logistics | Compare manual routing with automatic service on the same food shortage. | Improve defaults and give players policy-level controls. |
+| Scale overwhelms individual stories | Follow a favorite citizen across distant regions and accelerated years. | Reduce distant update frequency while preserving identity, commitments and traceable outcomes. |
+| Historical recording grows too quickly | Measure captured and reconstructed coverage across centuries. | Budget optional recordings separately from essential event and ownership records. |
+| Vertical cities become unreadable | Ask players to locate a tenant, unloading point and broken support at one map position. | Add guided layer isolation and side views. |
+| Peaceful play stalls | Complete a capital and a cultural milestone without warfare, compulsory adventures or personal exploration. | Add civilian trade, study or construction routes to blocked requirements. |
+
+Engine choice, hardware targets, content counts, final balancing, staffing, delivery dates, commercial model and the distribution service remain production decisions. No performance result or implementation is implied by this design.
+
 ## Design review and playtest scenarios
 
 These are proposed checks for future prototypes. They can also be walked through on paper before development.
@@ -1492,15 +2117,9 @@ These are proposed checks for future prototypes. They can also be walked through
 | F. Growth without gridlock | Send mine carts and grain across a narrow bridge. Compare a bypass, a road upgrade and a local smithy. | Queue length, food stocks and delivery times explain which solution helped and why. |
 | G. A city under stress | Break the only trade connection for a short period and restore it. | The player sees reserves falling. Existing cargo persists. Deliveries recover without duplicated stock or instant mass abandonment. |
 
-### Later design topics
+### Review baseline
 
-Revisit each topic when its chapter comes up. These questions do not block the Game Vision review.
-
-1. **Founding.** GV05.2 confirms single or mixed expeditions. Balance starting supplies and professions for each origin.
-2. **Time.** WS09.1 confirms one clock for daily routines and generational change. Validate normal day length and accelerated simulation against the same calendar.
-3. **Ownership.** Which businesses can change hands, and how should purchase offers, sale prices and outstanding obligations work under GV01.2?
-4. **Growth.** WS10.1 confirms multiple expansion routes. Balance initial claim sizes and costs. Check whether a player can reach essential resources without a forced growth strategy.
-5. **Scale.** Is the desired endgame a detailed town of thousands or a metropolis of hundreds of thousands? Choose a target before promising a particular level of individual detail.
+Use Chapters 7 and 14 for the working ownership, founding, scale and validation decisions. Use WS09 for the shared clock and WS10 for territorial expansion. The following log records decisions at the time of each review.
 
 ### Draft history
 
@@ -1546,3 +2165,8 @@ Revisit each topic when its chapter comes up. These questions do not block the G
 - **v0.2, review 38** confirms WS12.2 and adds the Ironcrest descent investigation. WS12.3 opens with legendary artifacts and lost knowledge.
 - **v0.2, review 39** confirms WS12.3 and traces the Lantern of First Light across 3,000 years. WS12.4 opens with archive navigation and replay access.
 - **v0.2, review 40** confirms WS12.4, prioritizes illustrated histories and retrospective time-lapse videos, closes WS12 and opens WS13.
+- **v0.2, review 41** confirms all fifteen editor decisions, adds the Ironcrest visual scripting example, closes World Structure and opens Road Construction.
+- **v0.2, review 42** confirms all twelve RC01 decisions including Option D, adds the phased capital example and opens RC02 for review.
+- **v0.2, review 43** confirms all twelve RC02 decisions including both Option D selections, follows a meadow shortcut through public adoption and opens RC03.
+- **v0.2, review 44** confirms all fourteen RC03 decisions including Option D, follows Lantern Street through a full daily cycle and opens RC04.
+- **v0.2, review 45** confirms all fifteen RC04 decisions including both hybrid choices, adds the East Gate customs transaction, completes the remaining foundation drafts and extends the document through Chapter 14 under delegated design direction.
