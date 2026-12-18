@@ -515,15 +515,401 @@ The first review covers the decisions that shape a city. Detailed combat, spell 
 
 **From the brief.** Forests can support elven homes, mountains can hold dwarven settlements, and wilderness can contain creatures and dungeons. The surroundings should give the player reasons to draw different cities on different maps.
 
-### 2.1 World scale and boundaries | Current discussion
+### WS01 • World size, scale and boundaries | Confirmed
 
-**Confirmed constraints.** F02 establishes a large continuous map. CIV01 gives nearby settlements detailed simulation and distant powers simplified simulation. REC07 preserves geography and history across successor civilizations. The scope of the playable map is separate from how much land the player governs.
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| WS01.1 | Seamless continuous world (Option C) | Every civilization occupies a physical location the player can eventually visit. A cross-border journey proceeds without switching regional maps. Travel access and permission to build remain separate. |
+| WS01.2 | Selectable world sizes | Offer multiple sizes, including very large worlds if technical testing supports them. |
+| WS01.3 | Detail by distance and importance | Follow an individual journey in detail while distant economies and ecosystems advance at lower detail. Preserve identities, locations and consequences across transitions. |
+| WS01.4 | Configurable boundaries | Default to natural boundaries on conventional maps. Offer east-west wrapping for circumnavigation. |
+| WS01.5 | Selectable geography | Offer configurations such as continents, archipelagos, inland seas, mountain kingdoms and riverlands. |
+| WS01.6 | Consistent physical scale | Buildings, people, vehicles, roads and terrain use compatible real-world proportions across planning and street views. Travel pacing is a separate balancing decision. |
+| WS01.7 | Shared vertical space | Underground, surface and elevated environments occupy the same physical world. Actual entrances and connections determine travel between elevations. |
+| WS01.8 | Cameras and bookmarks | Support world, regional, city, district, street and underground views, first- and third-person ruler exploration, citizen and caravan following, party and military spectating, overlays and saved camera locations. |
 
-**Open choice.** Can players eventually travel to and establish settlements in every distant kingdom on the same map, or do some powers remain beyond the playable boundary? Exact dimensions and settlement capacity await performance testing.
+**Simulation continuity.** CIV01 governs how much detail is simulated. WS01.1 governs where the player can go. Use five levels of detail for the viewed area, its surroundings, distant settlements, distant kingdoms and uninhabited wilderness. A foreign city remains geographically present even when its economy is summarized. Following a subject brings its surroundings into detailed view. Preserve the identities of favorite citizens, families, parties and historical figures.
+
+**Unvalidated size targets.** Explore square maps with sides of 4, 8, 16, 32, 64, 128 and 256 km, plus custom sizes. Begin evaluation at 16 and 32 km. Maximum dimensions, settlement capacity, detail thresholds and travel speeds require testing.
+
+#### Follow a merchant caravan from market to market • Design priority
+
+**Confirmed experience.** Select a caravan leaving a home market and follow it continuously through the countryside, across a border and into a foreign city. The far end of the route is a working city that the player can inspect. Observing it confers no governing authority.
+
+**Proposed review journey.** A caravan loads twelve crates of tools at Copperdeep. Follow the wagons over the river and through a mountain pass. Bookmark the pass, jump back to the capital to approve a bridge repair, then resume following the caravan. A delay at the foreign gate has left the wagons queued outside. Follow them through the streets to the receiving market and inspect the delivery.
+
+- The camera can stay with the caravan for the whole journey. Crossing a simulation boundary never substitutes a generic wagon or ends the trip.
+- Leaving the camera elsewhere does not stop travel. Returning shows the correct elapsed progress, including delays. Jumping to a bookmark moves only the camera.
+- With no losses or intermediate sales, twelve crates leave the source once and reach the destination once. During transit they belong to the shipment. A blocked route delays arrival even when nobody is watching.
+- For a wrapping map, repeat the trip across the east-west seam. Camera tracking and route distance remain continuous.
+
+### WS02 • Procedural world generation | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| WS02.1 | Reproducible seeds | Enter or generate a master seed. Override individual seeds for geography, terrain, climate, resources, underground features, magic, creatures, civilizations or history. Preserve the settings and generator version needed to reproduce a world. |
+| WS02.2 | Presets and advanced settings | Start with a world preset or customize environmental, magical, settlement and historical parameters. |
+| WS02.3 | Connected generation rules | Geology and elevation influence rivers, climate and resources. Those conditions shape habitats, settlement sites and trade routes. Magical exceptions can have identifiable causes. |
+| WS02.4 | Interactive preview | Inspect regions, compare candidate sites and switch among terrain, climate, resources, politics, history, trade, threats and settlement suitability overlays. Allow limited information for discovery-focused play. |
+| WS02.5 | Component locks | Preserve a favorite landscape while rerolling civilizations or history. Preview dependent changes. If requested changes conflict with a lock, explain the conflict before proceeding. |
+| WS02.6 | Validation and warnings | Check connectivity, founding viability, terrain conflicts and access to essentials. Distinguish a challenging but playable start from a broken map. Offer adjustments or regeneration. |
+| WS02.7 | Portable world creation | Save, import, export and share seeds with reproduction settings, reusable generation templates and complete generated worlds before player settlement. |
+| WS02.8 | Share living worlds | Download a world another player has developed and found a new civilization within its existing geography, settlements and history. |
+
+#### Founding a civilization in another player’s world • Design priority
+
+**Confirmed experience.** A shared living world includes the consequences of play. Its settlements, abandoned works and recorded events give the next player a distinct starting point. Founding a new civilization adds a chapter to that world’s history while preserving earlier civilizations and their accomplishments.
+
+**Proposed flow.** Open an imported world in World Manager. Preview its age, founding opportunities and known neighbors. Choose a starting site and founding party through GV05.2. Start an independent local copy. Existing kingdoms continue under simulation control. The original creator’s save remains unchanged. Live multiplayer and synchronization are separate decisions.
+
+**Example for review.** A player exports a world in year 700. Greywatch Castle stands abandoned on the river bend. A second player founds a port downstream, trades with a surviving mountain kingdom and sends adventurers upriver. They enter the original triangular courtyard and find the kitchen stair. If the first player already recovered the royal banner, its history remains available but the banner cannot be looted twice.
+
+**Proposed checks**
+
+- Compare the export and import before founding. Verify the date, borders, buildings, rulers, chronicle and location of unique artifacts. A seed alone cannot restore these player-made changes.
+- Advance the imported copy and verify that the source save is unchanged. Check that a chronicle search distinguishes the original founding from the new arrival.
+- When no viable site remains, explain the constraint before setup. Never clear an existing settlement silently to make room.
+- Reproduce a generated world with the same seeds, settings and generator version. Reroll history with geography locked and verify that coastlines, rivers and mountain passes remain in place.
+
+**Open details.** Decide how to handle missing custom assets, version compatibility, attribution, resharing permissions and what imported history a newly founded civilization can see.
+
+### WS03 • Continents, oceans, islands and waterways | Confirmed
+
+| ID | Decision | Gameplay consequence |
+| --- | --- | --- |
+| WS03.01 | Diverse landmasses and coastlines | Continents, islands, archipelagos, sheltered bays and straits offer different founding and trade opportunities. Entire landmasses may remain undiscovered until explored. |
+| WS03.02 | Navigable seas | Depth, currents, reefs and hazards influence ship routes and viable harbor sites. A shallow crossing suitable for a ferry may block a loaded merchant ship. |
+| WS03.03 | Working rivers | Rivers support commerce, passenger travel, irrigation, industry and settlement growth. |
+| WS03.04 | Simplified dynamic water (Option B) | Represent changes in flow and water level from rainfall, snowmelt, drought, withdrawals, storage and diversions. Add local detail where it affects decisions. |
+| WS03.05 | Shared watersheds | Upstream dams, withdrawals and releases can affect downstream farms, shipping and relations between civilizations. |
+| WS03.06 | Player-built waterways | Excavate ponds and lakes, draw canals and build dams and reservoirs. Terrain and water supply determine whether they fill and remain usable. |
+| WS03.07 | Water quality | Track contamination separately from volume. Show sources, affected users and options for prevention or treatment. |
+| WS03.08 | Modular ports and harbors | Arrange waterfront facilities individually. Berths, access depth, workers, storage and inland connections determine throughput. |
+| WS03.09 | Persistent individual ships | Follow a named vessel, inspect its crew and cargo, and trace voyages and changes of ownership throughout its life. |
+| WS03.10 | Maritime exploration | Fund expeditions, discover new lands and routes, dispatch rescue missions and revisit wrecks for investigation or salvage. |
+| WS03.11 | Underwater civilizations | Include aquatic populations, submerged settlements and trade with surface ports in the long-term vision. This feature may be deferred to a later development phase. |
+| WS03.12 | Configurable maritime emergencies | Apply GV04.2 controls to each maritime threat. Players can independently enable, disable and adjust the frequency and severity of individual hazards. |
+
+#### A ship’s life from launch to final voyage • Design priority
+
+**Confirmed experience.** Select a ship at the dock, follow its journey to a foreign port and inspect the same vessel years later under a different owner. The ship retains its history across voyages, owners and crews. Its past belongs to the vessel and remains accessible after a sale.
+
+**Proposed ship register.** Favorite a vessel from its profile. The overview shows the builder, launch date, home port, owner, captain, crew, condition and current destination. The voyage log links departures and arrivals to routes, cargo manifests and significant incidents. The ownership timeline shows who held the ship during each voyage. A name change preserves the former name for searches.
+
+**Illustrative history of The Wandering Star**
+
+| Year | Event | What a player can revisit |
+| --- | --- | --- |
+| 84 | Silverwater Trading commissions the ship at Eastport. | Shipyard, first owner and launch record |
+| 85 | Captain Elara Stormwind delivers iron to Port Azure. | Original captain, crew, route and delivered cargo |
+| 103 | The Harbor Guild buys the vessel and renames it Dawn Treader. | Both names, transfer date and the voyages of each owner |
+| 109 | The ship rescues a stranded expedition. | Survivors and the rescue entry in the World Chronicle |
+| 132 | A reef collision ends its final voyage. | Last known position, wreck and subsequent salvage history |
+
+**Proposed review checks**
+
+- Follow a departure through a canal lock, across open water and into a foreign berth. Switch to the capital mid-voyage and return. The ship’s position, delays, crew and cargo reflect elapsed simulation time.
+- Sell and rename a favorite ship, then reload the save. The favorite still points to the same vessel. Earlier manifests retain their original owner and captain. The new owner appears on later voyages.
+- After a wreck, retain the voyage log and link recovered artifacts to the wreck. A salvaged item cannot be recovered twice.
+
+#### Proposed watershed test
+
+A town fills a reservoir upriver from a foreign port. Falling water leaves a cargo ship unable to clear a shallow reach while ferries pass. Let the player trace the delay to the reservoir and compare slower filling with a controlled release. Once the channel is deep enough, the same ship can resume its journey. Test pollution separately so navigable water can still be unsafe to drink.
+
+### WS04 • Terrain, elevation and terraforming | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| WS04.01 | Hybrid terrain representation (Option C) | Use conventional surfaces for broad landscapes and localized three-dimensional terrain for excavation, overhangs, tunnels and chambers. This is the preferred direction pending technical validation. |
+| WS04.02 | Precise terrain tools | Raise, lower, flatten, smooth, grade, terrace, excavate, fill and restore selected ground. Support adjustable brushes, drawn boundaries, contours, snapping, numeric elevations and slopes, previews and undo. |
+| WS04.03 | Hybrid earthworks (Option C) | Plan instantly, including while paused. Preview labor, hauling, materials, cost, duration and affected structures. Once authorized, crews perform the work over time. Allow optional instant completion through settings. |
+| WS04.04 | Recover excavated materials | Use suitable stone from a castle site in its own walls. Reuse materials on site, stockpile them, sell them or transport them to other projects and settlements. |
+| WS04.05 | Foundations for uneven ground | Suggest a suitable foundation and show its cost. Allow compatible alternatives such as stepped foundations, stilts, retaining walls and excavated platforms. |
+| WS04.06 | Roads across difficult terrain | Offer automatic terrain adjustment, manual elevation and grade controls, bridges, tunnels, switchbacks and cut-and-fill. Slope and load affect travel. |
+| WS04.07 | Configurable stability and erosion | Excavation and drainage can change slope stability and erosion risk. Preview known risks and mitigation. Honor individual disaster settings. |
+| WS04.08 | Property and preservation | Check land rights, borders, protected habitats and historic sites. Identify affected parties and available permissions or negotiations before work begins. |
+| WS04.09 | Magical earthworks | Offer trained specialists and mana-powered terrain shaping alongside conventional crews. Keep traditional methods viable. |
+| WS04.10 | Historical landscapes | Record major works in the chronicle and let players compare historical maps of terrain, river courses, coastlines and construction sites. |
+
+#### Building Greywatch from the mountain • Design priority
+
+**Confirmed experience.** Cutting the castle plateau produces usable material. The player can direct suitable recovered stone into the modular castle project. Local stone reduces the need to purchase or haul stone from elsewhere.
+
+**Proposed project workflow.** Select the plateau and draw the castle footprint. The preview separates estimated usable stone from soil, rubble and other materials. Choose “Reserve stone for Greywatch” and a surplus destination. Crews expose stone as they excavate. Masons prepare blocks, and builders use them as each section becomes ready. The player can inspect the source of the blocks and compare the final yield with the survey.
+
+| Illustrative project ledger | Usable stone blocks |
+| --- | ---: |
+| Produced from the excavation after processing | 1,200 |
+| Used in the curtain wall | 700 |
+| Used in the keep | 400 |
+| Remaining in the town stockpile | 100 |
+
+**Proposed review checks**
+
+- Preview and cancel the plateau. No stone enters inventory. Actual production begins with excavation.
+- Reserve the stone for the castle. Other projects cannot spend the same blocks. If the yield falls short, show the deficit and allow the player to wait, import stone or revise the design.
+- Route the surplus into storage. Verify that only 100 blocks remain available in the example and that restoring the slope requires fill. Repeated excavation cannot duplicate stone.
+- Open Greywatch’s chronicle entry and compare the original mountainside with the finished plateau, keep and walls. Preserve that comparison after the castle becomes a ruin.
+
+**Open for detailed design.** Determine surveying accuracy, processing yields, handling costs and how undo works once materials have been sold or incorporated into buildings.
+
+### WS05 • Biomes, climates and ecosystems | Confirmed
+
+| ID | Decision | Gameplay consequence |
+| --- | --- | --- |
+| WS05.01 | Diverse natural and fantasy biomes | Regional landscapes offer different resources, hazards and opportunities, from coastal mangroves to enchanted woodlands. |
+| WS05.02 | Distinct underground and aquatic biomes | Cavern forests, subterranean lakes, reefs and deep waters can support distinct ecosystems. Playable aquatic settlements remain a long-term feature under WS03.11. |
+| WS05.03 | Local environmental conditions and microclimates | Elevation, light, rainfall, soil, groundwater and mana can make two nearby sites suitable for different activities. |
+| WS05.04 | Flexible environmental preferences | Peoples have typical preferences and individuals can differ. Physical requirements determine whether a home is feasible. |
+| WS05.05 | Ecosystems evolve across generations | Forests mature, species migrate, habitats decline and damaged landscapes can recover. |
+| WS05.06 | Hybrid vegetation simulation (Option C) | Track developed areas, important forests and significant trees in detail. Simulate distant ordinary woodland in aggregate while preserving individual landmarks and historic changes. |
+| WS05.07 | Named and protected trees | Name individual trees, grant protection and inspect their histories across centuries. |
+| WS05.08 | Crop suitability | Climate, soil and local growing conditions influence yields, encouraging regional specialization and trade. |
+| WS05.09 | Environmental history | Compare past and current landscapes to trace changes caused by logging, farming, mining, urban growth and magic. |
+| WS05.10 | Active restoration | Undertake projects such as reforestation, wetland repair, soil recovery or magical purification. Recovery can take generations. |
+| WS05.11 | Optional long-term climate change | Configure long-term climate shifts independently of ordinary seasons and weather. |
+| WS05.12 | Environmental overlays | Inspect climate, soil, water, vegetation age and density, biodiversity, pollution, erosion, mana, corruption and historical changes. |
+
+#### The life of a named tree • Design priority
+
+**Confirmed experience.** Players can name a particular tree, protect it and return hundreds of years later to inspect its history. Its identity must survive distant simulation, changes to the surrounding district, and saving and reloading the world.
+
+**Proposed example • Founders’ Oak**
+
+| Year | Tree history |
+| --- | --- |
+| 1 | The founding families plant a silver oak beside their temporary camp. |
+| 86 | A descendant names it Founders’ Oak. The council grants protection. |
+| 214 | The road authority reroutes a boulevard around the oak. The player can compare both street layouts on the historical map. |
+| 408 | The first canopy walkway opens in its branches. The tree record links to the builders and the district it connects. |
+| 536 | During Founder’s Day, a visitor opens the oak’s history and sees the original camp map beside the modern square. |
+
+**Proposed behavior and checks**
+
+- Keep naming and protection independent. The inspector shows species, age, health, protection status, supported structures and dated events. Distinguish estimated age from the first documented sighting.
+- Exclude protected trees from automatic clearing. When a road or excavation would remove one, highlight the conflict and offer an alternate route or an explicit protection review before work begins.
+- Move the camera to another continent for decades, then reload. The original oak retains its name, age, protection and history even if the surrounding forest has changed.
+- Protection governs development. Whether the tree can succumb to age, disease or an enabled disaster remains a design choice. If lost, preserve its location and history in the chronicle. A replacement tree begins its own record.
+
+### WS06 • Underground world and geological layers | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| WS06.01 | Continuous elevations (Option C) | Excavate at any supported height. Name and bookmark working elevations for quick navigation. A sloping road can cross several of them without a floor transition. |
+| WS06.02 | Local geology | Material hardness, stability, permeability and yield affect tools, time, cost and recoverable resources. Geological formations vary by location. |
+| WS06.03 | Precision excavation | Draw tunnels, chambers, ramps, shafts and stairs. Specify elevation, dimensions and slope. Reserve support pillars, seal openings and refill excavations. |
+| WS06.04 | Three excavation modes | In the default hybrid mode the player lays out main routes and halls while developers excavate individual lots. Automatic and manual modes allow more or less private excavation within permitted boundaries. |
+| WS06.05 | Underground transport | Connect districts with stairs, ramps, lifts, mine carts, freight tunnels, canals and ferries. Capacity and cargo limits affect jobs, trade and evacuation. |
+| WS06.06 | Configurable stability | Inspect spans and weak points. Preserve natural pillars or add reinforcement. Apply the selected cave-in and subsidence settings. |
+| WS06.07 | Configurable air and temperature | Model district ventilation, smoke, air quality and heat at a simplified level. Allow players to disable ventilation requirements. |
+| WS06.08 | Lighting and visibility | Light affects residents according to their needs. A player-only visibility aid illuminates known spaces on screen without changing living conditions or revealing secrets. |
+| WS06.09 | Dynamic underground water | Extend WS03 to aquifers, lakes and underground rivers. Excavation can cause flooding. Pumps, barriers, floodgates and drainage provide responses. |
+| WS06.10 | Discoveries grounded in the world | Excavation exposes actual geological features, ruins, dungeons and neighboring settlements consistent with the world and its history. |
+| WS06.11 | Underground viewing tools | Use precise elevation controls, cutaways, vertical sections, isolated chambers and overlays for infrastructure, hazards, resources and connections. |
+| WS06.12 | Monumental architecture | Design vaulted halls, cliff dwellings, multilevel bridges, palaces, statues, harbors and strongholds within the excavated space. |
+| WS06.13 | Fully underground civilization | Found and sustain a civilization indefinitely without discovering or settling the surface. Reaching it can be an accidental historic event. |
+
+#### First light above Stonehold • Design priority
+
+**Confirmed experience.** A dwarven civilization can thrive for centuries underground. An ordinary mining project can become the first expedition ever to reach the surface. Discovery depends on where the crew digs. Players who stay below can keep playing indefinitely.
+
+**Proposed playthrough**
+
+| Year | What happens |
+| --- | --- |
+| 1 | Families arrive by a cavern passage beside a freshwater lake. The camp supplies the first mushroom growers, fishers and builders. |
+| 147 | Freight lifts connect deep forges to terraced housing. A canal carries food across the lake. Generations know the vaulted market as the heart of their world. |
+| 386 | A surveyor follows a seam uphill. The gallery breaks through a thin hillside into daylight. The player can follow the crew to the opening and see the valley from the miners’ position. |
+| 387 | The council may seal the entrance, guard it or sponsor a surface expedition. The chronicle records the breakthrough, its location and the crew, even if the opening is resealed. |
+
+**Proposed checks**
+
+- Generate an isolated start with no surface road, imports or open sky. Verify local food, water, building materials, light and viable air circulation when enabled. Basic progression must not require a surface-only resource, crop or tutorial action.
+- Under restricted discovery, check previews, cross sections, advisor messages, bookmarks and historical records for accidental disclosure of the surface. Simulate events above ground independently. The breakthrough reveals the immediate surroundings, leaving distant geography undiscovered.
+- Compare two routes through the same mountain. A tunnel that stays inside the rock triggers no discovery. A gallery that opens onto the valley creates a real route in both directions. Record first discovery once, including across save and reload.
+- Preserve the opening as a historical location. A later generation can visit the exact place where its ancestors first saw daylight.
+
+### WS07 • Treetop and elevated civilizations | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| WS07.01 | Full elevated settlements | Plan housing, markets, public services, industry and civic spaces throughout forests, cliff faces and suspended districts. |
+| WS07.02 | Measurable tree capacity | Inspect each supporting tree’s size, species, health, existing loads and remaining capacity before adding structures. |
+| WS07.03 | Three construction modes | Hybrid is the default. The player builds main routes, major platforms and public works. Developers add individual platforms and buildings within zones. Manual mode lets players prepare every platform. Automatic mode allows developers to create local connections and platforms throughout suitable zones. |
+| WS07.04 | Continuous elevations | Name and bookmark working heights. Build between them and follow trips across the canopy. |
+| WS07.05 | Elevated transport | Connect districts with footbridges, freight lifts, suspended routes and aerial services. Show which connections can carry people, heavy cargo or both. |
+| WS07.06 | Living architecture | Druids can guide growth into bridges, rooms and other structures. Traditional construction, accelerated growth and combinations remain available. |
+| WS07.07 | Living supports | Tree health, structural loads and damage to roots affect safety. Show which platforms, routes and residents are exposed. |
+| WS07.08 | Long-term cultivation | Plant and tend trees for future development. A protected grove can become a neighborhood generations later. |
+| WS07.09 | World Trees | Rare, configurable World Trees can sustain entire civilizations and preserve the ruins of earlier societies in their branches and trunks. |
+| WS07.10 | Floating settlements | Develop naturally floating islands. Artificial floating cities are a later-phase goal, with magical supply and maintenance requirements to be designed. |
+| WS07.11 | Configurable emergencies | Apply disaster and response controls to canopy hazards. Plan alternate bridges, evacuation lifts and safe gathering areas. |
+| WS07.12 | Independent elevated civilizations | Sustain housing, food, water, construction and transport entirely above the surface. No mandatory trip to the forest floor. |
+| WS07.13 | Independent vertical territories | Different governments may occupy the canopy, surface and underground at the same location. A single multicultural government may also administer all three. Shared routes and services are possible. |
+
+#### Reclaiming the elven city inside a World Tree • Design priority
+
+**Confirmed experience.** A new civilization can discover and reclaim the surviving platforms, chambers and temples of an ancient elven civilization within a living World Tree. Its history connects the earlier builders, the tree’s own growth and the new settlements.
+
+**Proposed playthrough • The bells of Aeltharion**
+
+1. **Find a way in.** While restoring a lower freight landing, workers uncover an elven stair enclosed by centuries of new growth. The tree’s history names a lost city but gives no map of its interior.
+2. **Follow the explorers.** Watch a party ascend the stair to a silent bell tower. Its balcony overlooks abandoned homes and a temple across a broken bridge. The expedition records the route and returns with a bell bearing the old city’s crest.
+3. **Choose what to restore first.** The surviving branch can support a light footbridge. A freight crossing requires another support. Grow a living arch over time or route supplies through a longer chain of existing platforms.
+4. **Bring residents back.** Once access and structural capacity permit, reopen a residential terrace. Preserve the temple, restore it to public use or defer work. Unexplored chambers remain available to later expeditions.
+5. **Connect both histories.** A newly appointed bell keeper can trace the tower to its original builders. Record the first ringing in centuries as a separate event linked to the restoration. Keep the original settlement and the new civilization distinct in the chronicle.
+
+**Proposed review checks**
+
+- Revisit a partially reclaimed tree after several generations. Repaired routes, occupied homes, unopened rooms and recovered artifacts retain their states. A second expedition cannot retrieve the same bell.
+- Protect the tree while permitting an approved restoration. Preview root or branch damage before work begins. A new occupant does not erase a structure’s earlier history.
+- Place an independent surface settlement beneath the canopy. Switching layers shows who governs each site. Zoning an elevated market leaves the surface town’s zoning untouched. Specific permits and shared access agreements remain open for WS10.
+
+### WS08 • Natural resources and resource distribution | Confirmed
+
+| ID | Decision | Gameplay consequence |
+| --- | --- | --- |
+| WS08.01 | Broad resource categories | Natural, agricultural, industrial and magical materials supply construction, households, trade and manufacturing. Specific materials and recipes remain open. |
+| WS08.02 | Regional distribution | Geography, geology, climate and magical conditions shape availability. A recommended start provides the essentials while regional differences encourage trade. |
+| WS08.03 | Physical deposits | A mineral vein occupies a three-dimensional formation. Mines approaching it from opposite sides draw from the same remaining quantity. |
+| WS08.04 | Configurable depletion and regeneration (Option C) | Default to finite mineral deposits, ecological renewal of biological resources and resource-specific magical renewal. Offer abundance, depletion and regeneration controls, including unlimited deposits. |
+| WS08.05 | Discovery and uncertainty | Prospecting and surveys reveal estimated location, depth, quantity and confidence. Exploration and extraction refine the estimates. |
+| WS08.06 | Extraction industries | Private and public operators can use methods suited to the site, from surface gathering and quarrying to deep mining and magical extraction. |
+| WS08.07 | Material quality | Grade, purity and condition affect processing yield, suitability and value. Automate routine selection while allowing detailed inspection. |
+| WS08.08 | Separate mineral rights | Surface ownership and underground extraction rights can belong to different parties. Show the applicable rights before work begins. WS10 will cover permissions. |
+| WS08.09 | Salvage, recycling and reuse | Recover useful material from abandoned settlements, wrecks, demolition and discarded goods. Condition affects what can be reused directly, reprocessed or sold. |
+| WS08.10 | Strategic reserves | Set minimum stocks, surplus exports, emergency imports and release policies. Delegate execution to governors or advisors within their authority and budgets. |
+| WS08.11 | Legendary resources | Configure the occurrence of rare or unique materials during world generation. Their discovery can shape trade and diplomatic relations. |
+| WS08.12 | Resource maps and history | Inspect survey coverage, quality, depth, remaining supply, extraction and depletion estimates, renewal, rights, routes, stockpiles, shortages and historical production. Distinguish survey estimates from confirmed finds. |
+
+#### A second life for abandoned settlements and shipwrecks • Design priority
+
+**Confirmed experience.** Recover and reuse materials from physical remains in the world. A successor civilization can use the stone of a fallen settlement or the surviving timbers and fittings of a wreck in its own construction.
+
+**Proposed workflow.** Survey the site, inspect likely yields and transport costs, mark features to preserve, then assign recovery crews and destinations. Show how removing material affects the remaining structure and what later restoration would require. Recovered cargo, reusable components, recyclable scrap and unique artifacts have separate outcomes.
+
+| Site | Player decision | Lasting result |
+| --- | --- | --- |
+| Greywatch Castle | Preserve the gatehouse and recover fallen wall blocks for a riverside quay. | The gatehouse remains explorable. The cleared rubble no longer supplies stone. Restoring the wall later requires replacement blocks. |
+| Wreck of the Dawn Treader | Recover bronze fittings for a ferry, send damaged metal to a foundry and preserve the ship’s bell. | The ferry uses the recovered fittings. The bell retains its link to the vessel and its earlier name, The Wandering Star. The wreck remains a marked site. |
+
+**Proposed review checks**
+
+- Recover 120 usable blocks. Deliver 80 to the quay, hold 30 in reserve and sell 10. The original site and available inventory cannot supply those blocks again. Verify the same balances after saving and reloading.
+- Recover the bell once. Its history links to the final voyage, wreck, recovery crew and current location. A second expedition can retrieve only what remains.
+- Load a shared living world after partial salvage. Preserve the altered ruins, any remaining cargo and the historic record. The new civilization inherits no duplicate materials.
+- Compare salvage against quarrying using usable yield, labor, hauling and processing cost. Exact recovery rates, ownership of wrecks and historical protection rules remain open.
+
+### WS09 • Time, seasons, weather and calendar | In discussion
+
+#### WS09.1 • Simulation time, calendar and speed controls | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| TIME01 | Unified calendar with historical advancement (Option D) | One timeline governs citizen routines, journeys, construction, wages, harvests, aging and historical dates. Acceleration changes how quickly the world advances. |
+| TIME02 | 360-day year | Twelve 30-day months form four 90-day seasons. Each day has 24 hours. |
+| TIME03 | Custom calendar displays | Choose familiar, fantasy, custom or numeric month labels. Show world and civilization dates together. Changing labels preserves the underlying date. |
+| TIME04 | Variable speed | Pause, use slow motion, observe at real time or accelerate. Normal day duration and maximum sustained speed require performance testing. |
+| TIME05 | Historical advancement | Advance to a date or event, including jumps of years, decades and centuries. Preserve ongoing activity, resource use and historical continuity during faster simulation. |
+| TIME06 | Configurable interruptions | Choose events that stop advancement, such as a favorite citizen’s wedding, a ship’s arrival, a treasury threshold or a threat to a settlement. Return at the event so the player can respond. |
+| TIME07 | Advancement reports | Compare starting and ending conditions and review significant events with links to the chronicle. An interrupted report covers only elapsed time. |
+| TIME08 | Automatic restore point | Save the pre-advance world before a historical jump. Provide a way to return to that exact state. |
+| TIME09 | Spectator time controls | Retain time controls while watching citizens, caravans, ships, expeditions and battles. Changing cameras preserves speed by default. |
+| TIME10 | Long-term retention | Preserve ancestry, founders, rulers, favorites, notable people, landmarks, ships, artifacts and significant events permanently. Summarize routine transactions and statistics over time. |
+
+**Proposed continuity checks.** Start a voyage on the last day of a year. Advance 25 years with an arrival interruption enabled. Verify that the calendar rolls over, the ship arrives only once and the report ends on its arrival date. Restore the pre-advance save and verify the ship is still at sea with its cargo. Compare normal and accelerated runs for missed scheduled events, duplicate payments and resource imbalances.
+
+##### Visual historical replays • Confirmed feature
+
+Players can revisit significant events visually from the chronicle. The experience should remain useful when players missed the event during historical advancement or discovered its significance centuries later.
+
+**Proposed example • The first daylight at Stonehold.** In year 800, select the mining crew’s breakthrough in year 386. See the hillside as it stood before the present city existed. Follow the surveyor through the final cut, pause as daylight enters the gallery and switch to an exterior view. Select the surveyor to open the family record. Return to the same location in the present to compare the two landscapes.
+
+**Proposed playback rules**
+
+- Pause the live world during playback. Give the replay its own timeline, speed controls, viewpoint selection and an option to hide the interface. Exiting restores the prior date, camera and speed. Watching a disaster cannot create fresh casualties or rewrite history.
+- Label a scene **Recorded replay** when preserved simulation detail supports the original sequence. Label a scene **Historical reconstruction** when the chronicle supplies the participants, location and outcome but intermediate movement is approximate. Show a written record alone if even a reconstruction lacks sufficient evidence.
+- Keep the permanent historical record independent of high-detail replay storage. Test event capture, storage costs, player-pinned replays, compatibility after game updates and inclusion in shared worlds before promising exact playback coverage.
+
+**Open for review.** Decide which events warrant automatic recording, how players can preserve personal moments and whether cinematic exports should be supported.
+
+#### WS09.2 • Citizen aging, lifespans and generational progression | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| LIFE01 | Distinct maturation and lifespans | Different peoples mature and age at different rates on the same calendar. Exact age ranges remain balancing decisions. |
+| LIFE02 | Visible aging | Recognize the same citizen through childhood, adulthood and old age as appearance, activities and responsibilities change. |
+| LIFE03 | Organic family formation | Citizens form relationships and households, marry, have children and adopt according to their circumstances and preferences. |
+| LIFE04 | Configurable compatibility (Option C) | World rules define compatible lineages and recognized hybrid populations. Family trees also represent adoptive relationships and households independently of biological ancestry. |
+| LIFE05 | Inherited traits | Physical features, magical potential and selected talents can run in families with individual variation. Citizens develop their own values and choose careers. |
+| LIFE06 | Interactive genealogy | Trace ancestors and descendants across settlements and civilizations. Select two citizens to see their recorded relationship and the path connecting them, or indicate when no link is known. |
+| LIFE07 | Inheritance | Wealth, property, businesses, vessels, artifacts and other possessions may pass to heirs. Ownership histories preserve each transfer. |
+| LIFE08 | Death records | Preserve identity, age, date, cause, surviving family, occupation, place of remembrance and historical distinctions. |
+| LIFE09 | Municipal death care | Provide burial facilities, cemeteries and culturally distinct memorial traditions. A named memorial tree can connect future generations with an ancestor. |
+| LIFE10 | Configurable magical longevity | Extend limited resurrection to eligible citizens. Support life extension and exceptionally rare, optional immortality. Eligibility, costs and legal restrictions await detailed design. |
+| LIFE11 | Personal historical memory | Long-lived witnesses can contribute knowledge from events and places they personally experienced. Their testimony can influence exploration, diplomacy and research. |
+| LIFE12 | Independent controls | Configure aging, maturation and lifespan settings, births, mortality and related systems. Biological modifiers share the unified calendar and preserve dated events. |
+
+##### The elf who remembered the lost city • Design priority
+
+**Confirmed experience.** A living citizen can remember a city destroyed centuries ago and help an expedition rediscover it. A player's ability to inspect the World Chronicle is separate from what an expedition knows.
+
+**Proposed example.** In year 214, an elven courier named Sylvara delivered letters to the hillside city of Vaelora. She used a stair behind the western mill when the main bridge was closed. In year 263 a landslide buried the city. In year 907, an expedition finds the bridge foundations, but every surviving map ends at the river.
+
+The guild identifies Sylvara as a former visitor. Her recollection places the stair above a fork in the old millrace. The river has changed course. Comparing her account with the historic river map reveals a search area. The party uncovers the stair and records which passages are still safe. Vaelora’s rediscovery entry credits both the explorers and Sylvara, linking back to her original journey 693 years earlier.
+
+**Proposed review checks**
+
+- Tie firsthand knowledge to a recorded experience. Another elf of the same age who never visited gains no automatic knowledge of the stair.
+- Distinguish a remembered route from a verified current route. A buried stair may require excavation. Testimony reveals no unvisited chambers or current occupants.
+- Preserve the memory through historical advancement and save/reload. If Sylvara dictates her account to an archivist, later generations can consult the dated testimony after her death.
+- Keep a separate route to discovery through ordinary surveys and excavation so the city remains discoverable if no witness survives.
+
+**Open details.** Decide how memories fade, who can request testimony, and how inheritance interacts with a pending resurrection.
+
+#### WS09.3 • Seasons, agriculture and environmental cycles | Confirmed
+
+| ID | Decision | Gameplay consequence |
+| --- | --- | --- |
+| SEAS01 | Regional seasons | Regions share one calendar but experience local seasonal conditions, including opposite seasons across hemispheres where applicable. |
+| SEAS02 | Visible change | Vegetation, rooftops, clothing, streets and daily activities reflect local seasons. |
+| SEAS03 | Crop cycles | Farmers plant, tend and harvest according to crop requirements, weather, labor and growing conditions. |
+| SEAS04 | Hybrid agricultural management (Option C) | Private farms make routine production decisions. Players guide them through zoning, subsidies, contracts and trade policies. Government farms allow direct management. Automatic operation remains available. |
+| SEAS05 | Soil and rotation | Track fertility and recovery. Automate routine crop rotation and soil care by default. |
+| SEAS06 | Livestock | Simulate breeding, feed, shelter and health. Significant animals can have individual identities and pedigrees. |
+| SEAS07 | Storage and preservation | Food spoils at different rates depending on storage and processing. Smoking, drying, cooling and magical preservation extend usable life. |
+| SEAS08 | Seasonal preparation | Forecast local needs such as winter fuel, monsoon supplies or dry-season water. Compare available and usable reserves against expected consumption. |
+| SEAS09 | Seasonal labor | Harvests and other demand peaks attract temporary workers. Citizens can seek alternative work in quieter periods. |
+| SEAS10 | Seasonal transport | Weather and seasonal conditions alter capacity and route availability. Caravans may switch from a mountain pass to an underground route. |
+| SEAS11 | Player-created traditions | Create holidays and recurring festivals commemorating selected events in the civilization’s own history. |
+| SEAS12 | Seasonal living costs | Local conditions influence clothing, heating, cooling and building maintenance needs. |
+| SEAS13 | Adaptation | Research and magic both offer ways to extend growing seasons, protect harvests and sustain production in difficult climates. |
+
+##### Turning a chronicle entry into an annual festival • Design priority
+
+**Confirmed experience.** Players can create their own annual festivals commemorating historical events in their civilization. The original event remains available to later generations through the chronicle.
+
+**Proposed workflow.** Select an event in the chronicle and choose “Create commemoration.” Suggest its anniversary, original location and participants. Let the player name the festival, choose the date, duration, participating settlements, venues, activities and budget, and decide whether it is a public holiday. Preview expected attendance, supplies and staffing conflicts before confirming.
+
+**Illustrative festival • Stonehold’s Festival of First Light**
+
+In year 386, a mining crew reached daylight for the first time. Each anniversary, families gather at the old mine entrance. A lantern procession follows the crew’s route to the surface. At the opening, the lanterns go out so children can see the sunrise. The ceremony ends with a feast in the underground market.
+
+On the 500th anniversary in year 886, select a miner’s name on the festival program to open their biography, trace living descendants and revisit the discovery through the chronicle. The page distinguishes the original discovery from later celebrations.
+
+**Proposed review checks**
+
+- Create the holiday directly from the discovery entry. Changing month names or crossing hemispheres preserves the selected date. Historical advancement records each scheduled occurrence once.
+- If the original passage is sealed, offer a new route, a commemorative venue or a skipped year. Keep the link to the original site.
+- Compare a harvest-week public holiday with an evening observance. Show labor and food costs, then account for actual consumption once. Pausing or ending the tradition preserves earlier records.
+
+#### WS09.4 • Weather, forecasting and atmospheric conditions | Current discussion
+
+How should local weather travel across the world, what can forecasters predict, and how should settlements respond?
 
 ### Before founding
 
-Offer a readable starter valley and later a choice of generated maps with reusable seeds. Preview water, fertile land, rock, mature woodland, external routes and known risks. Flag a challenging start explicitly. A standard start needs buildable land, a food source or dependable imports, a reachable arrival route and enough funds to connect them. It must work without magic or a particular people.
+Offer a readable starter valley and later a choice of generated maps with reusable seeds. Preview water, fertile land, rock, mature woodland, external routes and known risks. Flag a challenging start explicitly. A standard surface start needs buildable land, a food source or dependable imports, a reachable arrival route and enough funds to connect them. It must work without magic or a particular people. For an isolated underground start, use WS06.13 and check local self-sufficiency instead of requiring an external route. For WS07.12, verify that the founding party can obtain essentials and reach its first homes entirely above ground.
 
 | ID | World rule | Player-facing result |
 | --- | --- | --- |
@@ -538,7 +924,7 @@ Offer a readable starter valley and later a choice of generated maps with reusab
 
 ### Boundaries and expansion
 
-Start with a surveyed valley and an outlined boundary. Show nearby opportunities before the player expands. A proposed land grant adds one connected area at a visible cost. Do not charge again for the same land simply because the player switches layers. The player still pays for excavation, platforms and access.
+Start with a surveyed valley and an outlined boundary. Show nearby opportunities before the player expands. A proposed land grant adds one connected area at a visible cost. Changing the visible layer incurs no fee and grants no new building rights. Check the governing authority at the selected elevation under WS07.13. The player still pays for excavation, platforms and access.
 
 For the first playable valley, use one hillside entrance with an inspectable housing capacity. Reserve room in the design for a second entrance and internal routes. This is a limited test of connectivity. The full game includes player-built underground streets and canopy networks under F03. The entrance-only prototype tests one part of that goal.
 
@@ -645,7 +1031,7 @@ Z08. Show a label and pattern for each land use. Switch to a community overlay f
 
 ### The first families problem
 
-An empty valley needs workers for its farms, food for its workers and customers for its merchants. Give the founding party temporary shelter, provisions and a small construction supply. Allow a basic stall to buy food from outside at a premium. Show how long reserves will last. Founding households can take farm jobs while permanent homes are under construction.
+An empty valley needs workers for its farms, food for its workers and customers for its merchants. Give the founding party temporary shelter, provisions and a small construction supply. Allow a basic stall to buy food from outside at a premium only through a known, reachable trade route. Isolated founders must have provisions and a local food source that can supply the camp before those reserves run out. Show how long reserves will last. Founding households can take farm jobs while permanent homes are under construction.
 
 When local production is cheaper and reliable, merchants switch suppliers. If local deliveries fail, allow costly imports when an outside connection still works. A broken external route should make local stores more valuable. Show the cost and timing of each option.
 
@@ -740,7 +1126,7 @@ These are proposed checks for future prototypes. They can also be walked through
 Revisit each topic when its chapter comes up. These questions do not block the Game Vision review.
 
 1. **Founding.** GV05.2 confirms single or mixed expeditions. Balance starting supplies and professions for each origin.
-2. **Time.** Should a player watch a complete daily routine while families age over many in-game years? Decide which clock governs births, harvests, wages and construction.
+2. **Time.** WS09.1 confirms one clock for daily routines and generational change. Validate normal day length and accelerated simulation against the same calendar.
 3. **Ownership.** Which businesses can change hands, and how should purchase offers, sale prices and outstanding obligations work under GV01.2?
 4. **Growth.** Should new territory be purchased, earned through population milestones or available immediately? Check whether a player can reach essential resources without a forced growth strategy.
 5. **Scale.** Is the desired endgame a detailed town of thousands or a metropolis of hundreds of thousands? Choose a target before promising a particular level of individual detail.
@@ -768,3 +1154,14 @@ Revisit each topic when its chapter comes up. These questions do not block the G
 - **v0.2, review 17** confirms all nine founding decisions and highlights ancestry across centuries. GV05.3 opens with tutorial guidance.
 - **v0.2, review 18** confirms all eight onboarding decisions and highlights the personal history of citizen advisors. GV05.4 is in discussion.
 - **v0.2, review 19** confirms all eight first-hour decisions, completes the Game Vision review and opens World Structure with map scale and boundaries.
+- **v0.2, review 20** confirms WS01, adds a continuous caravan journey and opens WS02. Map dimensions remain unvalidated.
+- **v0.2, review 21** confirms procedural generation and sharing living worlds for new civilizations. WS03 opens with geography and water travel.
+- **v0.2, review 22** confirms all twelve water decisions, including simplified dynamic water and persistent ship histories. WS04 opens with terrain tools.
+- **v0.2, review 23** confirms all ten terrain decisions and follows excavated stone into Greywatch Castle. WS05 opens with biomes and ecological change.
+- **v0.2, review 24** confirms WS05 and documents centuries of history for individual protected trees. WS06 opens with underground depth and navigation.
+- **v0.2, review 25** confirms WS06, adds the Stonehold discovery and clarifies isolated founding and trade. WS07 opens with canopy planning.
+- **v0.2, review 26** confirms WS07, adds the reclamation of an ancient elven city and reconciles elevated founding and vertical territory. WS08 opens with natural resources.
+- **v0.2, review 27** confirms WS08, including configurable depletion and recovery from abandoned settlements and shipwrecks. WS09 opens with time progression.
+- **v0.2, review 28** confirms WS09.1 and visual historical replays. WS09.2 opens with citizen aging and lifespans.
+- **v0.2, review 29** confirms WS09.2, including hybrid compatibility and personal historical memory. WS09.3 opens with seasonal cycles.
+- **v0.2, review 30** confirms WS09.3, including hybrid agriculture and custom annual commemorations. WS09.4 opens with weather and forecasting.
