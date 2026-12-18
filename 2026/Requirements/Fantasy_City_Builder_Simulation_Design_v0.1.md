@@ -1,7 +1,9 @@
 # Simulation Design Document
 
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
-Design baseline: GDD v0.2, Review 45 and TDD v0.1. Proposed design for offline, single-player PC. Examples and trial values are subject to validation. No implementation or test results are implied.
+Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.
+
+**Approved direction • Review 46**  |  Custom Rust engine with wgpu rendering. Windows desktop first. Phase G tests the procedural asset pipeline and stylized, hand-painted fantasy look before the first playable village. Browser delivery through WebAssembly and WebGPU depends on G12. This revision covers design only.
 
 **02 of 04  /  SDD**  
 The Data Architecture Document defines the records. This document defines when they change, who wins competing requests and how the player can explain the result. Proposed coefficients and review intervals are starting values for paper tests.
@@ -145,6 +147,24 @@ Recheck the issuing office and spending cap when a delegated contract becomes bi
 At death place disputed assets in a pending estate and provide dependent care. For the three-day trial window, a revival must complete before the expiry instant. At expiry the estate proceeds once. A prior valid revival restores the same identity. Expose the exact deadline before committing a cleric.
 
 A triggered scenario records the interval that created each delayed action. The Last Ferry awards success after 90 continuous days of food access on both banks. An interruption invalidates the earlier timer and starts a fresh interval only after recovery. Apply access changes before checking the award at the same instant.
+
+### SIM13 • Procedural generation and headless equivalence
+
+The Rust simulation owns physical space, growth, construction, materials and time. The wgpu renderer consumes snapshots and produces visible variants. A headless world validates the same placement and transport rules without creating a texture or drawing a frame.
+
+| Event | Simulation decision | Presentation response |
+| --- | --- | --- |
+| New cottage | Fix plot, dimensions, occupied volume, entrances, material obligations and compatible recipe. | Generate walls, roof, painted materials and optional decoration. |
+| Tree matures | Recalculate trunk bounds, health and platform capacity on a scheduled growth event. | Update branches and foliage. Wind motion cannot change load limits. |
+| Market opens | Resolve closures, staff, available stock and pitches. | Show stalls and display goods derived from available quantities. |
+| Fire or renovation | Record affected units, remaining integrity and authorized repair work. | Display damage or dated replacement components. |
+| Camera follows a traveler | Keep the same progress and bookings. | Refine mesh and animation, keeping rider and cart on their existing paths. |
+
+Use independent random sequences for placement, architecture, decoration and economic decisions. Lock a chosen entrance before generating optional details. A failed decorative choice falls back to another permitted variant without drawing from a gameplay sequence. If no functional layout fits, show the violated constraint before a build order is accepted.
+
+**Worked test.** In G10 select one windmill and freeze its simulated work interval. Compare the same interval headlessly, overhead and at street level. Blades may interpolate between states. Each run must settle the same work. A decorative demonstration mill has no production entitlement. Repeat the G11 density trial with and without extra visible cottages while holding simulated demand constant. G12 compares committed facts for any supported browser simulation. A viewer has read-only access.
+
+**Failure rule.** During slow generation, hold the camera at verified ground or show a coarse proxy. Do not change wages, deliveries, road permissions or daylight to conceal a delayed frame. Report simulated time and frame time separately.
 
 ## 7. Calibration and checks
 

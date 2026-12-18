@@ -1,7 +1,9 @@
 # Fantasy City Builder
 ## Game design document • Full design draft • v0.2
 
-**Review 45 • Full game design draft** | December 18, 2026
+**Review 46 • Engine and procedural art direction** | December 18, 2026
+
+**Approved direction • Review 46**  |  Custom Rust engine with wgpu rendering. Windows desktop first. Phase G tests the procedural asset pipeline and stylized, hand-painted fantasy look before the first playable village. Browser delivery through WebAssembly and WebGPU depends on G12. This revision covers design only.
 
 **The game in one sentence.** Draw a road, decide who can build beside it and follow the lives, goods and memories that turn a founding camp into a civilization.
 
@@ -2052,6 +2054,27 @@ Use a readable, stylized three-dimensional world with recognizable silhouettes a
 
 Build sound from nearby activity. At dawn Lantern Street has wheels, harnesses and porters. During market hours voices, coins and stall awnings dominate. At dusk musicians start beside the fountain. Underground spaces soften distant surface noise. Music changes with season, place and civic occasion. Important alarms also have directional visual cues. Offer a clean capture mode that hides the interface and preserves playback controls on demand.
 
+### 13.4 • Approved visual targets and procedural asset generation
+
+Use all ten images in the Fantasy City Builder concept art collection as art direction references. Favor strong silhouettes, readable streets, warm highlights, painted textures, clustered leaves and softened distance. The images guide composition and atmosphere. They do not establish exact layouts, real-time performance or final polygon counts.
+
+| Reference | Preserve in the game | First review |
+| --- | --- | --- |
+| 01 • Human capital | Blue castle turrets, russet roofs and the pale bridge as landmarks from several heights | G11, then C |
+| 02 • Farming village | A windmill above fields, curving lanes, a water crossing and varied cottages | G10 primary scene |
+| 03 • Copperdeep | Terraced stonework, copper lifts, orange foundries against cool caverns | X04 blockout, then B |
+| 04 • Elven canopy | Sweeping green roofs, curved bridges, living supports and visible freight access | X04 blockout, then B |
+| 05 • Market square | Distinct character silhouettes, stalls, goods and a clear path through crowds | G08 sample, then C |
+| 06 • Harbor | Readable berths, cargo handling, customs and navigable approaches | C and E |
+| 07 • Greywatch | Modular walls, gatehouse, quarry and approach visible together | D |
+| 08 • Lantern Street | Warm windows, cool magical accents and space for night activity | G09 lighting, then C |
+| 09 • Horseback | Recognizable buildings and reachable doors at street height | G10 camera, then B |
+| 10 • Road planning | Legible route and parcel previews over bright terrain | G10 overlay, then A |
+
+**Asset policy.** Generate buildings, castles, roads, terrain, trees and surface variation from reusable rules and compatible parts. Curate base anatomy, rigs, animations, signature motifs and texture sources where artistic control matters. Use painted grain, stone seams, edge highlights and local wear. Change a home's wealth, repairs and additions through dated events. Changing the camera cannot move its door or invent a renovation.
+
+**Village walkthrough.** Find a cottage by its roof from above, descend beside its garden and walk to the same front door. Return at dusk and verify the path remains readable. Compare ten to twenty cottages from one architectural family. Look for cloned facades, impossible chimneys, foliage through walls and houses that lose identity at distance. Keep the bridge, windmill and road as orientation points.
+
 ## 14. Delivery scope, balance and validation
 
 ### 14.1 • Recommended sequence
@@ -2060,6 +2083,7 @@ The complete design describes the intended experience. Each playable milestone a
 
 | Milestone | Included work | Evidence required to advance |
 | --- | --- | --- |
+| G • Graphical feasibility | G01–G12 evaluate procedural kits, material quality, camera transitions, a village, scale and browser feasibility. | Review G10 against the village concept and G11 against measured desktop budgets. Decide G12 browser scope separately. |
 | A • The market road | One valley, founding camp, humans and dwarves, dirt and cobble, homes, farm, market, external supplier, basic treasury, one closure, saving and following a citizen | A first-time player can house and feed a family, explain an empty plot and restore a delayed delivery. |
 | B • Three neighborhoods | Forest, elves, underground halls, canopy, layered property, employment, family records, mixed zoning, lifts and desire paths | A closure affects the intended level. A player can diagnose it and walk the same route afterward. |
 | C • Lantern Street | Scheduled streets, customs, businesses, cargo transfers, tariffs, public ownership, utilities, working stalls and a foreign town | Follow the caravan and reconcile its goods, payment and return cargo through a save and reload. |
@@ -2067,7 +2091,7 @@ The complete design describes the intended experience. Each playable milestone a
 | E • Generations | Governors, changing borders, succession, treaties, ships, historical records and successor civilizations | Recover a significant artifact from a player-built ruin and trace a family across a change of government. |
 | F • Creator and release testing | World sharing, scenarios, accessibility, exports, compatibility, extended balance and performance testing | Another player can open a copy, settle, complete an objective and export a truthful illustrated account without damaging the original. |
 
-Test vertical navigation, large population simulation and centuries of historical storage alongside the first milestone. Their feasibility affects every later stage. A production scope decision follows those results.
+Test vertical navigation, large population simulation and centuries of historical storage alongside Phase G. Their feasibility affects every later stage. A production scope decision follows those results.
 
 ### 14.2 • Starting values for a paper playtest
 
@@ -2101,7 +2125,7 @@ These values are experiments. Check every origin for a viable opening. A buried 
 | Vertical cities become unreadable | Ask players to locate a tenant, unloading point and broken support at one map position. | Add guided layer isolation and side views. |
 | Peaceful play stalls | Complete a capital and a cultural milestone without warfare, compulsory adventures or personal exploration. | Add civilian trade, study or construction routes to blocked requirements. |
 
-Engine choice, hardware targets, content counts, final balancing, staffing, delivery dates, commercial model and the distribution service remain production decisions. No performance result or implementation is implied by this design.
+Engine library versions, hardware targets, content counts, final balancing, staffing, delivery dates, commercial model and the distribution service remain production decisions. No performance result or implementation is implied by this design.
 
 ## Design review and playtest scenarios
 
@@ -2170,3 +2194,4 @@ Use Chapters 7 and 14 for the working ownership, founding, scale and validation 
 - **v0.2, review 43** confirms all twelve RC02 decisions including both Option D selections, follows a meadow shortcut through public adoption and opens RC03.
 - **v0.2, review 44** confirms all fourteen RC03 decisions including Option D, follows Lantern Street through a full daily cycle and opens RC04.
 - **v0.2, review 45** confirms all fifteen RC04 decisions including both hybrid choices, adds the East Gate customs transaction, completes the remaining foundation drafts and extends the document through Chapter 14 under delegated design direction.
+- **v0.2, review 46** adopts the custom Rust and wgpu direction, approves the ten concept targets and adds Phase G before A. Technical validation remains outstanding.

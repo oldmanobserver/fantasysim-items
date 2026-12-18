@@ -1,7 +1,9 @@
 # Data Architecture Document
 
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
-Design baseline: GDD v0.2, Review 45 and TDD v0.1. Proposed design for offline, single-player PC. Examples and trial values are subject to validation. No implementation or test results are implied.
+Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.
+
+**Approved direction • Review 46**  |  Custom Rust engine with wgpu rendering. Windows desktop first. Phase G tests the procedural asset pipeline and stylized, hand-painted fantasy look before the first playable village. Browser delivery through WebAssembly and WebGPU depends on G12. This revision covers design only.
 
 **01 of 04  /  DAD**  
 Use this document to decide which facts must survive a camera change, a sale, a succession, a save or a thousand-year jump. It defines a logical data model. Physical tables, storage libraries and engine components remain open.
@@ -125,6 +127,24 @@ Count a resident from one primary residence interval at an instant, even while t
 | Recording and coverage | Subjects, date span, capture quality, dependencies, optional block references and gap flags | Archive V. Coverage metadata S |
 | Package and definition manifest | Creator, dependency versions, permissions, required references, integrity checks and compatibility status | Persistence S |
 | Search index and map overlay | Source revisions, perspective, selected interval, query and results | Read model D |
+
+### DA06 • Generated assets, identity and compatibility
+
+| Record | Minimum durable information | Retention |
+| --- | --- | --- |
+| Generator and kit | Stable key, revision, dependencies, versioned component sockets, units, permitted material slots, source attribution and redistribution terms | Keep definitions required by saves and protected records. |
+| Asset recipe | Subject, generator revision, root seed, feature seeds, style, dimensions, palette, selected parts and locked overrides | S. Retain P for significant historical versions. |
+| Functional geometry | Footprint, entrance IDs, room connections, clearance, support points and bounds with effective dates | S. Preserve dated property and access changes for history. |
+| Appearance change | Subject, effective date, cause, affected components and prior revision | P for historical changes such as a new wing, fire or restoration. |
+| Baked fallback | Linked recipe, preserved shape or appearance, dependency permissions and compatibility status | Keep while required for a supported prior appearance. |
+| Render cache | Recipe fingerprint, detail tier, material profile and derived mesh or texture | D. Device handles, GPU buffers and presentation origin never enter saves. |
+| Visual test fixture | Scenario seed, camera path, time, lighting, graphics profile, hardware, expected landmarks and capture references | Development evidence outside the player save. |
+
+**Three separate identities.** The cottage belongs to the world. Its roof variant belongs to the recipe revision. Its visible mesh belongs to a disposable cache. Changing a shader or clearing a cache leaves the title and tenancy unchanged. Changing the roof in an approved renovation starts a dated appearance interval. Adding a floor also requires structural revalidation.
+
+**Portable data.** Export recipe dependencies and any permitted fallback needed for the chosen historical period. A missing optional flower box may be substituted with disclosure. Missing critical shape data blocks affected placement or an incompatible load. Maintain stable seeds and chosen components across native and browser hosts. Record platform-specific quality reductions outside the world state.
+
+**Phase G check.** In G05 lock the entrance, change only the roof and confirm stable choices elsewhere. In G10 clear derived caches and revisit the house. In G11 repeat the same kit across districts with independent titles. In G12 compare a supported import using the same physical anchors. Preserve historical data even where a browser can display only reduced detail.
 
 ## 5. Lifecycle and integrity
 

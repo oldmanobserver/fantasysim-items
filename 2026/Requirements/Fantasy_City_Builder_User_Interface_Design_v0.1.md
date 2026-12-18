@@ -1,7 +1,9 @@
 # User Interface Design Document
 
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
-Design baseline: GDD v0.2, Review 45 and TDD v0.1. Proposed design for offline, single-player PC. Examples and trial values are subject to validation. No implementation or test results are implied.
+Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.
+
+**Approved direction • Review 46**  |  Custom Rust engine with wgpu rendering. Windows desktop first. Phase G tests the procedural asset pipeline and stylized, hand-painted fantasy look before the first playable village. Browser delivery through WebAssembly and WebGPU depends on G12. This revision covers design only.
 
 **03 of 04  /  UID**  
 This document specifies screen behavior, information hierarchy, navigation, proposed controls and low-fidelity layout mockups. Each mockup uses sample city data. Bold words within layouts are controls or headings. Detailed art and measured usability results remain future work.
@@ -71,6 +73,8 @@ Back restores previous subject, map position, layer, selection, filters and scro
 | UI13 | Creator workspace | Edit, validate, test and share | Report invalid rules by selection and preserve the original draft. |
 | UI14 | Exploration | Walk, ride, follow or spectate | Return to the previous planner view at any time. |
 | UI15 | Settings and accessibility | Adjust controls, alerts, challenge and presentation | Identify locked generation settings and affected achievements. |
+| UI16 | Procedural Asset Studio | Preview and compare generated assets | Preserve locks and the last valid variant. |
+| UI17 | Graphics and scene review | Adjust visual quality and compare captures | Revert unsafe settings and expose browser limitations. |
 
 Main menu secondary actions include scenarios, creative mode, community content, achievements, settings, credits and exit. An unavailable sharing service never blocks local play.
 
@@ -199,6 +203,26 @@ Choose a date and perspective before revealing details. Indicate exact recording
 | Return overhead | Escape from immersive view | Persistent return control |
 
 Keep text entry and keyboard focus separate from construction shortcuts. Tab navigates controls outside active route preview. Allow remapping, duplicate-binding warnings, hold alternatives, camera-speed settings, reduced motion, independent sound levels and captions for actionable audio. Never require a drag, hover, color distinction or timed response as the only way to perform an essential action.
+
+## 10.1. Asset and graphics review • Phase G
+
+**UI16 • Procedural Asset Studio.** Begin with an internal design tool. Community access is a later scope decision. Use the game's own generator and preview materials so an approved cottage remains reproducible in the village. Keep authoring privileges separate from ordinary gameplay.
+
+| Kit and settings | Interactive preview | Validation and comparison |
+| --- | --- | --- |
+| Human cottage · Northern | Orbit · Street · Overhead | Current seed and kit revision |
+| Dimensions · Floors · Materials | Day · Dusk · Night | Footprint and entrance clearance |
+| Lock door and footprint | Show contact points and bounds | Incompatible attachments |
+| Reroll roof only | Compare two variants side by side | Triangle, texture and instance counts |
+| Save preset · Revert | Switch distance and quality | Missing dependencies and export eligibility |
+
+Rerolling one feature preserves locked choices. A conflict explains which feature cannot fit. Keep the last valid preview available. An asset edit creates a new draft revision and never rewrites a live building or an earlier historical appearance. Validate G04 materials, G05 cottages and G06 vegetation using the same camera presets.
+
+**UI17 • Graphics and scene review.** Provide scalable shadows, view distance, foliage density, effects, resolution and interface scale. Keep administrative authority, routes, hazard visibility and business status understandable on reduced settings. Require a timed revert for display changes that could leave the screen unusable. Allow a clean screenshot and an optional development overlay showing frame time, active detail, asset queue and memory.
+
+**G10 walkthrough.** Start above the windmill, identify the bridge and a marked cottage, descend to street height and compare the same entrance at dusk. Verify that a pale road preview remains readable over grass, cobble and water using outlines, icons and text. When local detail is loading, show a brief status and retain Return to planner. G11 repeats at city scale. G12 identifies unsupported options and any viewer-only restrictions before opening a world.
+
+Use the ten approved concepts as visual references. Prioritize the farming village for G10, the mounted view for scale, Lantern Street for lighting and the road mockup for panel contrast. Use simple painted edges and clear typography. Reduce decorative clutter before shrinking controls.
 
 ## 11. Usability gates
 

@@ -1,9 +1,9 @@
 # Fantasy City Builder
 ## Technical Design Document • v0.1
 
-**December 18, 2026**  |  Architecture proposal  |  PC, single-player  |  Design only
+**December 18, 2026**  |  Architecture direction • Revision 2  |  PC, single-player  |  Design only
 
-**Design baseline**  •  Fantasy City Builder GDD v0.2, Review 45. The numbered references in this document point to that revision. The GDD governs player-facing behavior. This document proposes how to preserve it under load, through saves and across centuries. It contains no implementation, measured performance results or engine commitment.
+**Design baseline**  •  Fantasy City Builder GDD v0.2, Review 46. The numbered references in this document point to that revision. The GDD governs player-facing behavior. This document proposes how to preserve it under load, through saves and across centuries. It contains no implementation, measured performance results or engine commitment.
 
 ### Executive decision
 
@@ -31,14 +31,25 @@ The release envelope remains open. In particular, maximum world area, number of 
 
 | ID | Proposed decision | Benefit and cost | Reconsider when |
 | --- | --- | --- | --- |
-| T01 | Evaluate Unity 6 LTS, C# and URP first. Keep simulation rules independent of engine objects. | Fits the existing development workflow and allows simulation-only tests. Requires an explicit presentation adapter. | A representative vertical scene misses rendering, streaming or tooling targets after profiling. |
+| T01 | Build a custom Rust engine with wgpu rendering and WGSL shaders. Keep the simulation independently runnable. | Direct control over streaming, data and procedural content requires in-house rendering tools and diagnostics. | Review the G10 village and G11 scaling evidence before committing to production. |
 | T02 | Use one modular application with a logical simulation owner and parallel read-only work. | Atomic local transfers and simpler recovery. A slow commit phase can limit speed. | Commit time dominates a measured workload after batching. |
-| T03 | Store large populations in compact component tables with stable public identities. Use engine scene objects for visible representations. | Reduces lifetime coupling and enables bulk updates. Requires explicit lookup and lifecycle rules. | Profiling identifies a smaller hot set that merits specialized job processing or an ECS. |
+| T03 | Store large populations in compact component tables with stable public identities. Use temporary render proxies for visible representations. | Reduces lifetime coupling and enables bulk updates. Requires explicit lookup and lifecycle rules. | Profiling identifies a smaller hot set that merits specialized job processing or an ECS. |
 | T04 | Persist periodic snapshots, a bounded recovery journal and a separate permanent historical record. | Fast restores and selective replay. Requires consistency checks across stores. | Save size or restore time exceeds agreed limits. |
 | T05 | Use a sparse layered world, regional route summaries and detailed local graphs. | Avoids allocating a solid volume for every mountain. Boundaries and invalidation need careful testing. | A seam, stacked parcel or route fails the same test in two detail levels. |
 | T06 | Use versioned data definitions and a restricted visual event language. | Players can create content without programming. New kinds of effects require deliberate engine support. | A supported scenario cannot be expressed safely with the available actions. |
 
-Treat the engine family as a candidate. Select the exact editor, package versions, rendering features, storage libraries and licensing terms during a separate compatibility review. Favor ordinary C# domain data first. Evaluate Unity Jobs, Burst or Entities only against measured hot paths. No game rule depends on a particular engine package.
+### 1.3 Engine responsibilities
+
+| Boundary | Owner and deliverable | Constraint |
+| --- | --- | --- |
+| Simulation | Rust domain model, clock, spatial rules, movement and commitments | Runs headlessly without a window, renderer or network. The same inputs produce equivalent committed outcomes. |
+| Presentation | Rust renderer using wgpu and WGSL shaders, camera, selection, animation and audio | Reads committed views. May interpolate motion and vary detail. Cannot award items, resolve collisions affecting trade or approve construction. |
+| Asset generation | Shared recipes, deterministic geometry rules, material graphs, validation and caching | Authoritative footprints and access points are available before high-detail meshes. The editor and game use the same recipes. |
+| Native host | Windows input, local storage, worker scheduling, diagnostics and file export | Primary offline target. Test graphics backend, adapter, driver and limits explicitly. |
+| Browser host | WebAssembly, WebGPU and host adapters for workers, storage and export | G12 evaluates a restricted scene first. Check capabilities, storage limits and recovery. A viewer or smaller world remains an option. |
+| Development tools | Headless verification, Procedural Asset Studio, capture and comparisons | Use replaceable libraries for physics, audio, import and storage where practical. Record versions, rights and dependencies before adoption. |
+
+The custom engine owns simulation rules, world streaming, construction geometry and art direction. Keep optional libraries behind narrow boundaries. If rendering falls short after profiling, evaluate another presentation layer against the same village and preserve the simulation, records and asset recipes. Any change of baseline requires a documented decision.
 
 ## 2. Runtime boundaries and authority
 
@@ -380,6 +391,27 @@ Render the current committed view plus predicted visual interpolation. Terrain, 
 
 Use data-driven labels and localized formats for units, dates, plural forms and names. Support scalable panels, remapping, keyboard traversal, reduced motion, captions, redundant visual warnings, patterns alongside colors and configurable pause rules. Derive sound emitters from activity. A market closing changes the mix of wheels, voices and musicians. Audio culling never changes occupancy or trade.
 
+### 15.1 Procedural content pipeline
+
+| Stage | Inputs and transformations | Retained output |
+| --- | --- | --- |
+| Development | Curate silhouettes, palettes, base meshes, rigs, motion clips and decorative parts. Generate painted materials and bake repeating details. Validate sockets, units, pivots and licenses. | Versioned kits, material sets and generators. Evaluate Blender and glTF for offline interchange. |
+| World creation | Derive regional style, geology, foliage and existing settlements from partitioned seeds and authored constraints. | Durable placement, structural constraints and individual seeds for significant subjects. |
+| Construction | Solve footprint, floors, entrances, supports and attachment points. Choose compatible walls, roof, trim and interior modules. | Authoritative shape and choices, dated modifications and reproducible recipe references. |
+| Runtime | Generate visible detail asynchronously. Apply condition, weather, growth, repairs, cloth motion and season. | Persist lasting changes. Rebuild transient meshes, textures, animation poses and GPU buffers on demand. |
+
+**Generation failure.** Resolve legal and structural geometry on the simulation side before construction. A decorative asset failure uses a compatible fallback and diagnostic. Invalid support, headroom or access blocks acceptance. An asynchronous result tagged with an old branch, asset revision or terrain revision is discarded. Retain the last valid view during replacement.
+
+**Appearance across saves.** Key a generated variant by definition revision, dependency versions, seed, canonical parameters and locked component choices. Add detail tier and graphics profile only to derived cache keys. Preserve old recipes or a compatible baked representation for protected assets. Do not silently regenerate an old city with today's roof rules.
+
+### 15.2 Graphics and performance strategy
+
+Begin with a simple opaque pass, instanced repeating components, visibility culling, directional lighting, shadow cascades, painted ambient shading, fog and antialiasing. Add animated water, foliage, emissive windows, local lights, particles and selective bloom. Reserve transparent sorting for surfaces that need it. Treat real-time global illumination, ray tracing and virtual texturing as optional investigations.
+
+Select detail by projected size and visibility with separate enter and exit thresholds. Preserve important silhouettes, roof colors, doors and support contacts from interior and street through neighborhood, district and map scales. Instance repeated parts nearby and group distant structures. Never merge selectable identities in the simulation. Build coarse terrain and navigation proxies before decoration. Bound generation work, uploads and eviction per frame. Track frame hitches and cold-cache behavior at the windmill, bridge and village gate.
+
+**Verification.** Capture a fixed route with known seed, camera poses, time and settings. Compare silhouettes and legibility with the concept images. Use previous engine captures for visual regression. Compare native and browser results for functional equivalence with tolerance for shading differences. Measure CPU preparation, GPU time, memory peaks, draw submissions, upload backlog and generation latency separately. A missing GPU feature may reduce effects. It cannot change what a traveler can reach.
+
 ## 16. Save, recovery, upgrades and sharing
 
 ### 16.1 Recommended local format
@@ -433,6 +465,14 @@ Capture a run identifier, seed, rules manifest, hardware, scenario, input sequen
 
 Use a fixed camera route and input schedule. Warm up once, then compare at least five runs with cold and warm storage reported separately. For tiny sample counts report individual results. Compare matched runs with and without observation and after save/load. Distinguish simulated days per second from render frame rate.
 
+### 17.4 Phase G • Graphical feasibility
+
+The Development Roadmap defines G01–G12. G01–G09 evaluate the renderer, stylized lighting, terrain, water, procedural materials, buildings, vegetation, road geometry, characters and night scenes. G10 integrates the farming village. G11 stresses repeated districts. G12 evaluates the browser separately. Run X02, X03 and X05 headless investigations alongside graphics work. Reuse X01 and X04 for camera and stacked-space evidence.
+
+Use the §17.1 reference scene and trial budgets, first with a cold cache and then with a warm one. Include a 720p reduced-effects run targeting 30 FPS and a 1080p native run targeting 60 FPS. Evaluate higher resolutions separately. Report hardware, actual frame-time distributions and visual tradeoffs. Browser performance is a separate result. No target is a hardware guarantee.
+
+**Decision.** Proceed to A when the native village is recognizable across scale and lighting changes, functional geometry survives regeneration, and the measured cost fits the agreed budget or a documented revised profile. If it fails, isolate the cost and repeat before expanding. Report browser parity, reduced scope, viewer only or defer. A failed browser test does not invalidate the desktop result.
+
 ## 18. Verification and development sequence
 
 ### 18.1 Acceptance suite
@@ -459,6 +499,7 @@ Use a fixed camera route and input schedule. Warm up once, then compare at least
 
 | Stage | Hardest question | Minimum evidence before expansion |
 | --- | --- | --- |
+| G • Graphics | Can the Rust and wgpu renderer meet the approved stylized visual target? | G10 village and G11 density results. G12 reports browser options separately. |
 | A • Market Road | Can one local simulation explain a household, a blocked delivery and a reliable restore? | Small valley, 100-person trial, two road materials, basic economy, stable time and identities. V01, V04 and V06. Include a tiny synthetic stacked cell and archive growth experiment early. |
 | B • Three Neighborhoods | Can independent levels share supports and actual access? | Surface, underground and canopy, a lift, mixed tenancy and desire paths. V02–V03. Repeat at 1,000 residents. |
 | C • Lantern Street | Do trade, daily schedules and government reconcile? | V05 and V07, public purchase and sale, destination closure and cold-load tests. Benchmark 10,000 residents before promising city size. |
@@ -480,7 +521,7 @@ A failing integrity check blocks expansion of the affected domain. A missed spee
 | Content updates break worlds | Historical replays or scenarios require removed definitions | Retain compatible definitions, provide migrations and preserve original packages. |
 | Project scope grows faster than validation | New tools rely on unproven simulation promises | Prioritize a functioning village and early stress experiments before full content production. |
 
-**Before implementation.** Confirm platform intent, choose representative hardware, agree on acceptable day pacing and define the smallest market-road test map. Keep engine selection provisional until the combined terrain, camera and population experiment. The candidate design assumes desktop single-player. A requirement for live multiplayer would reopen time authority, permissions, synchronization, rollback and creator-content boundaries.
+**Before implementation.** Confirm the test machine and day pacing. Prepare the village comparison sheet and select the smallest market-road map. The architecture is selected for evaluation. Production limits remain open until the graphics and simulation trials.
 
 ## 20. GDD traceability
 
@@ -504,4 +545,4 @@ This map covers design families. It does not claim every content item has a fina
 | 13 • Experience, art and audio | 6, 15 | Spatial continuity, accessible inspection and observation |
 | 14 • Delivery and validation | 17–19 | Measured budgets, failure recovery and milestone gates |
 
-**Revision record**  •  v0.1 establishes the proposed technical baseline for GDD Review 45. Future architecture revisions should identify the decision changed, the evidence behind it, affected saved data and the acceptance cases that must be repeated.
+**Revision record**  •  v0.1 revision 2 aligns with GDD Review 46. T01 supersedes the earlier general-purpose engine proposal. Phase G tests the custom engine and procedural asset pipeline. No prototype has been built.

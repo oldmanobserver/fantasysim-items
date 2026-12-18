@@ -1,10 +1,12 @@
 # Development Roadmap
 
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
-Design baseline: GDD v0.2, Review 45 and TDD v0.1. Proposed design for offline, single-player PC. Examples and trial values are subject to validation. No implementation or test results are implied.
+Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.
+
+**Approved direction • Review 46**  |  Custom Rust engine with wgpu rendering. Windows desktop first. Phase G tests the procedural asset pipeline and stylized, hand-painted fantasy look before the first playable village. Browser delivery through WebAssembly and WebGPU depends on G12. This revision covers design only.
 
 **04 of 04  /  Delivery plan**  
-This is a proposed sequence for future development. Only design work is in scope today. The plan assumes one primary developer and occasional specialist help. No staffing, engine, release window or implementation budget has been committed.
+This is a proposed sequence for AI-led development with the player directing design and reviewing outcomes. Scope, staffing, cost and dates remain open. Implementation requires a separate request.
 
 ## 1. Release strategy
 
@@ -13,7 +15,8 @@ The first useful outcome is a small market town whose residents can find homes, 
 | Decision point | What the player can do | Investment decision |
 | --- | --- | --- |
 | Design baseline | Walk through paper scenarios and compare costs | Decide whether to authorize technical experiments |
-| Technical viability | Observe repeatable time, identity, save and layered-world experiments | Choose engine, scale envelope and storage direction |
+| Technical viability | Observe repeatable time, identity, save and layered-world experiments | Measure scale and storage limits |
+| G • Graphical feasibility | Explore a generated village from the windmill to a front door | Decide desktop readiness and record browser scope separately |
 | A • First playable | Build and feed a settlement, follow a family and repair a route | Determine whether the basic city loop is enjoyable |
 | B • Vertical village | Connect three levels and diagnose a failed transfer | Set practical limits on vertical construction and camera reach |
 | C • Integrated demonstration | Follow a taxed shipment into a changing marketplace | Evaluate a closed external playtest and remaining scope |
@@ -37,23 +40,48 @@ Each ID below is a proposed work package. Within each phase the prerequisites ar
 
 | ID | Design package | Exit evidence |
 | --- | --- | --- |
-| P01 | Freeze the baseline and record assumptions | GDD Review 45 and TDD v0.1 linked to the four supporting drafts. Distinguish player decisions from proposals. |
+| P01 | Freeze the baseline and record assumptions | GDD Review 46 and TDD v0.1 revision 2 linked to the four supporting drafts. Distinguish player decisions from proposals. |
 | P02 | Paper-test the founding economy | Reconcile 24 residents, 8 households, 720 person-days, 1,000 crowns and a proposed hold of 600. Confirm the player can see 30 days of initial food and 400 uncommitted crowns. |
 | P03 | Walk through the five interface mockups | A reviewer explains a blocked lot, a road phase, a gate receipt and a historical knowledge gap from the proposed screens. |
 | P04 | Select measurement conditions | Record proposed hardware, active citizen count, normal day duration, test path, save size budget and maximum tolerable pause before performance claims. |
-| P05 | Record scope exclusions and authorization boundary | Local single-player first. Separate later decisions for multiplayer, cloud services, engine procurement and implementation. |
+| P05 | Record scope exclusions and authorization boundary | Local single-player first. Separate later decisions for multiplayer, cloud services, dependency procurement and implementation. |
 
 ### Technical investigations after separate implementation authorization
 
 | ID | Band | Requires | Experiment and decision |
 | --- | --- | --- | --- |
-| X01 | X | P01, P04, P05 | Compare one camera route at overhead, street, tunnel and canopy scale. Select or reject the proposed engine and rendering direction against measurements. |
+| X01 | X | P01, P04, P05 | Define a repeatable capture route and comparison criteria for overhead, street, tunnel and canopy views. G01 supplies the renderer. |
 | X02 | X | P01, P02, P05 | Repeat a delivery with a paused clock, accelerated clock, different worker ordering and no camera. Require equivalent normalized outcomes. |
 | X03 | X | P01, P04, P05 | Measure compact current state, history growth, branch restore and one interrupted save. Choose the storage candidate and recording budget. |
-| X04 | X | X01, X02 | Cut a tunnel under a shop with a protected canopy above. Move across the cell boundary. Confirm independent access, permissions and visual continuity. |
+| X04 | X | X01, X02 | In a headless spatial fixture, cut a tunnel under a shop with a protected canopy above. Move across the cell boundary. Confirm independent access, permissions and shared anchor coordinates. G10 checks visual continuity. |
 | X05 | X | X02, X03 | Estimate distant simulation cost and compare repeated household updates with safe interval advancement. Document the first workload where time stops keeping up. |
 
 **Stop conditions.** If the camera changes outcomes, fix simulation authority. If world history grows unsustainably, measure each retention class separately. If the engine cannot present stacked geometry at the trial scale, compare a smaller loaded area and a second presentation approach before producing additional artwork.
+
+### Phase G • Graphical feasibility before the first playable
+
+**Scope.** Establish the custom Rust engine and wgpu renderer against the ten approved concept references. Use the farming village as the first integrated scene. Pair graphics work with the headless X02, X03 and X05 experiments. Use X01 to define the camera route and X04 to check connectivity across layers. One developer can alternate those tasks. No production economy, combat, government or complete town simulation is required for G10.
+
+| ID | Band | Requires | Experiment and acceptance evidence |
+| --- | --- | --- | --- |
+| G01 | X | X01 | Native Rust and wgpu frame, input, camera and repeatable capture. Record adapter, graphics limits, resolution and baseline frame cost. |
+| G02 | M | G01 | Stylized sun, shadows, ambient color and fog. Verify roof and entrance readability in sunlight and shade. |
+| G03 | L | G01 | Stream seeded terrain and animated river. Cross a cell boundary at street height without a crack or shifted bank. |
+| G04 | M | G02 | Generate painted stone, timber and roof surfaces. Compare repeated tiles, color consistency and distant shimmer. |
+| G05 | L | G04 | Generate cottage kits through the internal asset preview. Lock a door, reroll a roof, regenerate after reload and preserve the footprint. |
+| G06 | M | G03, G04 | Vary trees, grass, crops and flowers. Demonstrate instancing, wind and distance changes without obstructing paths. |
+| G07 | L | G03, G04 | Fit fences, dirt roads and a stone bridge to uneven ground. Check approach grade, visible gaps, alignment and clearance. |
+| G08 | L | G02 | Combine curated character bases, rigs and motion with generated appearance. Show two distinct silhouettes walking and one livestock type moving. |
+| G09 | M | G02, G05 | Transition daylight to dusk and night. Keep windows, lanterns and magical lights distinct without losing the lane. |
+| G10 | X | G05, G06, G07, G08, G09, X04 | Integrate the village walkthrough below. Record native images, camera path, preparation time, memory and visual defects. |
+| G11 | X | G10, X05 | Repeat districts at increasing density. Compare cold and warm runs, on-screen objects and simulated residents independently. Identify the first bottleneck and retest one mitigation. |
+| G12 | X | G10 | Evaluate the shared scene through WebAssembly and WebGPU. Check loading, storage, memory, camera controls, visual losses and export. Record full, reduced, viewer-only or deferred scope. |
+
+**G10 review route.** Survey ten to twenty varied cottages, a working windmill, fields, fences, animated vegetation, livestock, dirt roads, a river and bridge. Descend from an overhead view, cross the bridge, approach one marked cottage and return at night. Repeat after unloading the region. Try a road preview over grass. Preserve the same doors, route, structural features and identities. Use concept 02 as the principal reference and 01, 08, 09 and 10 for secondary checks.
+
+**Native gate.** Review the fixed-route captures alongside the references. Record silhouette readability, material repetition, obvious intersections and abrupt detail changes. Apply TDD §§17.1 and 17.4 trial budgets. Compare headless outcomes with observed runs. Archive measurements and a proceed, revise or reconsider decision. A01 requires G11 and a successful native gate. G12 can continue independently and does not block Windows. If browser testing defers, preserve its rationale and never promise browser delivery.
+
+**Package count.** 62 total across preparation (5), technical investigations (5), graphics (12) and A through F (40). X01 establishes the evaluation conditions. G01–G12 provide the graphics evidence. A remains the first playable city simulation.
 
 ## 4. Milestone A • The Market Road
 
@@ -61,7 +89,7 @@ Each ID below is a proposed work package. Within each phase the prerequisites ar
 
 | ID | Band | Requires | Deliverable and observable acceptance |
 | --- | --- | --- | --- |
-| A01 | M | X02, X03 | Shared clock, identity, commit history and save boundary. A pending action survives loading once. DA01, SIM01. |
+| A01 | M | X02, X03, G11 | Shared clock, identity, commit history and save boundary. A pending action survives loading once. DA01, SIM01. |
 | A02 | M | A01, X04 | One valley, camp, founding families, provisional supplies and rights. Skipping arrival preserves all counts. UI04. |
 | A03 | L | A02 | Dirt and cobblestone roads, one junction, manual closure and connected entrances. A wall prevents physical access. DA02. |
 | A04 | L | A02, A03 | Households, jobs, home selection, zoning and site reservations. Two applicants cannot claim one vacancy. DA03, SIM03–04. |
@@ -143,8 +171,12 @@ Each ID below is a proposed work package. Within each phase the prerequisites ar
 
 ```mermaid
 flowchart TD
-    P["Design review"] --> X["Feasibility decisions"]
-    X --> A["A • Market Road"]
+    P["Design review"] --> X["X • Parallel simulation trials"]
+    P --> G["G01–G10 • Village"]
+    X --> G
+    G --> N["G11 • Desktop decision"]
+    G --> W["G12 • Browser decision"]
+    N --> A["A • Market Road"]
     A --> B["B • Three Neighborhoods"]
     B --> C["C • Lantern Street"]
     C --> D["D • The Breach"]
@@ -179,4 +211,4 @@ Any removal of approved gameplay, reduction in permanent records or change to mu
 
 For each gate retain the smallest reproducing world, relevant settings, action sequence, expected and observed outcomes, machine profile and summary metrics. Avoid accumulating repeated captures and lengthy logs. Preserve one small pre-upgrade save per supported version. Classify irreversible data loss, duplicated transactions, inaccessible mandatory controls and missing protected histories as blockers.
 
-**The next design review** can be completed entirely on paper. Walk the founding budget, the interrupted East Gate payment and the miner's lantern across the four documents. Record disagreements about behavior before choosing an engine or writing code. All technical investigations and playable milestones remain future work.
+**The next design review** can be completed entirely on paper. Walk the founding budget, the interrupted East Gate payment and the miner's lantern across the four documents. Record disagreements about behavior before any implementation work. All technical investigations and playable milestones remain future work.
