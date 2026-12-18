@@ -37,3 +37,6 @@ Architecturally, what do we think is the best way to build this?
 I'm leaning towards number 4 because I won't ever maintain the code myself and this might allow for the most flexibilty and performance optimization whereas number 1 and 2 might have limitation and features in the engine that I just don't need.  I wouldn't mind number 3 if it can handle all of the features as the browser will be the most accessible.
 
 I do want this to look great, not simple polygon images and if possible generate all graphics and models for the game dynamically / procedurally.
+
+
+

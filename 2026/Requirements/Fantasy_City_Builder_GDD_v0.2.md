@@ -3,7 +3,7 @@
 
 December 18, 2026 | Working draft for design review | Companion to the v0.1 requirements outline
 
-**Review status** • Six foundations confirmed on December 18, 2026. Chapter 1 is in discussion. Chapters 2 through 6 await detailed review. “From the brief” records the original direction. Specific mechanics, examples, tests and prototype scope remain proposals unless marked confirmed.
+**Review status** • Six foundations confirmed on December 18, 2026. Chapter 1, Game Vision, is complete at the vision level. Chapter 2, World Structure, is in discussion. Chapters 3 through 6 await detailed review. “From the brief” records the original direction. Specific mechanics, examples, tests and prototype scope remain proposals unless marked confirmed.
 
 ### Confirmed foundations
 
@@ -22,7 +22,7 @@ December 18, 2026 | Working draft for design review | Companion to the v0.1 requ
 
 ### Game vision review
 
-**Confirmed goal.** Players can keep developing their city indefinitely and choose a relaxed sandbox. The detailed rules for each mode are still open.
+**Confirmed goal.** Players can keep developing their city indefinitely and choose a relaxed sandbox. GV04.1 defines the available modes and difficulty options.
 
 | ID | Question | Status |
 | --- | --- | --- |
@@ -30,10 +30,10 @@ December 18, 2026 | Working draft for design review | Companion to the v0.1 requ
 | GV01.2 | How directly can the player intervene in the lives of citizens and the operation of businesses? | Confirmed |
 | GV02.1 | How does civilization progress, and who directs research? | Confirmed |
 | GV02.2 | How should the game recognize success in an open-ended city? | Confirmed |
-| GV03.1 | How common is magic in everyday city life? | Current discussion |
-| GV03.2 | How should adventure and danger affect city life? | Open |
-| GV04 | What setbacks should be possible, and which pressures can sandbox players turn off? | Open |
-| GV05 | What should the player accomplish and feel in the first half hour? | Open |
+| GV03.1 | How common is magic in everyday city life? | Confirmed |
+| GV03.2 | How should adventure and danger affect city life? | Confirmed |
+| GV04 | What setbacks should be possible, and which pressures can sandbox players turn off? | Confirmed |
+| GV05 | What should the player accomplish and feel in the first hour? | Confirmed |
 
 ### GV01.1 • Hybrid ruler and optional exploration | Confirmed
 
@@ -74,6 +74,8 @@ Citizens choose where to live, where to work and whether to start a business. Th
 | How to respond to a threat | Which adventurers accept a contract | Guild reports, changes in risk and restored trade |
 
 ### GV02.1 • Hybrid progression and research | Confirmed
+
+**Confirmed under GV03.2e.** Standard civic progression must remain attainable in one peaceful city. Any milestone requiring conquest or multiple settlements must be optional or have a peaceful single-city alternative.
 
 Civilizations progress through a combination of population milestones, research, accomplishments and prestige. A sandbox option makes all unlocks available from the start. Availability is separate from the resources and workers needed to build and operate a facility.
 
@@ -130,28 +132,381 @@ Players can select a separate mode with predefined starting conditions and expli
 
 **Open details.** Decide how titles can be lost, how chronicle entries are selected, and whether players can continue a completed scenario as an open-ended city.
 
-### GV03.1 • Everyday magic | Open
+### GV03.1 • Everyday magic | Confirmed
 
-How common should magic be when a town is founded, and how much should its use depend on local resources, research and player investment?
+**Evolving magical civilization.** The world begins in traditional high fantasy. Healers, druids and enchanters can practice their crafts before a town has a mana network. Research, discoveries and investment allow magic to become part of public infrastructure and industry. The player decides how far to take that transformation. Traditional, magical and mixed approaches must remain viable throughout the game.
 
-### First half hour in the valley
+**Mana as a managed utility.** The player manages generation, storage, distribution and consumption. A city can have enough mana overall while a particular district lacks delivery capacity. The player should be able to trace a shortage from an affected service to its cause and see the consequences of relying on magic.
 
-**Arrival.** A road descends into a river valley. A rocky ridge shelters the north side. Tall trees line the south bank. The player can see the price of reaching each site before spending anything. A guided start suggests a road, a residential strip and a market. A player who skips guidance can make the same choices independently.
+**Individual magical aptitude.** Every citizen has a naturally generated degree of magical aptitude. Ancestry, education, training and practical experience influence how successfully it develops. Aptitude describes potential. A farmer’s child could become an archmage if given the opportunity. The citizen retains the freedom to choose a profession under GV01.2.
 
-**First growth.** A small founding party builds temporary shelter. A merchant opens a stall. The first visible cart brings food. Selecting the stall shows where it came from and what the town paid. Farming nearby would cost less, but the most fertile land is also the easiest place to expand housing.
+#### Proposed playtest • The hill district
 
-**A second community.** Several dwarven households want to move in. They could rent surface homes now. A hillside entrance creates additional space for underground housing. The player can develop either option or postpone expansion without losing access to basic tools.
+A town uses a well in the valley and a mana-powered pump uphill. At dusk, enchanted streetlights start drawing power and the uphill cistern stops filling. Selecting the pump shows that the local supply line is at capacity even though the town has reserves. The player could improve distribution, add local storage or retain a mechanical pump as backup. The valley well keeps working.
 
-**The first strain.** A mine opens. Loaded carts compete with food deliveries at the old bridge. The market starts drawing down its stocks. The player can trace the delay, build a crossing, move future industry to the mine side or accept higher import costs. Compare the next week's delivery times and food availability with the prior week.
+**Checks for later chapters**
 
-**A reason to keep building.** An elven proposal would turn the woodland across the river into a canopy district. The cheapest new crossing would require clearing its mature trees. The player has enough information to plan a different approach before committing.
+- A player can maintain essential services and grow a prosperous city without adopting a mana network.
+- The utility view distinguishes insufficient generation, depleted storage and a local distribution bottleneck.
+- A citizen’s profile distinguishes natural aptitude from acquired skill. Following a favorite citizen reveals how training and practical work affected their development.
+
+**Open details.** Decide which activities draw from public mana, how individual spellcasting works, how schools of magic differ, and how players discover promising students. Specific technologies and balancing values remain proposals.
+
+### GV03.2 • Adventure and danger | Confirmed
+
+#### GV03.2a • Adventurers and parties | Confirmed
+
+| Decision | Player experience |
+| --- | --- |
+| Expedition authority | Independent parties form and choose contracts. The government may post bounties, commission expeditions and sponsor parties of volunteers. The player can set budgets, objectives, preferred composition and risk tolerance. Parties handle navigation, tactics and retreat autonomously. |
+| Individual careers | Each adventurer has a persistent level, experience, skills and equipment. These belong to the individual across expeditions and party changes. The optional ruler remains free of RPG progression. |
+| Party favorites and observation | Favorite an entire party and follow its journey, including exploration inside dungeons and live combat. Both independent and sponsored parties can be observed. |
+| Death and resurrection | Death becomes permanent unless resurrection succeeds within a limited window. Resurrection is expensive and requires a sufficiently powerful cleric and magical resources. Exact costs and timing remain open. |
+
+##### Spectating an expedition • Core experience
+
+A player following a favorite party can watch its members cross the city, travel to a ruin, descend into the dungeon, explore rooms and fight creatures. The player can leave the encounter to manage the city and return to the party while the expedition continues. Watching is optional. The party makes its own decisions whether the player is present or away.
+
+**Proposed acceptance checks**
+
+1. Select a favorite party already underground. The camera finds its current location without requiring the ruler to travel there. The player can see the members, their opponents and the surrounding room.
+2. Return to the city during a fight. When the player checks again, elapsed simulation time is reflected in the party’s location, injuries and progress. Switching views never restarts a fight or grants combat commands.
+3. Follow a party that loses a member. The player can see the remaining resurrection window, cost and any missing requirements. If the window expires, the death remains part of the adventurer’s history.
+
+**Open details.** Decide camera controls, visibility of unexplored rooms, combat alerts, time controls while watching, and whether resurrection requires recovering the body.
+
+#### GV03.2b • Dungeons and exploration | Confirmed
+
+| ID | Decision | Effect on play |
+| --- | --- | --- |
+| DUN01 | Three ways for dungeons to arise | Sites can exist when the world is generated, emerge through events such as an earthquake or magical accident, or develop through player actions and neglect, such as abandoning a mine. Discovering an existing site and creating a new one are distinct events. |
+| DUN02 | Cleared sites have lasting consequences | Some threats can be eliminated permanently. Creatures can reclaim abandoned territory. Active magical sources can produce recurring threats until sealed or destroyed. Suitable cleared spaces can become settlements, mines or outposts. |
+| DUN03 | Persistent layouts and shared exploration | Parties contribute to a common record of surveyed passages, hazards, discoveries and previous expeditions. A retreat preserves progress. A mapped route can become unsafe again. |
+| DUN04 | One connected underground world | Dwarven neighborhoods, workings, natural caves and dungeons occupy the same physical space. Excavation can breach a dungeon wall and open a route in both directions. Creatures can reach inhabited districts through connected passages. |
+| DUN05 | Rescue and recovery | Parties can rescue stranded adventurers and recover bodies and equipment from earlier expeditions. Whether resurrection requires a recovered body remains open under GV03.2a. |
+
+##### Worked example • The breach at Copperdeep
+
+**Proposed sequence for design review.** A dwarven crew follows a rich ore seam. Its next cut opens a passage into a spider cavern. The cavern existed before the miners found it. The new passage connects it to a freight tunnel beneath a residential district.
+
+1. **Discovery.** Alert the player at the breach. Show the known route to the nearest homes and the last reported positions of the crew. Leave the unexplored chambers hidden.
+2. **Containment.** The player can close the inner gate immediately. Doing so protects the district but cuts off the ore carts and may strand miners. Preview who would be isolated before the order is issued.
+3. **Response.** Post a rescue contract or send a sponsored party with a rescue objective. The player can watch the party follow the haul road into the cavern. Its members decide how to handle the encounter.
+4. **Recovery.** A second party can use the first party’s map to locate missing people and retrieve equipment. The forge may run short of ore while the gate is shut. Restoring deliveries and clearing the cavern are separate objectives.
+5. **Aftermath.** Reopen the mine, seal the breach or convert the secured chambers into a guarded outpost. Record the discovery, rescue and outcome in the city chronicle when those events occur.
+
+**Proposed checks.** Before excavation, no creature can cross intact rock. After the breach, closing the gate blocks only routes through that gate. If another tunnel bypasses it, show that route when known. After saving and reloading, the breach, gates, surveyed passages and recovery sites retain their state. A newly arriving party can use shared maps without acquiring knowledge of unseen rooms.
+
+#### GV03.2c • Monsters, wildlife and civic life | Confirmed
+
+| ID | Decision | Example consequence |
+| --- | --- | --- |
+| ECO01 | Wildlife and monsters participate in living ecosystems with reproduction, migration, hunting and possible regional extinction. | Logging displaces prey and draws predators toward farms. |
+| ECO02 | Individual behavior varies. Peaceful coexistence is possible. | One spider colony defends its nest while another follows prey through a mining breach. |
+| ECO03 | Intelligent dragons have persistent identities, histories, relationships and diplomatic capabilities. | A dragon remembers an agreement to keep mining away from its nesting grounds. |
+| ECO04 | Suitable fantasy species can be domesticated, bred and trained. | A breeder raises griffins for aerial patrols. |
+| ECO05 | Players can manage populations and protect habitats through public policy. | Seasonal hunting restrictions help a depleted population recover. |
+| ECO06 | Creature resources support specialized industries and professions. | Spider silk supplies weavers and venom supplies alchemists. |
+
+##### Residents, Draconians and dragons
+
+**Confirmed.** Intelligent creatures can become residents, own property, accumulate wealth, pay taxes and participate in government. Draconians are human–dragon hybrids who can live in town and participate in civic life. They are a distinct population from full dragons.
+
+**Preferred portrayal.** A full dragon typically lives in its own lair, such as a mountain cavern guarding a hoard of gold. It can negotiate and maintain relationships with the city from there. Whether a full dragon can ever become a legal resident remains open. A lair within city boundaries alone should not be treated as an application for town housing.
+
+**Proposed review scenario.** A Draconian owns a house in Copperdeep, pays property tax and serves on the council. A dragon in the mountain negotiates a mining boundary with that same council. The city records the Draconian as a resident and the dragon as a diplomatic contact. The agreement appears in the city chronicle and the dragon’s history. The hoard does not enter the municipal treasury.
+
+#### GV03.2d • Military and city defenses | Confirmed
+
+| ID | Decision | What the player can do or observe |
+| --- | --- | --- |
+| DEF01 | Freeform fortifications | Draw walls and moats, position gates and defensive structures, and shape the perimeter around terrain and roads. |
+| DEF02 | Modular castle construction | Design a castle by selecting and arranging individual components. Castle design is a particular creative priority. |
+| DEF03 | Citizen military careers | Follow a citizen through service, promotions and retirement while preserving family ties. A full-time recruit leaves a civilian job vacant. |
+| DEF04 | Strategic control (Option B) | Assign forces to districts, set patrols and priorities, call reserves, order evacuation, reinforcement or retreat. Commanders choose formations, individual targets and battlefield maneuvers. The player has no direct tactical takeover. |
+| DEF05 | Physical evacuation | Citizens travel to safety through the actual street and gate network. Congestion, blocked exits and shelter access influence outcomes. |
+| DEF06 | Military logistics | Forces depend on equipment, resources and deliveries. An isolated fortress must draw down its reserves. |
+| DEF07 | Observable battles | Watch individual soldiers or entire engagements, from underground defenses to sieges, aerial encounters and naval battles. Changing the camera leaves command authority unchanged. |
+| DEF08 | Military history and remembrance | Record battles and losses in the civilization chronicle. Players can build memorials honoring fallen citizens. |
+
+##### Designing a castle • Creative priority
+
+**Confirmed scope.** The player decides how the castle is laid out and which components it contains. The level of interior detail and the construction tools remain open.
+
+**Proposed design exercise.** Build a keep on a rocky ridge above a river crossing. Draw the curtain wall along the cliff, add towers where the approaches are exposed and place a gatehouse where the road meets the bridge. Arrange the barracks, armory and stables around a courtyard. Later, expand the original stronghold with a second enclosure and a protected supply entrance.
+
+**Proposed review scenario.** During an evacuation, residents cross the drawbridge while supply wagons approach the same gate. The player orders the garrison to hold the crossing and opens a side entrance for deliveries. Commanders deploy their soldiers. Compare both layouts by watching the queue, time to shelter and remaining supplies. A player should be able to identify which design decision made a difference.
+
+**Open for the construction chapter.** Choose how much control players have over rooms, floors, stairs and interiors, whether they can tour the completed castle as their ruler, and whether reusable plans help beginners get started.
+
+#### GV03.2e • Rival civilizations and warfare | Confirmed
+
+**Player choice.** Warfare and empire building are independently optional. A player can develop one peaceful city indefinitely, govern several settlements through peaceful agreements, or engage in strategic conflicts without annexing territory. Standard play must support a peaceful single city with a working economy and normal progression. A player who opts out of warfare cannot be forced into combat by a neighbor or treaty.
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| CIV01 | Hybrid regional simulation (Option C) | Nearby civilizations build and operate visible settlements on the continuous map. Distant powers use a simplified simulation of population, economy, resources, diplomacy and military strength. |
+| CIV02 | Independent governments | Neighbors have rulers, personalities, economies and political priorities. Leadership changes can alter their policies. |
+| CIV03 | Economic, political and cultural diplomacy | Negotiate trade, borders, alliances, research cooperation and cultural exchanges. |
+| CIV04 | Multiple routes to expansion | Acquire territory peacefully through settlement, purchase or negotiation. Military acquisition is available when warfare is enabled. |
+| CIV05 | Multiple settlements and appointed governors | Found additional settlements and choose which to manage personally and which to delegate. |
+| CIV06 | Strategic wars and negotiated peace | Set objectives and negotiate terms. Commanders execute operations under DEF04. Peace need not involve annexation. |
+| CIV07 | Continuity after conquest | Preserve surviving residents, families, buildings, businesses, wealth, culture and local history when control changes. |
+| CIV08 | Independent world history | Other powers evolve even without player involvement. A World Chronicle records events such as succession, treaties and the founding or collapse of kingdoms. |
+
+##### Multiple settlements and governors • Design priority
+
+**Confirmed scope.** The player can personally design a capital and appoint governors to other settlements. Delegation is a choice for each settlement. A city-state needs no governor or second settlement to thrive.
+
+**Proposed example.** The player manages a riverside capital, appoints a governor to a dwarven mining town and sets a local spending limit. The governor hires staff and maintains ore deliveries. When the settlement needs a second bridge beyond its budget, the governor presents the cost, expected benefit and consequences of waiting. The player can inspect the crossing before deciding.
+
+**Proposed checks.** Run a prosperous city through late-game research without recruiting an army, acquiring foreign territory or founding another settlement. In a second game, delegate the mining town while keeping warfare disabled. Verify that its workers, goods and treasury remain accounted for when switching back to direct management. Confirm that distant rulers retain their identities and agreements when their settlements become nearby.
+
+**Open for the government chapter.** Decide who qualifies to serve, how governors are appointed and replaced, which powers can be delegated, and when a governor must seek approval.
+
+#### GV03.2f • Good, evil and moral alignment | Confirmed
+
+| ID | Decision | Illustrative effect |
+| --- | --- | --- |
+| MOR01 | Cultures have historical tendencies that can evolve. Individuals retain moral freedom regardless of ancestry. | A citizen raised in a warrior culture can become a pacifist diplomat. |
+| MOR02 | Personality and moral traits influence individual choices. | Two governors with different loyalties and ambitions react differently to a bribe. |
+| MOR03 | Civilizations have reputations across several dimensions. Different observers value different conduct. | A kingdom can earn respect for honoring treaties while drawing criticism for its treatment of workers. |
+| MOR04 | Players may build dark fantasy civilizations. | A necromancer kingdom can pursue peaceful trade and coexistence. |
+| MOR05 | Laws govern controversial magic, with social and political consequences. | Permitting necromancy under strict conditions may satisfy some guilds while alarming religious communities. |
+| MOR06 | Political alliances are independent of racial identity. | Two kingdoms with the same founding people may join opposing alliances. |
+| MOR07 | Historical events can shape friendships, grievances and diplomatic relationships across generations. | Aid given during a famine can open negotiations long after the original rulers have died. |
+
+##### How history shapes relationships • Design priority
+
+**Confirmed direction.** Friendships and grudges can outlive the people who first formed them. Subsequent generations may strengthen, reinterpret or resolve those relationships. Personal freedom under MOR01 still applies.
+
+**Proposed chronicle example.** In year 18, the river town of Alderford sends its last grain barges to Copperdeep during a famine. In year 64, Copperdeep’s new council cites that aid when offering Alderford favorable iron prices. In year 91, Alderford breaks a promise to keep the mountain road open through winter. Copperdeep’s merchants demand compensation while its older families argue for preserving the friendship. Both events remain visible.
+
+**Proposed review checks**
+
+- Select a diplomatic reaction to see the relevant dated chronicle entries, the parties involved and why the current decision-maker cares.
+- Replace both rulers. Shared history persists, but a successor can weigh the same events differently. A descendant can disagree with a family grievance.
+- Repair the road and negotiate restitution. The grievance can ease without deleting the broken promise from the record.
+- With warfare disabled, disputes can still affect trust, trade and diplomacy without forcing combat.
+
+**Open for later design.** Decide which events become shared memories, who passes them on and what causes their influence to fade or return.
+
+### GV04 • Difficulty, challenges and failure | Confirmed
+
+#### GV04.1 • Modes, presets and customization | Confirmed
+
+| Mode | Player experience |
+| --- | --- |
+| Standard | Manage a city economy, guide progression and choose a difficulty preset or customize individual challenges. |
+| Sandbox | Set simulation rules, resources and unlocks freely while keeping the city simulation active. |
+| Scenario | Begin with a defined situation and pursue explicit victory conditions. |
+| Creative | Design terrain, cities and castles without requiring a functioning economy or population. |
+
+**Difficulty presets.** Standard offers Relaxed, Easy, Normal (default), Hard and Legendary. Relaxed keeps economic management accessible. Unlimited funds are a separate option. Warfare remains independently optional at every difficulty.
+
+**Independent controls.** Customize economic conditions, population, environment, fantasy systems, military and diplomacy, and progression. For example, a player can keep scarce resources and harsh winters while disabling war. Specific slider ranges, preset values and scenario restrictions remain to be designed.
+
+**Changes after founding.** Most difficulty settings can change during play. Settings that fundamentally determine world generation are locked once the world exists. Explain the lock and preview the consequences of editable changes before applying them.
+
+**Achievements.** Preserve eligibility for unrelated achievements. Unlimited funds affect a treasury challenge but leave a first canopy settlement eligible. Reserve a separate set of achievements for unmodified presets. Always retain civilization history. The detailed rules for reverting a modifier remain open.
+
+**Custom profiles.** Players can create, save, import, export and share named configurations. The sharing platform remains open.
+
+##### Live graphical challenge preview | Confirmed feature
+
+Show an estimate of overall difficulty as players customize settings. Update it immediately in the setup screen so players can compare combinations before founding a city.
+
+**Proposed presentation.** Use a labeled gauge aligned with the five presets and a marker for the starting preset. Show smaller bars for the six control categories so that a peaceful city with a demanding economy looks different from a wealthy city in dangerous wilderness. Explain the largest changes in plain language. Include text labels so color is never the only cue. Keep achievement eligibility visible separately.
+
+**Proposed checks**
+
+- Start with Normal. Change only resource scarcity. The economy indicator reflects the change, and the preview explains it even if the overall rating stays within the Normal range.
+- Disable warfare while keeping a harsh winter. The preview still shows environmental risk. A custom profile with a Normal estimate does not automatically qualify as an unmodified Normal game.
+- Export and reimport a profile using the same game version. Verify that the settings and estimate match. Reset to the initial preset and verify that the original preview returns.
+
+The weighting formula and treatment of interacting settings need playtesting. The gauge estimates challenge and does not predict a player's likelihood of success.
+
+#### GV04.2 • Disasters, emergencies and challenges | Confirmed
+
+| ID | Decision | Illustrative outcome |
+| --- | --- | --- |
+| DIS01 | Include natural, fantasy and citizen-created emergencies. | A flood, a mana storm and a neglected mine support each create different response needs. |
+| DIS02 | Allow consequences to cascade through connected systems. | Losing a bridge delays grain shipments. The market runs low if its reserves run out before deliveries resume. |
+| DIS03 | Geography, environmental conditions and player decisions influence risk. | A floodplain is vulnerable during heavy rain. Levees reduce exposure. |
+| DIS04 | Support preparedness, forecasting and preventive infrastructure. | An upstream station gives the town time to compare shelter capacity with the population at risk. |
+| DIS05 | Make automatic emergency responses individually configurable. | A player can automate dispatch and pausing while keeping evacuation orders manual. |
+| DIS06 | Support reconstruction by building or district, including restoration of prior city layouts and custom castles. | Queue a castle reconstruction using its original layout and prioritize the gatehouse before the great hall. |
+| DIS07 | Preserve disaster history and support memorials. | A memorial links to the chronicle entry with casualties, rescues and rebuilding milestones. |
+| DIS08 | Allow players to trigger disasters manually in Sandbox and Creative modes. | Test an evacuation plan by triggering a flood. An automatic restore point before the test is proposed. |
+
+##### Independent disaster controls | Confirmed
+
+Each individual disaster type has its own enabled state, frequency and severity. Players can make dragon attacks rare but severe, allow frequent minor floods, and disable earthquakes and plagues in the same world. Changing one type leaves all others untouched. Include these controls in saved difficulty profiles and the challenge preview under GV04.1.
+
+**Proposed rule for cascading events.** A disabled disaster cannot begin indirectly through another event. Ordinary consequences of damage can still occur. If a flood cuts the water supply while plague is disabled, residents still need clean water and repairs, but the simulation cannot start a plague. Explain that distinction in the settings panel.
+
+**Proposed review checks**
+
+- Increase flood severity alone. Confirm that the frequency setting and other disaster rows stay unchanged. Export and reimport the profile to verify that each setting survives.
+- Compare two identical flood scenarios with and without an alternate bridge. Check that carts use the remaining route when available and that the market reports the actual cause of any delay.
+- Rebuild a damaged castle from its original plan. If the terrain has changed, flag affected sections before committing resources. Preserve the flood chronicle and memorial after reconstruction.
+
+#### GV04.3 • Bankruptcy, collapse and recovery | Confirmed
+
+| ID | Decision | Gameplay consequence |
+| --- | --- | --- |
+| REC01 | Financial distress develops in stages. | Forecast income, expenses, debt payments, credit and time until reserves run out. Distinguish a temporary deficit from missed obligations and bankruptcy. |
+| REC02 | Multiple routes to recovery | Players can adjust budgets, borrow, issue bonds, privatize public businesses or seek foreign assistance. |
+| REC03 | Private and government banking | Both forms of bank can support households, businesses and public finance. Specific lending and default rules remain open. |
+| REC04 | Government and private finances remain separate. | A default can damage public services and creditworthiness. Solvent private businesses can keep trading while facing the consequences of lost customers or unpaid contracts. |
+| REC05 | Abandoned settlements persist physically. | Roads deteriorate, buildings become ruins and creatures may occupy old settlements, creating new dungeons. |
+| REC06 | Settlements can fail independently. | Losing a mining settlement need not end the kingdom. Other towns may send relief, take in residents or support resettlement. |
+| REC07 | A world can outlive its civilizations. | Restore an abandoned settlement or establish a successor civilization elsewhere on the same map. Adventurers can explore surviving structures centuries later. |
+| REC08 | Permanent defeat is optional and configurable. | Standard play defaults to continued recovery or succession. Scenarios may define their own failure conditions. |
+| REC09 | The World Chronicle preserves fallen civilizations. | Accomplishments, artifact origins and historical relationships with surviving powers remain traceable across changes of government and civilization. |
+
+##### Rediscovering a player-built castle • Design priority
+
+The ruins should be recognizable as the castle the player built. Its location and surviving layout connect castle design (DEF02), persistent dungeons (DUN03), live observation (GV03.2a) and the World Chronicle. The player can watch a successor civilization’s adventurers explore those ruins without taking tactical control.
+
+**Proposed example • The return to Greywatch**
+
+| Year | What changes in the world |
+| --- | --- |
+| 42 | The player builds Greywatch above a river bend, with an unusual triangular courtyard and a narrow stair from the kitchens to the east tower. |
+| 173 | The kingdom falls. The last garrison leaves its banner in the tower. The castle remains at the river bend. |
+| 181 | The player founds a new civilization downriver. Greywatch slowly deteriorates while the new capital grows. |
+| 462 | A party reaches Greywatch. The gatehouse has collapsed, but the triangular courtyard survives. Watching the party discover the kitchen stair, the player recognizes the route they designed 420 years earlier. |
+| 463 | The party returns with the banner. Its chronicle entry links the original kingdom, the castle and the adventurers who recovered it. |
+
+**Proposed review checks**
+
+- Save and reload after founding the successor civilization. Verify that surviving rooms and passages still match the original castle and that collapsed sections affect travel.
+- Keep the player's historical records accessible. Track what the new expedition has actually discovered separately from what the player remembers.
+- If an earlier expedition removed the banner, a later party cannot recover it again. Preserve its history even if it changes hands.
+- Allow a peaceful single-city player to experience succession and rediscovery without requiring conquest.
+
+**Open decisions.** Determine what records, maps, skills and claims pass to a successor, how quickly ruins change, and whether a player can let centuries pass before founding again.
+
+### GV05 • First-time player experience | Confirmed
+
+#### GV05.1 • Starting a new game | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| SET01 | Main menu | Continue, start or load a game, enter Scenarios or Creative Mode, manage persistent worlds in World Manager and revisit past civilizations in Civilization Archives. Include community content, achievements, settings, credits and exit. |
+| SET02 | Quick Start and Advanced Setup | Quick Start offers a few choices and sensible defaults. Advanced Setup exposes world selection, civilization identity, founders, government, resources, difficulty, location and a final review. |
+| SET03 | Civilization identity | Customize names, colors, heraldry, flags and banners. Import personal images for heraldry. Carry the designs through to castles, ships and shields. |
+| SET04 | Optional ruler customization | Customize the ruler’s identity, appearance, clothing and mount, or generate a ruler automatically. |
+| SET05 | Selectable ruler succession | Choose an immortal ruler, a cosmetic player avatar or historical succession. In historical mode rulers age, die and are succeeded according to their government. Leadership changes preserve the player’s control of the civilization. |
+| SET06 | Government choice | Government forms affect leadership, policy and citizen expectations. A monarchy can pass to an heir while a republic holds elections. Specific forms and modifiers remain open. |
+| SET07 | World age | Generate a new world with a chosen historical depth, including thousands of years of existing history. Explore its past in the World Chronicle. |
+| SET08 | Reusable civilization templates | Save, edit, duplicate, import, export and share civilization configurations for future games. |
+
+##### A world with a past • Design priority
+
+When the player arrives, earlier generations have already shaped the landscape and its inhabitants. The World Chronicle connects people, places and events before and after the founding date. Starting a successor civilization in an existing world preserves that world’s actual history.
+
+**Proposed setup.** Offer Primordial, Young, Established, Ancient, Mythical and Custom. Let a player preview a region’s history before settling there. Show a brief local summary first, with the full chronology available on demand. Exact age ranges, generation time and the level of simulation for distant centuries require testing.
+
+**Proposed example • A valley with 2,000 years of history**
+
+| Year | Chronicle entry | Evidence at founding |
+| --- | --- | --- |
+| 312 | Dwarven engineers cut a trade road through the pass. | The lower road survives. A collapsed tunnel blocks the upper route. |
+| 1186 | A river kingdom built a toll castle at the southern entrance. | Its crest remains carved above the gate. |
+| 1794 | The kingdom fell. Two merchant cities disputed ownership of the pass. | Both still claim toll rights under different charters. |
+| 2001 | The player’s founding party arrives. | Repairing the road could restore trade and reopen the dispute. |
+
+**Proposed checks.** Follow a landmark back to its builders, trace a dispute to its original event and verify that choosing a new ruler does not rewrite the world’s past. Keep undiscovered rooms and treasure hidden even if the chronicle mentions the castle. A beginner can found a settlement without reading the archive.
+
+#### GV05.2 • Founding the civilization | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| FND01 | Distinct founding origins | New Frontier is the default. Origins change the starting circumstances. A reclamation expedition might return to an ancestral home with different supplies from a merchant expedition. |
+| FND02 | Configurable population | Start with one people or a mixed population. Choose demographics and professions or accept a generated expedition. |
+| FND03 | Reusable citizens and families | Customize individuals and family relationships. Save and reuse individual citizens or family templates. Record every original settler as a Founding Citizen. |
+| FND04 | Expedition budget | Accept a suggested loadout or allocate the available budget among supplies, equipment, livestock and funds. |
+| FND05 | Location selection | Choose a recommended site, select a location manually or request a random eligible site. |
+| FND06 | Visible arrival | Watch the expedition arrive or skip to the same founding state. Skipping preserves the roster, supplies and historical record. |
+| FND07 | Temporary encampment to permanent Town Hall | The camp provides shelter, storage, food distribution and administration. Build the Town Hall at a chosen location, transfer civic functions and dismantle, repurpose or preserve the original camp. |
+| FND08 | Permanent founding record | Preserve the original settlement map, date, location, founding families, ruler, government, heraldry, treasury and expedition inventory. Link the record to the civilization chronicle. |
+| FND09 | Annual Founder’s Day | Celebrate the founding anniversary with customizable activities, duration and budget. |
+
+##### Tracing a family back to the founding camp • Design priority
+
+**Confirmed experience.** Hundreds of years after founding, a player can select a citizen and follow the generations connecting them to the original settlers. Founding Citizen identifies people who actually arrived with the expedition. Descendants can trace their connection without inheriting that designation.
+
+**Proposed walkthrough.** On the 400th Founder’s Day, select Elara Reed, a bridge engineer in a coastal town. Her family tree shows two founding lines. Follow one through generations of marriages, surname changes and moves to Mara Stone, a mason on the original expedition. Open Mara’s entry in the founding roster, locate her camp on the original map and compare that site with the present town square. Return to Elara and explore the other branch.
+
+**Proposed review checks**
+
+- Show each generation connecting a citizen to a founder. Shared surnames alone never establish kinship. If a branch begins with a later immigrant, identify the earliest recorded ancestor honestly.
+- Preserve family connections through deaths, moves, settlement renaming and the loss of the original camp. A save and reload centuries later must retain the same connections.
+- Start another game using the same family template. Each world records its own births, deaths and accomplishments without mixing the two histories.
+- Keep the original map available after the Town Hall moves. A Founder’s Day link can open the founding roster even if no original buildings survive.
+
+#### GV05.3 • Tutorials, advisors and onboarding | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| ADV01 | Four assistance levels | Choose Guided Tutorial, Contextual Assistance (default), Experienced Player or No Assistance. Switch at any time. The guided settlement remains playable after the tutorial. |
+| ADV02 | Government council | Appoint advisors to council positions covering areas such as finance, agriculture, construction and magic. |
+| ADV03 | Advisors are simulated citizens | Follow a child into adulthood, review their experience and appoint them to office. They retain their identity, family ties, skills, personality and career history. |
+| ADV04 | Actionable recommendations | Explain what happened, where, why, who is affected and what happens if it continues. Link to the evidence and offer responses with estimated costs. |
+| ADV05 | Optional council meetings | Configure meeting frequency, review proposals and approve, defer or dismiss them. Skipping meetings leaves essential information available. |
+| ADV06 | Searchable encyclopedia | Open relevant help directly from a tool, building, resource or citizen attribute. Search for explanations and revisit lessons independently. |
+| ADV07 | Configurable notifications | Prioritize and group related events. Configure categories, sounds, popups, pauses and updates for favorite citizens, families, parties and individual settlements. |
+| ADV08 | Bounded delegation | Delegate routine work by task and location. Set spending limits and approval rules, inspect the activity log and withdraw authority. |
+
+##### From founding child to council member • Design priority
+
+**Confirmed experience.** The player can recognize and appoint someone they have watched grow up. A citizen’s profile connects their childhood, work, family and public appointments. Advising the player does not automatically confer authority to act. Factual alerts and essential help remain available with an empty council seat or an inexperienced advisor.
+
+**Proposed example.** Elara arrives at the founding camp aged eight. The player favorites her family. As an adult she works as a surveyor and helps build a second river crossing. Years later the player reviews her experience and appoints her Master Architect. When a flood damages the crossing, Elara recommends a repair. Selecting her name in the report opens the same profile the player first saw at the camp.
+
+**Proposed review checks**
+
+- Open Elara from the founding roster, family tree, favorites and council. All four routes show one person with the same history, including after retirement.
+- Authorize repairs up to 500 gold. A 650-gold repair awaits approval. If a governor also oversees the district, show who has authority and prevent duplicate spending.
+- Leave the architect position vacant and turn off tutorials. A bridge closure remains visible in the road inspector and alert log. Players can still open help manually.
+
+#### GV05.4 • First 30 to 60 minutes | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| OPEN01 | A flexible opening sequence | Arrive, draw a road, zone homes, establish food and trade, encounter local fantasy, solve a manageable problem and choose a direction for growth. Timing is guidance. Players can pause, skip guidance or pursue another order. |
+| OPEN02 | Manage the city while paused | Place and edit construction, roads and zones, inspect citizens and make management decisions without advancing simulation time. |
+| OPEN03 | An early, optional fantasy encounter | Use geography, founding population and world history to offer a relevant discovery. Allow investigation, postponement or dismissal. |
+| OPEN04 | A first problem grounded in the simulation | Prefer an actual bottleneck or shortage. Explain the cause and offer multiple responses. A well-planned settlement can avoid it. |
+| OPEN05 | Progressive introductions | Introduce advanced features as they become useful. Experienced players can bypass guidance. Introduction timing does not change unlock requirements. |
+| OPEN06 | Configurable early protection | Allow players to disable or customize an initial grace period that eases pressure from major threats and temporary shortages. |
+| OPEN07 | Reversible construction and planning | Offer undo, refunds and a planning mode to preview layouts and costs for roads, districts and castles before committing funds. |
+| OPEN08 | Immediate personal exploration | From founding, the player can walk or ride through camp and return to planning at will. No Town Hall or tutorial completion is required. |
+
+**Illustrative New Frontier session**
+
+| Approximate time | What a player might experience |
+| --- | --- |
+| 0–5 minutes | Watch or skip the arrival, inspect supplies, favorite a family and walk through camp. |
+| 5–10 | Pause, sketch a dirt road to the river, revise the curve and commit the route. |
+| 10–15 | Zone the first homes. Watch a founding household move out of camp and open its new address from the chronicle. |
+| 15–25 | Establish water access, farmland and a market. Follow a food cart from the farm to the stalls. |
+| 25–35 | In a mountain valley, dwarves find a cavern. In a forest, elves propose a canopy neighborhood. |
+| 35–45 | If the mine opens and ore carts delay grain deliveries, trace the queue and compare a new crossing with relocating future workshops. |
+| 45–60 | Choose a specialization, plan the permanent Town Hall or continue refining the settlement. |
+
+**Proposed checks.** Pause and revise a road while a cart is moving. The cart stays put until play resumes. Cancel a district plan and verify that funds and existing homes are untouched. Skip all tips and decline the encounter. Verify that normal development continues and that the simulation does not manufacture a shortage to advance a lesson.
+
+**Open for detailed design.** Balance the grace period and its clock, determine how far undo extends once citizens move in, and set refund rules for completed work. Disabled threats remain disabled after protection expires.
 
 ### Success and recovery
 
 - **V01.** A beginner can feed and house the first families using the default zoning brush. Advanced district controls remain optional.
 - **V02.** A growing city should present at least two sensible responses to a major shortage. Every serious warning leads to a location, a cause and an action.
-- **V03.** In the suggested management mode, a deficit limits new construction. Keep inspection, planning and recovery options available. Test an emergency grant with reduced discretionary spending before adding forced defeat.
-- **V04.** In relaxed play, allow unlimited construction funds and disabled hostile events. Retain household demand and visible trips so development still makes sense.
+- **V03.** In Standard play, warn of projected insolvency and keep recovery options accessible. A deficit alone never ends a default game. Emergency grant terms remain open.
+- **V04.** In a customized Sandbox game, allow unlimited construction funds and disabled hostile events. Retain household demand and visible trips so development still makes sense.
 - **V05.** Continue after milestones. A small, prosperous trading town and a dense, layered capital are both valid outcomes.
 
 The first review covers the decisions that shape a city. Detailed combat, spell lists, diplomacy, tax rates and production recipes belong in later chapters. Their effects on routes, land and residents can already be tested with simple scenarios.
@@ -159,6 +514,12 @@ The first review covers the decisions that shape a city. Detailed combat, spell 
 ## 2. World structure | GDD-003
 
 **From the brief.** Forests can support elven homes, mountains can hold dwarven settlements, and wilderness can contain creatures and dungeons. The surroundings should give the player reasons to draw different cities on different maps.
+
+### 2.1 World scale and boundaries | Current discussion
+
+**Confirmed constraints.** F02 establishes a large continuous map. CIV01 gives nearby settlements detailed simulation and distant powers simplified simulation. REC07 preserves geography and history across successor civilizations. The scope of the playable map is separate from how much land the player governs.
+
+**Open choice.** Can players eventually travel to and establish settlements in every distant kingdom on the same map, or do some powers remain beyond the playable boundary? Exact dimensions and settlement capacity await performance testing.
 
 ### Before founding
 
@@ -173,6 +534,7 @@ Offer a readable starter valley and later a choice of generated maps with reusab
 | W05 | Outside routes bring migrants and imports and carry exports. All arrivals use a valid connection. | Cutting the sole road stops new cart arrivals. Existing stock remains usable. |
 | W06 | Major changes preview direct and indirect losses. | Felling one tree may remove a home and strand a neighboring platform. Both appear in the preview. |
 | W07 | Discoveries reveal opportunities and risks. | A newly found dungeon may create demand for lodging or raise travel risk. Threat-free play retains exploration and trade. |
+| W08 | Excavation can connect previously isolated underground spaces under DUN04. | A breach creates a physical route for miners, adventurers and creatures. Sealing it changes access for all three. |
 
 ### Boundaries and expansion
 
@@ -346,6 +708,7 @@ A resident can be a farmer, wizard, warrior, cleric, rogue or druid. Keep people
 | Elves | Woodland houses and canopy homes | Timber income versus mature trees supporting homes |
 | Gnomes | Compact workshop courtyards | Close access to tools versus noisy neighbors |
 | Halflings | Hillside burrows and farmsteads | Preserve productive soil or build near a growing market |
+| Draconians | Town homes and urban estates | Human–dragon hybrids can hold property and participate in government under GV03.2c. |
 | Orcs and goblins | Fortified compounds, urban homes and workshops | Shared services versus distinct district priorities |
 
 A preference for a setting is different from a building's physical requirement. A canopy house needs support even if its occupant is human. A dwarf seeking a short commute may prefer a surface apartment. These examples are proposals for variety. They do not assign universal jobs or moral alignment.
@@ -376,7 +739,7 @@ These are proposed checks for future prototypes. They can also be walked through
 
 Revisit each topic when its chapter comes up. These questions do not block the Game Vision review.
 
-1. **Founding.** Does a player pick a founding people, create a mixed expedition or wait for immigration? This determines starting housing, available skills and the first tutorial.
+1. **Founding.** GV05.2 confirms single or mixed expeditions. Balance starting supplies and professions for each origin.
 2. **Time.** Should a player watch a complete daily routine while families age over many in-game years? Decide which clock governs births, harvests, wages and construction.
 3. **Ownership.** Which businesses can change hands, and how should purchase offers, sale prices and outstanding obligations work under GV01.2?
 4. **Growth.** Should new territory be purchased, earned through population milestones or available immediately? Check whether a player can reach essential resources without a forced growth strategy.
@@ -391,3 +754,17 @@ Revisit each topic when its chapter comes up. These questions do not block the G
 - **v0.2, review 3** confirms GV01.2, including private development, incentives, public ownership, two-way business transfers and favorites. GV02 is next.
 - **v0.2, review 4** confirms hybrid progression, optional sandbox unlocks and citizen-driven research with player priorities. GV02.2 remains open.
 - **v0.2, review 5** confirms all six measures of success and separate scenario play. Civilization history receives special emphasis. GV03.1 is next.
+- **v0.2, review 6** confirms evolving magical civilizations, mana as a managed utility and individual magical aptitude. GV03.2 opens with expedition control.
+- **v0.2, review 7** confirms expedition autonomy and sponsorship, individual careers, party favorites, live dungeon and combat observation, and limited resurrection.
+- **v0.2, review 8** confirms all five dungeon decisions and adds the Copperdeep mining breach as a proposed review scenario.
+- **v0.2, review 9** confirms the six ecosystem decisions and civic participation for intelligent residents, including Draconians. Full dragon residency remains open.
+- **v0.2, review 10** confirms all eight defense decisions, including strategic command and player-designed modular castles.
+- **v0.2, review 11** confirms the eight regional decisions, including hybrid simulation, appointed governors and independently optional warfare and empire building.
+- **v0.2, review 12** confirms all seven alignment decisions, emphasizes relationships across generations and opens GV04.
+- **v0.2, review 13** confirms four modes, five presets, independent modifiers, in-game changes, conditional achievements, shareable profiles and the live challenge preview.
+- **v0.2, review 14** confirms disaster systems and independent controls for every disaster type. GV04.3 opens with financial recovery.
+- **v0.2, review 15** confirms the nine recovery and continuity decisions, adds the Greywatch rediscovery example and opens GV05.
+- **v0.2, review 16** confirms all eight new-game decisions, including selectable ruler succession and millennia of world history. GV05.2 opens with the founding expedition.
+- **v0.2, review 17** confirms all nine founding decisions and highlights ancestry across centuries. GV05.3 opens with tutorial guidance.
+- **v0.2, review 18** confirms all eight onboarding decisions and highlights the personal history of citizen advisors. GV05.4 is in discussion.
+- **v0.2, review 19** confirms all eight first-hour decisions, completes the Game Vision review and opens World Structure with map scale and boundaries.
