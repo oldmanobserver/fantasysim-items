@@ -800,7 +800,7 @@ A town fills a reservoir upriver from a foreign port. Falling water leaves a car
 - Load a shared living world after partial salvage. Preserve the altered ruins, any remaining cargo and the historic record. The new civilization inherits no duplicate materials.
 - Compare salvage against quarrying using usable yield, labor, hauling and processing cost. Exact recovery rates, ownership of wrecks and historical protection rules remain open.
 
-### WS09 • Time, seasons, weather and calendar | In discussion
+### WS09 • Time, seasons, weather and calendar | Confirmed
 
 #### WS09.1 • Simulation time, calendar and speed controls | Confirmed
 
@@ -903,9 +903,79 @@ On the 500th anniversary in year 886, select a miner’s name on the festival pr
 - If the original passage is sealed, offer a new route, a commemorative venue or a skipped year. Keep the link to the original site.
 - Compare a harvest-week public holiday with an evening observance. Show labor and food costs, then account for actual consumption once. Pausing or ending the tradition preserves earlier records.
 
-#### WS09.4 • Weather, forecasting and atmospheric conditions | Current discussion
+#### WS09.4 • Weather, forecasting and atmospheric conditions | Confirmed
 
-How should local weather travel across the world, what can forecasters predict, and how should settlements respond?
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| WX01 | Simplified atmospheric simulation (Option B) | Regional systems move across the map and respond to terrain, seasons, humidity, temperature and prevailing winds. Settlements can experience different conditions simultaneously. |
+| WX02 | Natural and magical weather | Weather can help or hinder travel, agriculture, infrastructure and magical services. Individual hazards respect disaster settings. |
+| WX03 | Forecasting progression | Observation, research, instruments and magic improve forecast range and confidence. |
+| WX04 | Interactive weather map | Inspect current conditions, projected paths, uncertainty and estimated arrival times by settlement or route. |
+| WX05 | Visible local effects | Terrain, rooftops, transport, clothing and outdoor activity reflect local conditions. |
+| WX06 | Configurable skies | Support celestial features including multiple moons, lunar phases, eclipses and other astronomical events. |
+| WX07 | Celestial influences | Events can affect magic, creatures, tides, navigation, holidays and cultural traditions. |
+| WX08 | Magical weather control | Advanced civilizations can manipulate weather. Diverting a storm can affect neighboring settlements and diplomatic relations. |
+| WX09 | Autonomous responses | Citizens, merchants and authorities can act on forecasts, such as harvesting early or delaying a sailing. Government responses follow standing policies. |
+| WX10 | Historical records | Preserve significant events and regional weather records with dates, places and links to the chronicle. |
+| WX11 | Independent controls | Separate simulation frequency and intensity, gameplay consequences and audiovisual effects. Reducing flashes or thunder leaves the underlying forecast unchanged. |
+
+##### Custom recurring celestial portals • Confirmed feature
+
+During world generation, players can create recurring celestial events that temporarily open routes to other civilizations or dimensions. Use the unified world calendar so the schedule can outlive its creators and continue across successor civilizations.
+
+**Proposed event editor.** Set the name, celestial trigger, first occurrence, interval, open duration, entrance, destination and warning period. Preview the next three occurrences. Distinguish settings known to the world creator from discoveries available to the current civilization.
+
+**Illustrative event • The Twin Moon Crossing.** Every 250 years the moons align above a ruined observatory. For seven days, a gate connects it to a harbor in another dimension. In year 250, an expedition negotiates permission to trade. In year 500, descendants of the original merchants return with a copy of the treaty. The far harbor has a new government. The player can inspect the original agreement and discover whether its terms still hold.
+
+**Proposed review checks**
+
+- Advance past multiple cycles. Each crossing opens and closes once per scheduled occurrence. An enabled alert stops advancement before the next opening. Loading a shared world preserves the next date.
+- Link each visit to the recurring event in the chronicle. Preserve travelers, cargo, artifacts and ownership across crossings. A second visit cannot duplicate a unique artifact.
+- Respect disabled warfare and disaster settings even when a portal opens. Let players commemorate a crossing with a recurring festival.
+
+**Open decisions.** Determine who controls each endpoint, what happens to travelers and cargo when the gate closes, how far-side settlements evolve between openings, and whether portals support permanent colonies. The example’s dates and treaty rules are illustrative.
+
+### WS10 • Territory, borders and land ownership | In discussion
+
+#### WS10.1 • National territory and territorial expansion | Confirmed
+
+| ID | Decision | Gameplay consequence |
+| --- | --- | --- |
+| TERR01 | Hybrid territorial management (Option D) | Combine drawn claims, acquisitions, diplomacy and organic influence from settlements and infrastructure. |
+| TERR02 | Configurable founding territory | Choose an initial claim size and preview its boundary before settling. Exact sizes remain open. |
+| TERR03 | Distinct territorial statuses | Distinguish claims, effective control and recognized sovereignty. Show disputes, leases, protections and shared arrangements where applicable. |
+| TERR04 | Multiple routes to expansion | Settle, buy, exchange or negotiate land. Military acquisition requires warfare to be enabled. Peaceful single-city progression remains viable. |
+| TERR05 | Wilderness claims | Explore and survey land, declare a claim and establish a physical presence such as an outpost before full recognition. |
+| TERR06 | Optional administrative hierarchy | Organize and name provinces, counties, settlements, districts and neighborhoods as needed. A small city can omit intermediate levels. |
+| TERR07 | Border tools | Draw freeform or polygon boundaries, follow rivers, ridges, coasts or roads, snap to existing borders and preview conflicts. |
+| TERR08 | Acquisition and upkeep | Preview one-time costs separately from ongoing administration, access and service expenses. |
+| TERR09 | Noncontiguous territory | Establish overseas colonies, distant outposts and enclaves. Transport and administration can connect holdings without a continuous land corridor. |
+| TERR10 | Voluntary withdrawal | Transfer or sell territory, relinquish a claim or grant independence. Preserve residents, built structures and history through the change. |
+| TERR11 | Persistent place names | Name geographical features and administrative areas. Retain earlier names and the periods when they were used. |
+| TERR12 | Animated historical political map | Select a date or replay thousands of years of changing territory, including the rise, expansion, fragmentation, union and collapse of civilizations. |
+
+##### Watching civilizations rise and fall • Design priority
+
+**Confirmed experience.** From the world map, select a historical period and watch political boundaries change over centuries or millennia. A fallen kingdom remains available for historical inspection. Include generated history before the player arrived and subsequent events in the same world.
+
+**Proposed controls.** Play, pause, scrub, change playback speed, jump to the next border change or follow a civilization. Select a border to inspect the dated claim, treaty, succession or other event that changed it. Use period-appropriate labels and distinguish disputed claims from recognized territory. Switch between surface, underground and canopy jurisdictions while retaining the selected date.
+
+**Proposed review example.** Begin a 2,000-year replay with a mountain city-state. Pause as it establishes an island colony, then follow the colony through independence, a name change and a union with another kingdom. Search by its original name to find the island centuries after the founding state disappears.
+
+**Proposed checks**
+
+- Step backward and forward across independence. The island changes government on the recorded date. Its settlement and local history continue. The mainland’s underground neighbor retains its own borders.
+- A claim appears before recognition. A viewer can tell when effective control changed and inspect the reason. Never invent intermediate conquests to smooth the animation.
+- Save, reload and compare the same historical dates. Playback leaves the live world unchanged. Under restricted discovery, the replay must respect what the player can see.
+- Prototype replay performance across millennia using dated boundary changes and periodic map snapshots. Storage strategy and measured limits remain open.
+
+#### WS10.2 • Private property, land parcels and ownership | Current discussion
+
+Who draws lots, who owns the land and buildings, and how can the player acquire occupied property for public works?
+
+#### WS10.3 • Vertical territory, mineral rights and airspace | Open
+
+#### WS10.4 • International borders, crossings and disputes | Open
 
 ### Before founding
 
@@ -924,7 +994,7 @@ Offer a readable starter valley and later a choice of generated maps with reusab
 
 ### Boundaries and expansion
 
-Start with a surveyed valley and an outlined boundary. Show nearby opportunities before the player expands. A proposed land grant adds one connected area at a visible cost. Changing the visible layer incurs no fee and grants no new building rights. Check the governing authority at the selected elevation under WS07.13. The player still pays for excavation, platforms and access.
+Start with a surveyed valley and an outlined boundary. Show nearby opportunities before the player expands. Preview both adjacent expansion and distant holdings, including acquisition and ongoing costs under WS10.1. Changing the visible layer incurs no fee and grants no new building rights. Check the governing authority at the selected elevation under WS07.13. The player still pays for excavation, platforms and access.
 
 For the first playable valley, use one hillside entrance with an inspectable housing capacity. Reserve room in the design for a second entrance and internal routes. This is a limited test of connectivity. The full game includes player-built underground streets and canopy networks under F03. The entrance-only prototype tests one part of that goal.
 
@@ -1128,7 +1198,7 @@ Revisit each topic when its chapter comes up. These questions do not block the G
 1. **Founding.** GV05.2 confirms single or mixed expeditions. Balance starting supplies and professions for each origin.
 2. **Time.** WS09.1 confirms one clock for daily routines and generational change. Validate normal day length and accelerated simulation against the same calendar.
 3. **Ownership.** Which businesses can change hands, and how should purchase offers, sale prices and outstanding obligations work under GV01.2?
-4. **Growth.** Should new territory be purchased, earned through population milestones or available immediately? Check whether a player can reach essential resources without a forced growth strategy.
+4. **Growth.** WS10.1 confirms multiple expansion routes. Balance initial claim sizes and costs. Check whether a player can reach essential resources without a forced growth strategy.
 5. **Scale.** Is the desired endgame a detailed town of thousands or a metropolis of hundreds of thousands? Choose a target before promising a particular level of individual detail.
 
 ### Draft history
@@ -1165,3 +1235,5 @@ Revisit each topic when its chapter comes up. These questions do not block the G
 - **v0.2, review 28** confirms WS09.1 and visual historical replays. WS09.2 opens with citizen aging and lifespans.
 - **v0.2, review 29** confirms WS09.2, including hybrid compatibility and personal historical memory. WS09.3 opens with seasonal cycles.
 - **v0.2, review 30** confirms WS09.3, including hybrid agriculture and custom annual commemorations. WS09.4 opens with weather and forecasting.
+- **v0.2, review 31** confirms WS09.4 and recurring celestial portals, closes WS09 and opens WS10.
+- **v0.2, review 32** confirms WS10.1 and animated political history across millennia. WS10.2 opens with private property and parcels.
