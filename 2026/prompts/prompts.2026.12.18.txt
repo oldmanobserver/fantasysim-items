@@ -1,0 +1,39 @@
+I want to start thinking about the foundation and ideas for my next game.   I'm thinking a Fantasy Sim game very similar to SimCity and City Skyline BUT in a fantasy world.   I love those kinds of games and I'm not seeing many games out in the market that are in that genre.
+
+Am I correct in that?  Are there any Fantasy Sim type games?
+
+Fantasy to me means:
+
+Humans, Dwarves, Elves, Gnomes, Hobbits (and other short humans or variation if copyright issues)
+
+Dragon, Goblins, Orcs, Spider (and other creatures)
+
+Wizards, Rogues, Warriors, Cleric, Druids (and other specialities)
+
+Castles, moats, chips, carts, oxen and horse (and similar).
+
+Maybe zoning can be homesteads and markets but maybe zoning can also be species like Humans here, and Dwarves there, Elves live here, etc...
+
+Dungeons to explore, farmers to harvest, pubs/taverns to hang out...elves living in trees, Dwarves underground, etc...
+
+I want it to work very much like SimCity and Skyline where you can draw roads (dirt, cobblestone, etc...) and layout zones (residential zones, commerical, industrial (not sure if that will have a concept...maybe farming) but these zones should take into account race (so a elf residential zone, or human residential zone or drawf commerical, etc... along with having mix zones (human alliance (human, elves, etc... or evil alliance (orcs, goblins, etc...)) )
+
+It's hard for me to layout all of the requirements of a simcity (i haven't plan them in a long time).   I would love for it to have a lot of detail, complexities but accessbile to new players to starts but that depth for good players to really dig into.
+
+
+How best to outline the requirmenets?  Could you help with that?
+
+
+----
+
+Architecturally, what do we think is the best way to build this?
+
+1) Unity
+2) Unreal Engine
+3) Browser Based (three.js or similar)
+4) Custome Engine (using any tools you want)
+
+
+I'm leaning towards number 4 because I won't ever maintain the code myself and this might allow for the most flexibilty and performance optimization whereas number 1 and 2 might have limitation and features in the engine that I just don't need.  I wouldn't mind number 3 if it can handle all of the features as the browser will be the most accessible.
+
+I do want this to look great, not simple polygon images and if possible generate all graphics and models for the game dynamically / procedurally.

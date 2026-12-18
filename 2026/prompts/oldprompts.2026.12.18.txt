@@ -1,0 +1,91 @@
+I've started my first game ever using Unity and C# called ViewerFrenzy.  A Stream Racer and Marbles like game.  You have helped me quite a bit with the development and looking like I can release early access on steam in April/May of 2026.
+
+I want to start thinking about the foundation and ideas for my next game.   I'm thinking a Fantasy Sim game very similar to SimCity and City Skyline BUT in a fantasy world.   I love those kinds of games and I'm not seeing many games out in the market that are in that genre.
+
+Am I correct in that?  Are there any Fantasy Sim type games?
+
+
+------------
+
+Fantasy to me means:
+
+Humans, Dwarves, Elves, Hobbits (and other races)
+
+Dragon, Goblins, Orcs, Spider (and other creatures)
+
+Wizards, Rogues, Warriors, Cleric, Druids (and other specialities)
+
+Castles, moats, chips, carts, oxen and horse (and similar).
+
+Maybe zoning can be homesteads and markets but maybe zoning can also be species like Humans here, and Dwarves there, Elves live here, etc...
+
+Dungeons to explore, farmers to harvest, pubs/taverns to hang out...elves living in trees, Dwarves underground, etc...
+
+----
+
+Here is my current game Unity files (minus large images and similar).  It's a game like Marbles and Stream Racer.
+
+It has a track editor that include placing road (in ground mode).   There is also a component toolbox on the right that could show different road time.  So instead of a paved road, we can have a dirt road component, brick road component and maybe other fantasy like road (granite perhaps).
+
+Do think this is worth looking and perhaps using as a starting point?
+
+
+---------
+
+I'm fairly new to Unity but an experience developer otherwise (mostly business applications). I'm building a SimCity like game but in a fantasy world.  For now, I want to build some basic stuff in the game.  I don't have anything yet.
+
+Game Details
+* Unity 6.3 LTS
+* Will place roads
+* Users can zone areas for race settlements (Human, Elves, Dwarves, Halflings, etc..) 
+    * special builds for trading among settlements
+    * magic to handle "modern" day stuff like "electricity", drainage, etc..
+    
+
+1) I want a startup scene - This will be the first scene and will be used to eventually preload stuff for the game.
+2) Main Menu page
+    Will have buttons for New Game, Create Map and Exit 
+3) New Game will take you to scene that will show the maps available (for now don't worry about that part).
+    Start Game button - will start the game (eventually the user will select a map)
+    Exit Button (back to main menu)
+4) Create a Map - will take you to a scene that will show the maps available (for now don't worry about that part)
+    Exit Button (back to the main menu)
+
+As always, if you provide any instructions, please be very explicit since I'm new.
+
+---------
+
+I'm fairly new to Unity but an experience developer otherwise (mostly business applications). I'm building a SimCity like game but in a fantasy world.  For now, I want to build some basic stuff in the game.  I don't have anything yet.
+
+Game Details
+* Unity 6.3 LTS
+* Will place roads
+* Users can zone areas for race settlements (Human, Elves, Dwarves, Halflings, etc..) 
+    * special builds for trading among settlements
+    * magic to handle "modern" day stuff like "electricity", drainage, etc..
+    
+I want to start with the Create Map scene (30_CreateMap.unity).  
+
+1) New Map button will take you to the 50_EditMap.unity scene to create a new map
+2) A simple list of the current maps (it will start with zero maps)
+3) Once there are maps available, then the user can select a map and this hit the new "edit map" button that needs to be made available.
+
+On the Edit Map Scene
+
+1) Select a ground image (via a drop-down).  
+2) They can also upload a ground image (png,jpg files).
+3) Select a sky image (via an image).
+4) They can also upload a ground image (png,jpg files).
+5) Text Box for Map Name (should be unique)
+6) Save and Exit button (will save and the exit back to create map scene).
+7) Exit button.  Will exit if no changes.  If changes, should prompt yes or no proceed warning them that they will lose changes.
+8) Save button will just save the game.
+
+(maps should periodically save every few minutes or so if there have been changes) so that i can be used for recovery.  It should not overwrite the main save file for the map though.
+
+Eventually in the long run, the user will be able to edit the map with ground topology, rivers, caves, etc... (but that will be later just want you have an idea).
+
+I'm attaching my code (minus images).  Please make sure you review the project files carefully and keep changes consistent. As always, if you provide any instructions, please be very explicit since I'm new.
+
+When you make changes to the source code, can you please only provide the modified files? It should still be zipped and in the correct path. This will save me a lot of time not having to overwrite files that haven't changed. 
+
