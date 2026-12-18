@@ -26,6 +26,8 @@ How best to outline the requirmenets?  Could you help with that?
 
 ----
 
+Before we begin those three item maybe we should discuss architect.  It could help determine the art, visual styles and development feasbility (note I won't be developing this but you will).
+
 Architecturally, what do we think is the best way to build this?
 
 1) Unity
