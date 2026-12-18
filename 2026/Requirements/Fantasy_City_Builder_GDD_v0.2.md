@@ -815,7 +815,7 @@ A town fills a reservoir upriver from a foreign port. Falling water leaves a car
 | TIME07 | Advancement reports | Compare starting and ending conditions and review significant events with links to the chronicle. An interrupted report covers only elapsed time. |
 | TIME08 | Automatic restore point | Save the pre-advance world before a historical jump. Provide a way to return to that exact state. |
 | TIME09 | Spectator time controls | Retain time controls while watching citizens, caravans, ships, expeditions and battles. Changing cameras preserves speed by default. |
-| TIME10 | Long-term retention | Preserve ancestry, founders, rulers, favorites, notable people, landmarks, ships, artifacts and significant events permanently. Summarize routine transactions and statistics over time. |
+| TIME10 | Long-term retention | Preserve ancestry, founders, rulers, favorites, notable people, landmarks, ships, artifacts, property ownership and occupancy histories, treaty records and significant events permanently. Summarize routine transactions and statistics over time. |
 
 **Proposed continuity checks.** Start a voyage on the last day of a year. Advance 25 years with an arrival interruption enabled. Verify that the calendar rolls over, the ship arrives only once and the report ends on its arrival date. Restore the pre-advance save and verify the ship is still at sea with its cargo. Compare normal and accelerated runs for missed scheduled events, duplicate payments and resource imbalances.
 
@@ -831,7 +831,7 @@ Players can revisit significant events visually from the chronicle. The experien
 - Label a scene **Recorded replay** when preserved simulation detail supports the original sequence. Label a scene **Historical reconstruction** when the chronicle supplies the participants, location and outcome but intermediate movement is approximate. Show a written record alone if even a reconstruction lacks sufficient evidence.
 - Keep the permanent historical record independent of high-detail replay storage. Test event capture, storage costs, player-pinned replays, compatibility after game updates and inclusion in shared worlds before promising exact playback coverage.
 
-**Open for review.** Decide which events warrant automatic recording, how players can preserve personal moments and whether cinematic exports should be supported.
+**Confirmed under WS12.4.** Hybrid recording combines automatic capture, player preferences and labeled reconstruction. Players can protect recordings and export cinematic videos. Specific capture defaults and storage budgets remain open.
 
 #### WS09.2 • Citizen aging, lifespans and generational progression | Confirmed
 
@@ -935,7 +935,7 @@ During world generation, players can create recurring celestial events that temp
 
 **Open decisions.** Determine who controls each endpoint, what happens to travelers and cargo when the gate closes, how far-side settlements evolve between openings, and whether portals support permanent colonies. The example’s dates and treaty rules are illustrative.
 
-### WS10 • Territory, borders and land ownership | In discussion
+### WS10 • Territory, borders and land ownership | Confirmed
 
 #### WS10.1 • National territory and territorial expansion | Confirmed
 
@@ -969,13 +969,314 @@ During world generation, players can create recurring celestial events that temp
 - Save, reload and compare the same historical dates. Playback leaves the live world unchanged. Under restricted discovery, the replay must respect what the player can see.
 - Prototype replay performance across millennia using dated boundary changes and periodic map snapshots. Storage strategy and measured limits remain open.
 
-#### WS10.2 • Private property, land parcels and ownership | Current discussion
+#### WS10.2 • Private property, land parcels and ownership | Confirmed
 
-Who draws lots, who owns the land and buildings, and how can the player acquire occupied property for public works?
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| PROP01 | Identifiable owners | Inspect who owns developed land and structures, including public, private, institutional and shared ownership. |
+| PROP02 | Hybrid parcel generation (Option D) | Roads and zoning generate suitable lots automatically. Players can draw, merge, subdivide, adjust, reserve and preserve parcels. Preview affected occupants and rights before committing. |
+| PROP03 | Separate interests | Land, buildings and individual units can have different owners and tenants. Inspect a ground lease, shop operator and upstairs household independently. |
+| PROP04 | Dynamic valuation | Access, amenities, scenery, services, hazards, condition, supply and demand influence value. Explain major changes. |
+| PROP05 | Housing and investment markets | Households can rent, share, buy, build, invest or move. Businesses and landlords can offer homes and commercial space. |
+| PROP06 | Public works on private land | Preview acquisition, compensation, relocation and construction costs. Negotiate, use lawful compulsory purchase where permitted or choose an alternative route. |
+| PROP07 | Generational estates | Property can pass to heirs. Preserve family ownership history across divisions, sales and transfers. |
+| PROP08 | Comprehensive property history | Select a building to trace every owner, resident household, tenant and business, with dates, units, old addresses and significant events across centuries. |
+| PROP09 | Taxes and housing policies | Governments can set property taxes, rent controls and housing policies across applicable jurisdictions. |
+| PROP10 | Preservation | Protect individual buildings, parcels and entire neighborhoods. Flag conflicts before redevelopment or demolition. |
+| PROP11 | Maintenance and decay | Condition responds to upkeep, materials and exposure. Neglect can lead to declining value, unsafe occupancy, abandonment and ruin. |
+| PROP12 | Property industries | Citizens and businesses can pursue development, speculation, appraisal, property management and restoration. |
 
-#### WS10.3 • Vertical territory, mineral rights and airspace | Open
+##### Eight centuries at 14 Royal Market Street • Design priority
 
-#### WS10.4 • International borders, crossings and disputes | Open
+**Confirmed experience.** The building inspector opens a dated record of every owner, business and family that occupied the building. Preserve simultaneous uses, vacancies and changes in ownership even when occupants stay. Keep these records when routine payments are summarized under TIME10.
+
+**Proposed interaction.** Choose a year to see who owned the land, who owned the structure and who occupied each unit. Select a name to open the corresponding family, citizen or business history. Filter by unit or event type. Search by current or former address.
+
+| Year | Selected entries in the building record |
+| --- | --- |
+| 12 | Mara Stone builds a home on land leased from the town at 6 East Lane. |
+| 74 | Mara’s heirs lease the ground floor to Riverbend Bakery. The Stone family remains upstairs. |
+| 118 | The Merchant Guild buys the building. Both leases continue. The town retains the land. |
+| 203 | The rear garden becomes a separate parcel. East Lane becomes Royal Market Street. The house receives number 14. |
+| 812 | A player inspecting the present tavern opens its earliest entry and finds Mara in the founding roster. |
+
+**Proposed review checks**
+
+- Compare years 117 and 118. A new building owner appears without creating false move-out or move-in events. The landowner remains unchanged.
+- Search the old address after subdivision. Show the same building and link the garden’s new parcel to its former parent. Future tenants of a new garden cottage never appear as occupants of the original house.
+- If the house is demolished and rebuilt, retain the first building’s record. Link both structures through the site history and distinguish their occupants.
+- Advance centuries, save and reload, then import a shared world. Verify that short tenancies, overlapping uses and ordinary families remain searchable alongside celebrated owners.
+
+#### WS10.3 • Vertical territory, mineral rights and airspace | Confirmed
+
+| ID | Decision | Gameplay consequence |
+| --- | --- | --- |
+| VRT01 | Hybrid vertical ownership (Option D) | Use familiar layers for everyday decisions. Define exact horizontal and vertical limits for a chamber, corridor or overlapping claim when needed. |
+| VRT02 | Independent rights | Manage surface, mineral, excavation, water, timber, canopy, transit and magical rights separately. Permission to tunnel does not automatically include permission to sell the ore. |
+| VRT03 | Transferable interests | Sell, lease, inherit or transfer eligible rights. Preserve the holder, scope, term and history of each interest. |
+| VRT04 | Underground permissions | Preview conflicting foundations, infrastructure, protected sites and borders. Show required permissions, easements and compensation before authorizing excavation. |
+| VRT05 | Canopy and root protection | Separate tree stewardship, root protections, platforms and buildings from ownership of the ground below. |
+| VRT06 | Consequences across layers | Damage to protected roots or rock formations can threaten structures, harm ecosystems and violate treaties. Respect configured hazards and peaceful play. |
+| VRT07 | Airspace | Designate flight corridors, restricted zones and international overflight agreements. |
+| VRT08 | Maritime and seabed rights | Distinguish shipping, fishing, salvage, underwater sovereignty and seabed extraction. A surface shipping agreement alone grants no seabed mining rights. |
+| VRT09 | Shared infrastructure | Multiple civilizations can jointly fund and operate facilities, divide maintenance obligations and share proceeds by agreement. |
+| VRT10 | Three-dimensional inspection | Select a location and inspect known jurisdictions, owners, rights, restrictions and disputes using overlays and vertical cross sections. |
+| VRT11 | Three administrative settings | Simplified automates most permissions. Standard leaves significant conflicts to the player. Advanced exposes detailed permits, contracts and negotiations. Delegated authority follows spending and approval limits. |
+
+##### The Three Kingdoms Grand Lift • Design priority
+
+**Confirmed experience.** Build a shared transportation hub connecting a dwarven underground city, a human surface settlement and an elven canopy civilization. Each retains its government and territory. Players can follow a person or shipment through connected transport systems and inspect who operates each segment.
+
+**Proposed layout**
+
+| Stop | Passenger connection | Freight connection |
+| --- | --- | --- |
+| Deepstone below ground | Mine cart station and passenger lift | Foundry sidings feed a heavy freight lift. |
+| Riverhaven at the surface | A common concourse links both lifts to streets and ferries. | A transfer warehouse divides heavy loads among carts and smaller canopy lifts. |
+| Silverleaf in the canopy | Elevated bridges lead to homes and the market. | A reinforced landing limits loads to the capacity of the supporting trees. |
+
+**Proposed journey.** A dwarven engineer rides from Deepstone to supervise a bridge repair in Silverleaf. Twelve crates of fittings follow by freight. The lower lift carries all twelve. The upper lift carries four at a time. When the engineer reaches the worksite, the remaining crates may still be queued at Riverhaven. Selecting the bridge project shows which crates are in storage, in transit or delivered.
+
+**Proposed review checks**
+
+- Close the upper freight lift after one load. Four crates have arrived and eight remain at the transfer warehouse. Passenger service and surface deliveries can continue if their routes remain open. Resuming service delivers the remaining eight exactly once.
+- For a sample agreement, divide 1,000 gold of fares and 250 gold of upkeep in shares of 40% for Riverhaven, 35% for Deepstone and 25% for Silverleaf. Verify net receipts of 300, 262.50 and 187.50 gold respectively. The agreement determines shares. They need not match construction contributions.
+- Preview a lift shaft crossing protected roots. Show the relevant authority and alternate alignments without revealing undiscovered chambers. Simplified administration must still respect the protection agreement.
+- Record the joint opening in all three chronicles with a shared event reference. Later changes in ownership or border policy preserve the original agreement in the historical record.
+
+#### WS10.4 • International borders, crossings and disputes | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| BDR01 | Independent border policies | Set different entry rules for each neighboring or distant civilization. |
+| BDR02 | Physical crossings | Build and staff checkpoints, customs houses and international terminals. Inspections and queues affect actual journeys. |
+| BDR03 | Transit rights | Allow passage along an agreed route without granting general entry. A traveler may transfer between Grand Lift platforms without permission to enter Riverhaven. |
+| BDR04 | Citizenship records | Track birthplace, citizenship, residence, immigration and naturalization separately and preserve changes over time. |
+| BDR05 | International employment | Citizens can live in one kingdom and work in another. Commuting depends on available routes and permissions. |
+| BDR06 | Customs and trade | Set tariffs, exemptions, quotas, import restrictions and export policies. Show which agreement or policy affects a shipment. |
+| BDR07 | Illegal commerce | Simulate smuggling and customs enforcement as part of the economy. |
+| BDR08 | Refugees | Preserve personal identities, occupations, family ties and histories through displacement, resettlement and return. |
+| BDR09 | Emerging disputes | Historical claims, scarce resources and shared geography can create disagreements between governments. |
+| BDR10 | Peaceful resolution | Support negotiation, compensation, arbitration, mediation and shared rights. Keep meaningful resolution available with warfare disabled. |
+| BDR11 | Permanent treaty documents | Inspect the original text and signatories, dated amendments, recorded violations, renewals, expiration terms and current status across generations. |
+| BDR12 | Persistent infrastructure | Former crossings remain available for reuse, preservation or abandonment as borders move. Retain earlier functions in property history. |
+| BDR13 | Configurable administration | Simplified automates routine management. Standard escalates important decisions to the player. Advanced exposes crossing-specific controls for staffing, tariffs and agreements. |
+
+##### A thousand years of the Treaty of the Three Kingdoms • Design priority
+
+**Confirmed experience.** Select an agreement still in effect a millennium after signing and inspect the original document, individual signatories, amendments and historical violations. The original wording and earlier versions remain accessible after renewal or expiration.
+
+**Proposed interaction.** Select a toll on a Grand Lift shipment and open the governing clause. Compare the original wording with the version in force on any chosen date. Select a signature to inspect that ruler’s biography and descendants. Select a violation to see the clause in force at the time, the affected parties and the outcome.
+
+| World year | Illustrative treaty history |
+| --- | --- |
+| 284 | Queen Elara of Riverhaven, King Thrain of Deepstone and Speaker Sylvara of Silverleaf sign a 500-year transit agreement. Article IV guarantees toll-free passage for relief grain. |
+| 612 | Riverhaven collects a toll on relief grain. The archive links the shipment, the finding that Article IV was violated and the refund. |
+| 701 | The signatories’ successors amend Article IV to include medicine. The original grain exemption remains intact. |
+| 784 | The three governments renew the agreement for 500 years. The renewal records its own representatives. |
+| 1283 | The governments approve an extension through year 1784. |
+| 1284 | A merchant challenges a toll on medicine. The player can open the 701 amendment and verify that the exemption still applies. |
+
+**Proposed checks.** Inspect a medicine shipment dated 612. The later amendment cannot apply retroactively. Verify that the original three signatories remain distinct from renewal representatives. Advance a millennium, save and reload, then import the living world. The historic violation, refund and original text remain inspectable after routine commercial records have been summarized.
+
+### WS11 • Exploration, mapping and undiscovered regions | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| WS11.01 | Configurable visibility (Option D) | Default to knowledge-based exploration. Offer full visibility and traditional fog of war, with independent controls for geography, resources, politics, threats and other layers. |
+| WS11.02 | Dated knowledge | Track discovery level, source, accuracy and observation date separately for each type of information. A well-charted coast may have outdated political borders. |
+| WS11.03 | Citizen discoveries | Farmers, hunters, merchants and other residents contribute alongside professional explorers. Preserve who discovered what and when. |
+| WS11.04 | Physical maps | Maps can be created, copied, traded, collected, inherited, lost and recovered. Preserve authorship, date and provenance. |
+| WS11.05 | Cartography | Skilled cartographers can accompany expeditions, update charts and operate mapmaking businesses. Skill affects accuracy. |
+| WS11.06 | Sponsored expeditions | Set objectives, destination, personnel, supplies, budget and risk tolerance. Follow the expedition during its journey. |
+| WS11.07 | First contact | Observe encounters and preserve the date, participants, location and outcome in history. |
+| WS11.08 | Hybrid transmission (Option C) | Players can witness events immediately. Official knowledge updates when a report reaches the appropriate institution. Offer instant communication as a setting. |
+| WS11.09 | Loss and rediscovery | Active civilizations may lose access to knowledge through destroyed records, lost witnesses or collapse. The permanent player archive preserves the historical record. |
+| WS11.10 | Archaeology | Employ archaeologists, fund digs and research, recover artifacts and develop museums and related industries. |
+| WS11.11 | Naming discoveries | Retain local names or choose new ones. Record discoverers, dates and later changes without erasing earlier usage. |
+| WS11.12 | Historical comparison | Replay actual world history and the selected civilization’s knowledge at the same historical date. |
+
+#### Two maps of the same day • Design priority
+
+**Confirmed experience.** Compare what existed with what a civilization knew at the time. A later discovery must never rewrite what the civilization previously believed. Keep the actual event date, eyewitness observation date and official receipt date distinct.
+
+**Proposed interface.** Synchronize the date, zoom, camera position and elevation across two maps. Select a difference to inspect the latest report available on that date, its source and the next update. Let the player advance to the event, observation or arrival of the news. Offer a spoiler warning before revealing previously unknown areas in an unrestricted historical comparison. Viewing the archive never transmits information to a civilization.
+
+**Example • The missing capital of Blackstone**
+
+| Year | What existed | What Eldoria knew |
+| --- | --- | --- |
+| 410 | A visiting merchant finds Blackstone Keep thriving. | The merchant returns that year with a chart showing the occupied capital. |
+| 432 | A landslide destroys the keep. | The chart still shows the capital. Eldoria has received no new report. |
+| 447 | A market town opens across the river. | The keep remains the last known capital, with an aging source date. |
+| 460 | Eldorian explorers survey the ruins and find the town. The player can watch. | The survey is still aboard the expedition ship. The capital’s chart remains unchanged. |
+| 461 | The ship reaches Eldoria and submits the survey. | The official map now shows the ruins and town, observed in 460 and reported in 461. |
+
+**Proposed review checks**
+
+- Rewind to 447 after receiving the survey. Verify that the old chart appears in Eldoria’s view and the new town appears only in the actual-world view.
+- If the ship sinks before reporting, keep the chart unchanged until another source arrives. A salvaged journal retains its original observation date.
+- In instant communication mode the 460 observation updates Eldoria’s knowledge immediately. In either mode, spectating alone cannot change trade routes or unlock diplomacy.
+- After save, reload or a historical jump, reproduce both views on the same date. Respect restricted discovery in ordinary maps and replays. The precise spoiler controls for the comparison view remain open.
+
+### WS12 • World history generation | Confirmed
+
+#### WS12.1 • Historical generation, world ages and simulation depth | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| HIST01 | Hybrid historical simulation (Option C) | Simulate broad developments in distant eras and increasingly detailed settlements, households and economic activity closer to play. Preserve significant people, places, artifacts and events across eras. |
+| HIST02 | Configurable world age | Select a young world or generate millennia of history. Tens of thousands of years are a design target subject to generation time and storage tests. |
+| HIST03 | Dynamic historical eras | Identify eras from consequential events. Global and local histories can mark different turning points. |
+| HIST04 | Connected causes and consequences | A fallen capital can leave physical ruins, displaced families, disrupted trade, successor states and rival claims. |
+| HIST05 | Generation controls | Adjust population, politics, technology, magic, disasters, warfare and other historical influences. |
+| HIST06 | Independent historical depth | Choose generation detail separately from world age. A short, richly documented history and a long, broadly simulated one are both valid. |
+| HIST07 | Watch history unfold | Observe an animated political map during generation. Inspect emerging settlements, changing borders and fallen civilizations. |
+| HIST08 | Control generation | Pause, save, resume, extend the target date or stop early and begin founding in the current world. |
+| HIST09 | Historical checkpoints | Preserve selected moments as playable starting points. Create alternate timelines while retaining the original history. |
+| HIST10 | Distinct historical perspectives | Distinguish actual events, official accounts, witness memories, archaeological evidence, religious interpretations, legends, myths and lost knowledge. |
+| HIST11 | Consistency validation | Check dates, ancestry, ownership, signatories, artifacts, geography, routes and surviving consequences before play, including when starting from an earlier checkpoint. |
+
+##### Choosing when to enter history • Design priority
+
+**Confirmed experience.** Watch the world develop before choosing when to establish a civilization. Stop at the current moment or return to a saved checkpoint. Starting a new timeline preserves the original world and gives the player a chance to change what happens next.
+
+**Proposed walkthrough.** Set a target of 5,000 years. In year 2,183, an empire’s floating capital is drawing heavily on a regional mana source. Pause, inspect the surrounding valley and save a checkpoint. Resume generation. In year 2,246, the capital falls. Its surviving citizens found three rival kingdoms. When generation ends, compare three starts.
+
+| Starting point | Situation on arrival |
+| --- | --- |
+| Year 2,183 | Found a settlement while the capital is still airborne. Trade or research could change its fate. |
+| Year 2,246 | Start from a checkpoint saved after the disaster. Survivors need shelter and the valley’s routes have changed. |
+| Year 5,000 | Settle beside ancient ruins. Local accounts disagree about what caused the fall. |
+
+**Proposed review checks**
+
+- Clearly distinguish dates available for historical viewing from playable checkpoints. Mark the current generation year and let the player save it before continuing.
+- Prepare the chosen year at playable detail. Respect earlier facts when filling gaps. A person already recorded as dead cannot become a living governor. A bridge built in a later year must not exist yet.
+- Keep future outcomes out of the new civilization’s maps, archives and diplomatic knowledge. Events after the branch can change. Keep the original timeline available for comparison.
+- Validate a founding site against conditions in that year. If a valley is occupied, offer alternative sites without erasing its residents or advancing time.
+- Save during generation, reload and resume. Check the year, selected settings, existing checkpoints and historical continuity.
+
+**Open details.** Decide automatic checkpoint frequency, whether arbitrary dates can be reconstructed for play, how to handle missing records in older eras and how much disk space to reserve. No maximum age or generation speed is guaranteed.
+
+#### WS12.2 • Ancient civilizations, dynasties and historical figures | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| LEG01 | Permanent civilization profiles | Inspect a fallen kingdom’s founding, rulers, territory, culture, achievements, decline, surviving sites and successors. |
+| LEG02 | Geographically accurate remains | Find a former capital beneath a later city or follow a surviving aqueduct back to its builders. |
+| LEG03 | Persistent dynasties | Trace royal and noble families through reigns, marriages, exile, branching lines, extinction and restoration across kingdoms. |
+| LEG04 | Configurable succession | Governments can select and reform succession laws. Evaluate historical transfers under the laws in force at the time. |
+| LEG05 | Emergent historical figures | Citizens become significant through their actions. Later discoveries can change how their lives are understood. |
+| LEG06 | Evidence-based biographies | Generate biographies from recorded events and link to people, places, works and sources. Leave unsupported details unknown. |
+| LEG07 | Family reputations | Families develop traditions, specialties and standing over generations. Individuals can choose different careers and earn their own reputations. |
+| LEG08 | Cultural evolution | Trade, migration and contact can transform or combine customs, architecture, language and artistic traditions. |
+| LEG09 | Survival after collapse | People, families, religions and customs can continue in other communities after a government falls. |
+| LEG10 | Restoration | Research, descendants and recovered artifacts can support restoration of an ancient civilization. Ancestry can establish a claim. Present ownership and recognition still require resolution. |
+| LEG11 | Influential nonroyal families | Merchant, artisan, banking and other families can accumulate property, wealth and political influence across generations. |
+| LEG12 | Commemoration | Honor individuals through monuments, holidays, memorial trees, named landmarks and cultural traditions. Link honors to their biographies. |
+
+##### The last descendant of House Ironcrest • Design priority
+
+**Confirmed experience.** An ordinary citizen can be the last surviving descendant of a dynasty whose kingdom vanished thousands of years ago. Discovering the connection can bring a forgotten civilization back into political life.
+
+**Proposed investigation.** In year 4,721, Durgan Vale repairs freight lifts in Deepstone. Ironcrest fell in year 1,842, exactly 2,879 years earlier. An excavation beneath a freight station uncovers an evacuation register listing the last monarch’s daughter under the surname Vale. An old guild ledger connects her to a family of engineers. The player opens Durgan’s family tree and asks the archivist to reconcile the two records.
+
+1. **Follow the evidence.** Show the documented descent and highlight gaps. Let players inspect individual links and jump between the two family trees. A shared surname or possession of the crown alone cannot prove descent.
+2. **Test the claim.** Research surviving branches, including families that emigrated. Use “last known descendant” when records are incomplete. Reserve “last surviving descendant” for cases where the simulation can establish it and the player has sufficient evidence. A shallow historical simulation must not treat missing people as dead.
+3. **Respect citizen autonomy.** Durgan may accept a public role, support a cultural restoration or remain an engineer. Record lineage separately from succession eligibility, willingness to govern and diplomatic recognition.
+4. **Connect the discovery to the world.** The ruins may be occupied. A museum, negotiated restoration or a new settlement honoring Ironcrest can preserve the discovery without displacing residents or forcing war.
+
+**Proposed checks.** Reveal a second living branch through a foreign archive. Update the current claim while preserving the earlier report as a dated belief. Test a separate world with a verified sole survivor. Advancing history must preserve that citizen’s original family, occupation and property records. A restored kingdom does not automatically inherit current territory or reactivate expired treaties.
+
+#### WS12.3 • Legendary artifacts, lost technologies and historical mysteries | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| ART01 | Permanent artifact identities | Trace a significant object through creation, ownership, custody, locations, repairs, loss and recovery. Preserve its record even if the object is destroyed. |
+| ART02 | Significance earned through events | An ordinary possession can become a national treasure because of who carried it and what happened. |
+| ART03 | Independent measures of value | Assess material rarity and historical significance separately. A common iron lantern can outrank a jeweled replica in a museum collection. |
+| ART04 | Authentication | Investigate inscriptions, illustrations, materials, provenance and testimony. Track replicas, deliberate counterfeits and mistaken attributions separately from the actual object. |
+| ART05 | Lost knowledge | Civilizations can lose advanced techniques and rediscover them through surviving works, records, other societies or witnesses. |
+| ART06 | Staged recovery | Move from discovery through translation, study, reconstruction and testing before a recovered technique becomes usable at scale. |
+| ART07 | Generated historical mysteries | Derive unanswered questions and discoverable clues from the world’s actual past. |
+| ART08 | Investigation management | Assign researchers and budgets. Track evidence, competing explanations, witnesses, active expeditions and unresolved questions. |
+| ART09 | Working cultural institutions | Museums, archives and libraries support preservation, research, education, tourism and local economic activity. |
+| ART10 | Modular museums | Design galleries, place exhibits and walk through the completed museum in first person. Inspect an object at its display case. |
+| ART11 | Configurable deterioration | Storage, exposure and materials influence condition. Fund restoration or disable decay. |
+| ART12 | Functional magical artifacts | Some items confer abilities, costs or curses. Discovering how to use them can require research. |
+| ART13 | Player-created heritage | Name and preserve objects from the player’s own civilization and choose how to exhibit them. |
+| ART14 | Continuity across civilizations | Surviving objects retain their identities and histories through political collapse, succession and shared living-world exports. |
+
+##### The Lantern of First Light • Design priority
+
+**Confirmed experience.** An ordinary lantern carried by a dwarven miner when Stonehold first discovered daylight can become a priceless exhibit thousands of years later. Its value comes from its place in history. It needs no enchantment or rare material.
+
+**Illustrative history**
+
+| World year | Event | Evidence available to a later investigator |
+| --- | --- | --- |
+| 386 | A miner carries a standard iron lantern through the final cut above Stonehold. | The crew’s issue ledger pairs the miner with a stamped inventory number. |
+| 418 | The miner’s family lends the lantern for the Festival of First Light. | A procession sketch shows a distinctive repair to the handle. |
+| 886 | Craftspeople produce replicas for the 500th anniversary. | A workshop order identifies the commemorative batch. |
+| 1,204 | During an evacuation the original is sealed in the guild vault. | A surviving inventory lists its last recorded location. |
+| 3,371 | Archaeologists recover a lantern from the vault. A museum already displays a supposed original. | Investigators compare the stamp, repaired handle and workshop order. |
+| 3,386 | The museum opens a gallery on the 3,000th anniversary. | Visitors can inspect the original and a labeled festival replica, each with its own history. |
+
+**Proposed museum interaction.** Open the display case record to see the miner’s name, the breakthrough site, the evidence for authentication and the object’s route to the museum. Follow links to the family tree, the annual procession and the year 386 event. Label the scene according to available replay evidence under WS09.1.
+
+**Proposed checks**
+
+- Capture the connection between the miner, object and expedition at the breakthrough even if the player only names the lantern years later. Do not invent missing evidence.
+- A museum loan changes custody without changing ownership. Correcting a mistaken attribution preserves the old exhibit label as a dated historical belief.
+- A replica cannot replace the original’s history. After a shared-world import, each object has one current location. Returning to the excavated vault cannot produce another original.
+- If the original was destroyed, retain its record and allow a clearly labeled reproduction. A historical reconstruction cannot restore the physical object.
+
+#### WS12.4 • World chronicles, historical archives and replay integration | Confirmed
+
+| ID | Decision | Player experience |
+| --- | --- | --- |
+| ARC01 | Grand Archives | Open a central historical interface from gameplay or the main menu. Browse chronicles, people, families, properties, organizations, treaties, artifacts, voyages, maps and replays. |
+| ARC02 | Universal search | Search across collections. Filter by date, place, people, affiliations, relationships, event type, significance and evidence quality. |
+| ARC03 | Zoomable timeline | Move from an individual day to entire eras. Align tracks such as a dynasty, its territory and major public works. |
+| ARC04 | Connected records | Follow links between sources, bookmark entries and retrace navigation without losing the selected date or subject. |
+| ARC05 | Cinematic replay | Control time, camera position, subjects, paths and overlays where retained detail permits. Playback leaves the live world unchanged. |
+| ARC06 | Hybrid historical recording (Option D) | Automatically capture major events, configure additional subjects, protect selected recordings and label reconstructions. Use written records where visual evidence is insufficient. |
+| ARC07 | Retrospective time-lapse | Generate videos of development, landscapes and political change from retained history, including events that occurred before the player chose a camera. |
+| ARC08 | Historical comparisons | Align dates and viewpoints for side-by-side views, sliders, former footprints and historical overlays. |
+| ARC09 | Physical archives | Libraries, museums and repositories preserve knowledge available to a civilization. Their loss does not erase the permanent player archive. |
+| ARC10 | Historical narratives | Generate readable accounts offline from recorded facts. Support causal claims with evidence and distinguish disputed accounts from established events. |
+| ARC11 | Historical exports | Export illustrated civilization histories, biographies, family trees, maps and videos for use outside the game. |
+| ARC12 | Player authorship | Write and annotate journals, proclamations, exhibit labels and lore. Preserve authorship separately from simulation records. |
+| ARC13 | Anniversary notifications | Configure reminders for people, families, places, treaties, discoveries and other milestones. Link to commemoration tools. |
+| ARC14 | Foundational data management | Design for historical retention from the outset. Validate links across saves, updates and shared worlds. Estimate storage, separate optional recordings from permanent history and test snapshot, change tracking and compression strategies. |
+
+##### Illustrated history books • Design priority
+
+**Confirmed experience.** Choose a civilization and historical period and generate an illustrated book from the Grand Archives. A player can publish the story of a civilization that has fallen or share a volume alongside a living world.
+
+**Proposed workflow.** Choose the period, subjects and historical perspective. Preview a table of contents organized by era. Select maps, portraits, family trees, artifacts and event illustrations. Edit captions and add a foreword. Preview page breaks, source notes and missing illustrations before exporting. PDF and HTML are proposed formats.
+
+**Example spread • The First Light of Stonehold.** The left page shows the year 386 mining gallery in cross section, with the crew’s path to daylight marked. The right page pairs the lantern’s museum portrait with the story of its recovery and the year 3,386 anniversary. Caption the museum image with its own date. A source note links the issue ledger, family records and authentication report.
+
+##### Historical time-lapse videos • Design priority
+
+**Confirmed experience.** Return to a location after centuries of play and create a time-lapse of its evolution using available historical data. No original live camera recording is required when sufficient snapshots or reconstruction data exist.
+
+**Proposed workflow.** Select dates, camera, playback duration, captions, seasons, lighting and map layers. Preview a coverage timeline distinguishing recorded scenes, reconstructions and gaps. Offer a dated map or title card for a gap. Let the player preview without interface elements and estimate output size before rendering. MP4, offline rendering and high-resolution presets require technical validation.
+
+**Example film • A Thousand Years Above the River.** Fix the camera on a ridge overlooking the founding camp. Watch a timber crossing become a stone bridge, Greywatch rise from the quarry and a harbor spread along the river. Pause on the flood year to show the former shoreline. Close on the surviving Founders’ Oak framed by the modern square.
+
+**Proposed review checks**
+
+- Generate a book and film for the same dates. Confirm that names, ownership, buildings and political borders agree with the selected historical period and timeline branch.
+- In a civilization-knowledge edition, exclude discoveries that had not reached the civilization by the selected date. Label player commentary, uncertain claims and reconstructed imagery.
+- Remove an unprotected optional recording in a test save. Preserve the chronicle, book sources and protected recordings. Offer only supported visual alternatives for the affected clip.
+- Measure storage and export time on a long-lived world before committing to output limits. A canceled export leaves the save and archive unchanged.
+
+### WS13 • World editor and custom maps | Current discussion
+
+Decide how creators shape new geography, customize generated worlds and prepare independent scenarios without changing the source world.
 
 ### Before founding
 
@@ -1237,3 +1538,11 @@ Revisit each topic when its chapter comes up. These questions do not block the G
 - **v0.2, review 30** confirms WS09.3, including hybrid agriculture and custom annual commemorations. WS09.4 opens with weather and forecasting.
 - **v0.2, review 31** confirms WS09.4 and recurring celestial portals, closes WS09 and opens WS10.
 - **v0.2, review 32** confirms WS10.1 and animated political history across millennia. WS10.2 opens with private property and parcels.
+- **v0.2, review 33** confirms WS10.2 and permanent property histories, including simultaneous occupants and changes in parcel boundaries. WS10.3 opens with vertical rights.
+- **v0.2, review 34** confirms WS10.3 and documents the Three Kingdoms Grand Lift. WS10.4 opens with international transit.
+- **v0.2, review 35** confirms all thirteen border decisions and permanent treaty histories, closes WS10 and opens WS11.
+- **v0.2, review 36** confirms WS11, including hybrid transmission and historical map comparison. WS12 opens with the depth of generated history.
+- **v0.2, review 37** confirms WS12.1, including watching generation and founding from historical checkpoints. WS12.2 opens with ancient civilizations and dynasties.
+- **v0.2, review 38** confirms WS12.2 and adds the Ironcrest descent investigation. WS12.3 opens with legendary artifacts and lost knowledge.
+- **v0.2, review 39** confirms WS12.3 and traces the Lantern of First Light across 3,000 years. WS12.4 opens with archive navigation and replay access.
+- **v0.2, review 40** confirms WS12.4, prioritizes illustrated histories and retrospective time-lapse videos, closes WS12 and opens WS13.
