@@ -83,3 +83,22 @@ I don't think we need zones for clinic and schools.  Those should be specialized
 
 Farms doesn't make sense to just be the farm land.  There should be a house and supporting infrastructure of a farm.  In fact, a single "farm" should naturally take up more than one square.
 
+-----------
+
+Here's is the zip.
+
+Note, we don't need to worry about backward compatibility at this time.  I'll will let you know when we do.  I don't want complicated code supporting maps that will never exists.   I'm not really saving anything at this point.  I'm starting fresh each time.
+
+At this point, I want to move to the chatgpt desktop so I'm going to start a new chat.
+
+The fantasysim-items repo has all of the original documentation in the 2020/requirements folder.
+
+Based upon what we have discussed do the requirements require any changes?
+
+Do we have the prompts and phases we need for the new chat sessions?  Probably will be more chat sessions.
+
+Remember we want this built is much larger chunks and feel free to spawn off multiple agents.
+
+I'm attaching my latest repos so you can ensure nothing is missed.
+
+

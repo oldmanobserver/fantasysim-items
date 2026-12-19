@@ -84,4 +84,6 @@ The founding.phase_ticks integer sets the duration of each automatic constructio
 
 ## Alder Vale | Free build
 
-The v1 terrain file adds service_capacity, five integer residents-per-building capacities in farm, commerce, workshop, clinic and school order. The default is [18, 12, 16, 30, 24]. Each entry accepts 1 through 256. A connected network begins requesting each type at 1, 2, 4, 8 and 12 residents respectively. Public clinics and schools can open in advance. Unserved demand is calculated independently on each road network. Earlier fixtures default the array. Earlier strict readers require their original fixture. Install the new viewer, runner and items file together.
+The v1 terrain file adds service_capacity, five integer residents-per-building capacities in farm, commerce, workshop, clinic and school order. The default is [36, 12, 16, 30, 24]. Each entry accepts 1 through 256. A connected network begins requesting each type at 1, 2, 4, 8 and 12 residents respectively. Public clinics and schools can open in advance. Unserved demand is calculated independently on each road network. Earlier fixtures default the array. Earlier strict readers require their original fixture. Install the new viewer, runner and items file together.
+
+Each connected property contributes capacity once, regardless of area. A working farm now provides food for 36 residents. Clinics and schools are placed individually.
