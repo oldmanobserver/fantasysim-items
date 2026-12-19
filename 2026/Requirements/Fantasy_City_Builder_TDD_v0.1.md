@@ -1,6 +1,6 @@
 # Fantasy City Builder
 
-> **19 December 2026 | Desktop revision 1.** Apply AV01–AV11. Historical upgrade, fallback and migration proposals are dormant. Current-build consistency, safe writes and deterministic replay remain required. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+> **19 December 2026 | Desktop revision 2.** Apply AV01–AV16. Historical upgrade, fallback and migration proposals are dormant. Current-build consistency, safe writes and deterministic replay remain required. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
 ## Technical Design Document • v0.1
 
 **December 18, 2026**  |  Architecture direction • Revision 2  |  PC, single-player  |  Design only
@@ -230,6 +230,8 @@ Request regional summaries ahead of the camera and prefetch along predicted trav
 ## 7. Construction, parcels and roads
 
 ### 7.1 From drawing to work order
+
+AV14–16 govern the player interaction. A castle placement authorizes the entire property in one transaction. Internal construction steps, material accounting, staffing and route selection continue in the simulation, independent of inspection or camera position. Test automatic resumption after restoring access.
 
 Use a shared plan representation for roads, master plans, castles, utility runs and district edits. Each item stores geometry, allowed substitutions, dependencies, protected anchors, cost range and approval status. Drafts spend nothing. A legal reservation can exclude development without supplying access. An authorized phase holds funds and requests labor. A completed section opens only after access and safety validation.
 

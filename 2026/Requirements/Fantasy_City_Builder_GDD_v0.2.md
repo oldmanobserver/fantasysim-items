@@ -1,6 +1,6 @@
 # Fantasy City Builder
 
-> **19 December 2026 | Desktop revision 1.** Requirements AV01–AV11 govern. Quick Start opens the empty paused map. Founding parties, camp walks and supply reviews elsewhere are scenario examples. Keep the histories of actual first residents. Private construction proceeds automatically. Civic buildings are placed individually. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+> **19 December 2026 | Desktop revision 2.** Requirements AV01–AV16 govern. Quick Start opens the empty paused map. Founding parties, camp walks and supply reviews elsewhere are scenario examples. Keep the histories of actual first residents. Private construction proceeds automatically. Civic buildings are placed individually. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
 ## Game design document • Full design draft • v0.2
 
 **Review 46 • Engine and procedural art direction** | December 18, 2026
@@ -25,7 +25,7 @@
 | 8. Logistics, travel and international trade | Cargo, transfers, vehicles and customs |
 | 9. Public services, utilities and magic | Coverage, capacity, mana and emergencies |
 | 10. Government, diplomacy and cultural life | Governors, agreements, succession and festivals |
-| 11. Knowledge, adventure and defense | Research, parties, modular castles and optional conflict |
+| 11. Knowledge, adventure and defense | Research, parties, specialized castles and optional conflict |
 | 12. History, scenarios and creator tools | Archives, books, time-lapses, visual events and shared worlds |
 | 13. Player interface, art and sound | Navigation, accessibility, visual language and audio |
 | 14. Delivery scope, balance and validation | Playable milestones, trial values, scale and risks |
@@ -44,6 +44,7 @@
 | F04 | Roads | Freeform roads with optional grid snapping. |
 | F05 | Community zoning | Players can choose a preference or a strict eligibility rule for a people or group. |
 | F06 | Citizens | Named individuals with homes, jobs, families and daily activities. |
+| F07 | Simulation priority | Make a few consequential decisions, observe independent actors carrying them out, and adjust policy when their needs conflict. Apply AV15–16 to new features. |
 
 ## 1. Game vision | GDD-001
 
@@ -249,8 +250,8 @@ A player following a favorite party can watch its members cross the city, travel
 
 | ID | Decision | What the player can do or observe |
 | --- | --- | --- |
-| DEF01 | Freeform fortifications | Draw walls and moats, position gates and defensive structures, and shape the perimeter around terrain and roads. |
-| DEF02 | Modular castle construction | Design a castle by selecting and arranging individual components. Castle design is a particular creative priority. |
+| DEF01 | Automatic fortifications | Castle type and local access determine defenses, entrances and internal circulation. Show how they affect travel, supply and safety. |
+| DEF02 | Castle special buildings | Choose a complete castle and place it once, like a clinic or school. The city handles layout, construction, staffing and routine service. |
 | DEF03 | Citizen military careers | Follow a citizen through service, promotions and retirement while preserving family ties. A full-time recruit leaves a civilian job vacant. |
 | DEF04 | Strategic control (Option B) | Assign forces to districts, set patrols and priorities, call reserves, order evacuation, reinforcement or retreat. Commanders choose formations, individual targets and battlefield maneuvers. The player has no direct tactical takeover. |
 | DEF05 | Physical evacuation | Citizens travel to safety through the actual street and gate network. Congestion, blocked exits and shelter access influence outcomes. |
@@ -258,15 +259,9 @@ A player following a favorite party can watch its members cross the city, travel
 | DEF07 | Observable battles | Watch individual soldiers or entire engagements, from underground defenses to sieges, aerial encounters and naval battles. Changing the camera leaves command authority unchanged. |
 | DEF08 | Military history and remembrance | Record battles and losses in the civilization chronicle. Players can build memorials honoring fallen citizens. |
 
-##### Designing a castle • Creative priority
+##### Watching a castle serve its district
 
-**Confirmed scope.** The player decides how the castle is laid out and which components it contains. The level of interior detail and the construction tools remain open.
-
-**Proposed design exercise.** Build a keep on a rocky ridge above a river crossing. Draw the curtain wall along the cliff, add towers where the approaches are exposed and place a gatehouse where the road meets the bridge. Arrange the barracks, armory and stables around a courtyard. Later, expand the original stronghold with a second enclosure and a protected supply entrance.
-
-**Proposed review scenario.** During an evacuation, residents cross the drawbridge while supply wagons approach the same gate. The player orders the garrison to hold the crossing and opens a side entrance for deliveries. Commanders deploy their soldiers. Compare both layouts by watching the queue, time to shelter and remaining supplies. A player should be able to identify which design decision made a difference.
-
-**Original design question • See 11.3 for the working direction.** Choose how much control players have over rooms, floors, stairs and interiors, whether they can tour the completed castle as their ruler, and whether reusable plans help beginners get started.
+Place a Keep by a busy street, a Refuge near housing or a Citadel beside a supply route. Observe which residents take shifts, which roads patrols reach and where supplies accumulate. During an evacuation, compare travel time, waiting residents, available beds and stock. A connected town should organize a response using its staffed facilities. Leave strategic orders available to the player. See §11.3.
 
 #### GV03.2e • Rival civilizations and warfare | Confirmed
 
@@ -329,7 +324,7 @@ A player following a favorite party can watch its members cross the city, travel
 | Standard | Manage a city economy, guide progression and choose a difficulty preset or customize individual challenges. |
 | Sandbox | Set simulation rules, resources and unlocks freely while keeping the city simulation active. |
 | Scenario | Begin with a defined situation and pursue explicit victory conditions. |
-| Creative | Design terrain, cities and castles without requiring a functioning economy or population. |
+| Creative | Design terrain and cities and place complete castles without requiring a functioning economy or population. |
 
 **Difficulty presets.** Standard offers Relaxed, Easy, Normal (default), Hard and Legendary. Relaxed keeps economic management accessible. Unlimited funds are a separate option. Warfare remains independently optional at every difficulty.
 
@@ -364,7 +359,7 @@ The weighting formula and treatment of interacting settings need playtesting. Th
 | DIS03 | Geography, environmental conditions and player decisions influence risk. | A floodplain is vulnerable during heavy rain. Levees reduce exposure. |
 | DIS04 | Support preparedness, forecasting and preventive infrastructure. | An upstream station gives the town time to compare shelter capacity with the population at risk. |
 | DIS05 | Make automatic emergency responses individually configurable. | A player can automate dispatch and pausing while keeping evacuation orders manual. |
-| DIS06 | Support reconstruction by building or district, including restoration of prior city layouts and custom castles. | Queue a castle reconstruction using its original layout and prioritize the gatehouse before the great hall. |
+| DIS06 | Support reconstruction by building or district, including restoration of prior city layouts and castle sites. | Set a recovery priority. Crews restore the original castle layout and reopen access before interior services. |
 | DIS07 | Preserve disaster history and support memorials. | A memorial links to the chronicle entry with casualties, rescues and rebuilding milestones. |
 | DIS08 | Allow players to trigger disasters manually in Sandbox and Creative modes. | Test an evacuation plan by triggering a flood. An automatic restore point before the test is proposed. |
 
@@ -662,9 +657,9 @@ A town fills a reservoir upriver from a foreign port. Falling water leaves a car
 
 #### Building Greywatch from the mountain • Design priority
 
-**Confirmed experience.** Cutting the castle plateau produces usable material. The player can direct suitable recovered stone into the modular castle project. Local stone reduces the need to purchase or haul stone from elsewhere.
+**Confirmed experience.** Suitable recovered stone goes into the castle automatically. Show its source and the resulting reduction in imported material.
 
-**Proposed project workflow.** Select the plateau and draw the castle footprint. The preview separates estimated usable stone from soil, rubble and other materials. Choose “Reserve stone for Greywatch” and a surplus destination. Crews expose stone as they excavate. Masons prepare blocks, and builders use them as each section becomes ready. The player can inspect the source of the blocks and compare the final yield with the survey.
+**Proposed project workflow.** Place Greywatch once. Crews assess the ground and reserve stone, masons prepare blocks and builders complete the site. Show the estimate, actual yield, use and surplus. The player can change priorities when multiple projects need the same stock.
 
 | Illustrative project ledger | Usable stone blocks |
 | --- | ---: |
@@ -1401,7 +1396,7 @@ For the first playable valley, use one hillside entrance with an inspectable hou
 | Compare designs | Save a direct boulevard and a longer curve around a protected oak. Compare the stone recovered from the cut, the grade for loaded carts and the affected trees. | The camp remains the only settlement. Neither drawing spends funds, clears trees, creates road access or attracts private development. |
 | Protect the route | Choose the curved plan and explicitly reserve the future boulevard width and bridge approaches on eligible land. | Private builders leave the reserved strip clear. The remainder of the draft stays advisory. A reservation grants no rights over another owner's land. |
 | Open the first street | Approve a narrow dirt road to the ford, the market and the first housing plots. Leave the outer wards and castle in draft. | Only approved work draws labor and materials. Households can settle once the plots have functioning access and meet development requirements. |
-| Build the castle | Open the quarry road, then start the foundations and gatehouse. Review the actual recovered stone before funding the walls. | Builders can use delivered stone. A projected surplus cannot supply a project until it exists and reaches the site. |
+| Build the castle | Connect the reserved site and observe the work. | Builders use recovered material as it arrives and complete the building under the original authorization. |
 | Complete the avenue | Widen and pave within the reserved strip. Connect the bridge and open the far bank for development. | Recheck entrances, ownership and costs against current conditions. Show which parts of the original design survived and where the city diverged. |
 
 **Proposed acceptance check.** Save and reload the camp with both alternatives. Approve only the first street, then advance a generation. A new household has built on an unreserved approach. Returning to the old plan must reveal the conflict before work begins. The player can reroute, pursue acquisition or defer that stretch while keeping the completed street. Compare the original plan with the built city in the historical view. Distinguish proposed routes from roads that actually existed.
@@ -1983,11 +1978,11 @@ A surveyor studies a buried aqueduct. Masons understand its arches but the settl
 
 **Death and estates.** For a first balance trial, allow three game days to bring a recoverable body or authorized magical anchor to a qualified cleric with sufficient resources. Show the deadline and travel estimate. Hold irreversible distribution of disputed assets until resolution, appoint temporary caretakers and keep dependents supported. Success restores the same person and closes the pending estate. Expiry completes succession. Respect mortality settings and pause preferences.
 
-### 11.3 • Castles designed by the player
+### 11.3 • Castle types and local service
 
-Start with a keep or draw a custom perimeter. Set floors, foundations, towers, gates, walls, stairs, corridors, courtyards and moat connections. Paint room purposes such as hall, kitchen, armory, treasury, archive, barracks, apartments and infirmary. Offer furnished templates and optional manual placement. Preview stairs, service doors, sight lines, potable water, storage, staffing and evacuation. Tour accessible rooms on foot and ride through courtyards.
+Select the type and site in the special buildings palette. Generate the entire property and its furnished interior. Show the whole footprint, entrance and road requirement before placement. Preserve its identity across levels, repairs, damage, reconstruction and historical views. The player can inspect rooms without arranging them.
 
-**Greywatch in three phases.** Build a stone yard and gatehouse using the hillside excavation. Open a secure store and cistern before adding the keep. Finish a public outer court while keeping private rooms restricted. Test a closed main gate with food deliveries, an evacuation order and reduced staffing. In peaceful play the same castle serves government, festivals, tourism and collections.
+**Greywatch review.** Follow a worker to a shift, inspect a patrol or supply run and observe the effect of a severed road. Reconnect it and verify recovery without rebuilding. Compare the same city with threats disabled and enabled. Routine work remains autonomous in both cases.
 
 ### 11.4 • Optional conflict
 
@@ -2160,7 +2155,7 @@ Use Chapters 7 and 14 for the working ownership, founding, scale and validation 
 - **v0.2, review 7** confirms expedition autonomy and sponsorship, individual careers, party favorites, live dungeon and combat observation, and limited resurrection.
 - **v0.2, review 8** confirms all five dungeon decisions and adds the Copperdeep mining breach as a proposed review scenario.
 - **v0.2, review 9** confirms the six ecosystem decisions and civic participation for intelligent residents, including Draconians. Full dragon residency remains open.
-- **v0.2, review 10** confirms all eight defense decisions, including strategic command and player-designed modular castles.
+- **v0.2, review 10** confirmed strategic command and modular castles. The 19 December desktop revision supersedes manual castle design under AV14–16.
 - **v0.2, review 11** confirms the eight regional decisions, including hybrid simulation, appointed governors and independently optional warfare and empire building.
 - **v0.2, review 12** confirms all seven alignment decisions, emphasizes relationships across generations and opens GV04.
 - **v0.2, review 13** confirms four modes, five presets, independent modifiers, in-game changes, conditional achievements, shareable profiles and the live challenge preview.

@@ -1,6 +1,8 @@
 # Simulation Design Document
 
-> **19 December 2026 | Desktop revision 1.** Start from AV01–11. Paused edits update visible plans without advancing economic time. On resume, reserve whole legal sites in stable order and count occupied households once. Separate demand, placement eligibility, pending work and delivered service. A specialized placement creates one project. Disconnecting its entrance must not silently serve a different network. Keep representative walkers separate from authoritative trips. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+**AV15–16.** Residents and institutions select routine work under player priorities. Check eligibility, reserve workers and resources once, perform work on the simulation clock and expose the result. On a shortage, explain which dependency failed and recheck when conditions change. Keep threats optional. Compare observed and offscreen outcomes. For AV14, a Keep patrols its own connected roads, a Refuge supplies beds and a Citadel replenishes a finite store. Staff cannot also hold another post in the same interval.
+
+> **19 December 2026 | Desktop revision 2.** Start from AV01–16. Paused edits update visible plans without advancing economic time. On resume, reserve whole legal sites in stable order and count occupied households once. Separate demand, placement eligibility, pending work and delivered service. A specialized placement creates one project. Disconnecting its entrance must not silently serve a different network. Keep representative walkers separate from authoritative trips. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
 
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
 Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.

@@ -1,6 +1,6 @@
 # Data Architecture Document
 
-> **19 December 2026 | Desktop revision 1.** AV04 and AV11 govern. Store one property owner, footprint, entrance and progress record. Rebuild cell lookups and validate bounds, non-overlap, use and membership before activation. Whole-property edits and history include associated reservations. Earlier-version fallbacks are deferred. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+> **19 December 2026 | Desktop revision 2.** AV04, AV11 and AV14–16 govern. A castle has one durable identity across floors. Preserve assigned residents, accumulated supplies and active patrol state. Validate exclusive assignments and rebuild access from roads. Store one property owner, footprint, entrance and progress record. Rebuild cell lookups and validate bounds, non-overlap, use and membership before activation. Whole-property edits and history include associated reservations. Earlier-version fallbacks are deferred. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
 
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
 Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.

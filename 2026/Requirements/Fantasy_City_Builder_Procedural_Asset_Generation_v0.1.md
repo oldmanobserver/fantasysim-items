@@ -1,6 +1,6 @@
 # Procedural Asset Generation Design Document
 
-> **19 December 2026 | Desktop revision 1.** Use AV04–09. Reserve paths and outdoor space before fitting a structure. Validate the entire parcel from planning and street views, including door clearance, species scale, sheds, crop rows and entrances. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+> **19 December 2026 | Desktop revision 2.** Use AV04–09 and AV14. Generate complete castle silhouettes and interiors from one placement. Surface detail should make the current service visible, including patrols and supplies. Keep the simulation authoritative. Reserve paths and outdoor space before fitting a structure. Validate the entire parcel from planning and street views, including door clearance, species scale, sheds, crop rows and entrances. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
 
 **Fantasy City Builder • v0.1 • December 18, 2026**  
 GDD Review 46, TDD revision 2, DA06, SIM13, UI16–17 and the Art Direction Document govern this proposal. All quantities are design trials. No generator or asset editor has been implemented.

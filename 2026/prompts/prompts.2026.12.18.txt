@@ -101,4 +101,6 @@ Remember we want this built is much larger chunks and feel free to spawn off mul
 
 I'm attaching my latest repos so you can ensure nothing is missed.
 
+Also, based upon our learnings from this chat so forth, please update the requirements as necessary.
 
+Return a zip file of just the updated files.

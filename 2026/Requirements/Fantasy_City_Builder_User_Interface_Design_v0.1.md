@@ -1,6 +1,6 @@
 # User Interface Design Document
 
-> **19 December 2026 | Desktop revision 1.** Requirements AV01–AV11 govern the entry flow. No phase approval for routine construction. Keep consequential approvals for exceptional public commitments only. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+> **19 December 2026 | Desktop revision 2.** Requirements AV01–AV16 govern the entry flow. No phase approval for routine construction. Keep consequential approvals for exceptional public commitments only. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
 
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
 Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.
@@ -108,6 +108,8 @@ At a trial 1920 × 1080 layout, use a compact top status bar, a collapsible left
 | **Council** | **Surface** · Above · Below · Section | **Inspect queue** |
 | **History** | **Pause** · Play · Faster · Advance to event | **Follow wagon** · **Compare routes** |
 
+**Ordinary interaction.** Offer a site, policy or standing order at the point of decision. Show progress and exceptions while the city works. Inspection should answer who is responsible, what changed and which intervention could help. Make detailed management optional. A castle uses a single footprint preview and placement with no component editor.
+
 **First session.** Open on empty land with time paused. Keep Space, speed, undo, redo, Q/E rotation, middle-drag orbit and tilt, right-drag pan, wheel zoom and R reset discoverable. Separate the four zone brushes from single-placement special buildings. Label footprint, entrance, blocked reason and service capacity. Show unmet needs in explicit units. Explain why extra painted land may stay vacant. Offer “Draw a road,” “Zone homes” and “Check food.” Each lesson can be dismissed or reopened. A player may plan the capital first. Show advice only when its preconditions exist. A village with dependable supplies never receives a fabricated starvation warning.
 
 **Alerts.** Clicking “West Market has food for two days” centers the market and expands the identified cause. Nested links open the delayed grain, East Gate and staffing roster. Return restores the same warning. Group dependent bakery and inn shortages underneath it. Keep critical notices available until reviewed or resolved.
@@ -168,7 +170,7 @@ After unloading, show twelve received, eight reserved for the shop and four avai
 | Mana conduit | 37 requested · 30 delivered | Clinic 12, lift 15, lamps 3 of 10 | Preview storage, widening or alternative lamps |
 | Favorite household | Current home, active members, recent milestone | Kinship, income, moves, property, inherited claims | Follow a member or choose family alerts |
 | Governor | Authority and spending balance | Decisions, term, disputes, replacement conditions | Change mandate or appoint successor |
-| Castle | Safe entrances and open rooms | Floor plan, supports, supplies, evacuation | Edit floor or tour on foot |
+| Castle | Type, access, staff and current service | Worker identities, patrol, beds, stock and reason for inactivity | Place once alongside clinics and schools, inspect the whole site or view upper rooms |
 | Adventure party | Last known place, supplies, objective | Party roster, observed combat, risk, reports | Spectate or return to city |
 | Protected tree | Age, health, capacity, attached homes | Growth, owners, ceremonies and historical maps | Inspect dependent structures |
 | Public forge | Cash, losses, active commitments | Asking price, debts, contracts and staff | Compare purchase or sale terms |

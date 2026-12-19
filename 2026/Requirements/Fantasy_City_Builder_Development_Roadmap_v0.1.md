@@ -1,6 +1,6 @@
 # Development Roadmap
 
-> **19 December 2026 | Desktop revision 1.** Start with §13 and the sibling game PLAN and TASKS. Requirements AV01–AV11 override earlier trial assumptions. P02 applies to East Ford. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+> **19 December 2026 | Desktop revision 2.** Start with §13 and the sibling game PLAN and TASKS. Requirements AV01–AV16 override earlier trial assumptions. P02 applies to East Ford. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
 
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
 Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.
@@ -22,7 +22,7 @@ The first useful outcome is a small market town whose residents can find homes, 
 | A • First playable | Build and feed a settlement, follow a family and repair a route | Determine whether the basic city loop is enjoyable |
 | B • Vertical village | Connect three levels and diagnose a failed transfer | Set practical limits on vertical construction and camera reach |
 | C • Integrated demonstration | Follow a taxed shipment into a changing marketplace | Evaluate a closed external playtest and remaining scope |
-| D • Fantasy systems | Design a castle, discover a cavern, handle a breach | Prove peaceful and dangerous paths are both worthwhile |
+| D • Fantasy systems | Site a castle, observe its staff, discover a cavern, handle a breach | Prove peaceful and dangerous paths are both worthwhile |
 | E • Generational campaign | Govern settlements, watch citizens age and recover an artifact | Establish supported history and world sizes |
 | F • Release candidate | Import, create, play, save, recover and export a world | Decide release readiness from evidence and remaining risks |
 
@@ -134,7 +134,7 @@ Each ID below is a proposed work package. Within each phase the prerequisites ar
 
 | ID | Band | Requires | Deliverable and observable acceptance |
 | --- | --- | --- | --- |
-| D01 | L | C08 | Castle blueprint, floors, rooms, walls, moat and working gates. Trace recovered stone into a completed wall. |
+| D01 | L | C08 | Place a whole castle from the special buildings palette. Verify site protection, automatic construction, recovered stone, local staff and distinct effects on patrols, shelter and supplies. |
 | D02 | M | D01 | Geological survey, connected cavern, habitat and discovered evidence. An unobserved chamber remains undisclosed. |
 | D03 | L | D02 | Research through work and directed study, independent adventurers, retreat, party spectating and recovery. |
 | D04 | L | D03 | Injury, care, timed revival and estate. One person cannot simultaneously revive and pass assets to heirs. |
@@ -215,6 +215,8 @@ For each gate retain the smallest reproducing world, relevant settings, action s
 
 ## 13. Desktop delivery sequence
 
+**Priority across milestones.** Apply AV15–16 to new work. Demonstrate autonomous progress, a disruption, an observable consequence and recovery in the shared city. Prefer richer resident, institutional and economic behavior over additional placement controls. Preserve strategic choices and optional authoring. In Generations, observe households forming ties, inheriting and adapting to change without directing each family event.
+
 Each row is a substantial integrated review. Work through packages inside the row without asking the player to approve individual IDs. Treat B–F as dependency groups with separate acceptance gates, not estimates of how much fits into one chat. Continue unfinished work in a fresh session using the game tracker. Run the relevant gate above before claiming completion. Keep human observation and sign-off separate from automated evidence.
 
 | Review | Scope and dependency | What the player should be able to demonstrate |
@@ -222,7 +224,7 @@ Each row is a substantial integrated review. Work through packages inside the ro
 | A extension • A17–A24 | Next. Build on Properties and reconcile A01–A16 trials. | Start from empty land, watch a neighborhood supply itself, interrupt delivery and correct the shortage. See the detailed game PLAN. Gate A remains open. |
 | B • Three Neighborhoods | After A, B01–B06 | Travel between surface, mine and canopy. Block one link and verify independent access, habitat and eligibility. Run V02–03 and the 1,000-resident trial. |
 | C • Lantern Street | After B, C01–C08 | Change a busy road, trace actual freight, tariffs and ownership, then recover a water or mana outage. Run V05, V07 and the 10,000-resident trial. |
-| D • The Breach | After C, D01–D06 | Build defenses, discover a site, follow an expedition, compare peaceful play and resolve injury or inheritance once. Run V08–09. |
+| D • The Breach | After C, D01–D06 | Observe a staffed castle, discover a site, follow an expedition, compare peaceful play and resolve injury or inheritance once. Run V08–09. |
 | E • Generations | After D, E01–E06 | Follow a family, governors and a traced artifact across settlements, succession and historical branches. Run V10, V11, V14. |
 | F • Creation and release | After E, F01–F06 | Author, validate and share a world, replay a scenario and export history. Check accessibility, recovery, V12, V13, V15 and regression gates. Apply AV11 until explicitly lifted. |
 | G12 • Conditional investigation | Independent after G10, only if browser work is requested | Record measured scope before promising browser play. Windows desktop remains primary. |

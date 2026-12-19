@@ -92,7 +92,7 @@ Each staffed site contributes coverage once. The farm value of 36 is planning co
 
 The specialties array contains clinic/health followed by school/education. Each definition names its stable id and service, frontage and depth in cells (2–6), entrance (road), workers (one assigned resident) and residents (1–256 covered per staffed site). Both may replace any unclaimed private zone paint inside their footprint. They prefer an existing road and can be planned before one exists. Construction and service require a road at the fixed entrance. The loader checks the two supported bindings and applies the authored coverage over the final two service_capacity slots. The shipped dimensions are 2×2 and 3×2 respectively. Use individual placement. A new specialty needs a catalog binding and presentation, with no private zone brush.
 
-Alder Vale saves use FO-LAND5 only. Change fixtures deliberately and begin with a fresh city.
+Alder Vale saves use FO-LAND7 only. Change fixtures deliberately and begin with a fresh city.
 
 ## Three Neighborhoods | B01–B06
 
@@ -102,8 +102,12 @@ At zero-based 48,48 the mine, forge, tenant and canopy use distinct rights. One 
 
 ## Integrated Free Build levels
 
-The owner wants player-built underground and canopy neighborhoods in Alder Vale. All four planes share the existing terrain definition and civic catalog. Roads, gates, services, residents and shipments are addressed by level and tile. Stairs join passenger networks. Lifts join freight networks. FO-LAND5 records one city. Supports, stone recovery, household preferences and anchor placement are prototype tuning in the game repository.
+The owner wants player-built underground and canopy neighborhoods in Alder Vale. All four planes share the existing terrain definition and civic catalog. Roads, gates, services, residents and shipments are addressed by level and tile. Stairs join passenger networks. Lifts join freight networks. FO-LAND7 records one city. Supports, stone recovery, household preferences and anchor placement are prototype tuning in the game repository.
 
 ## Lantern Street | C01–C08
 
-AV13 places market streets, trading and utilities inside Alder Vale. Terrain v1 stays unchanged. Player edits and the ledger live in FO-LAND5. Start fresh. Road sections, gate and depot markers, utility nodes, service priorities, the 08:00 clock and the Copperdeep example are experimental runtime definitions in game sim/src/meadow. No scenario seed or content switch is required. The separate review fixture uses seed 46. The game Lantern-Street.md guide records trial rates and limits.
+AV13 places market streets, trading and utilities inside Alder Vale. Terrain v1 stays unchanged. Player edits and the ledger live in FO-LAND7. Start fresh. Road sections, gate and depot markers, utility nodes, service priorities, the 08:00 clock and the Copperdeep example are experimental runtime definitions in game sim/src/meadow. No scenario seed or content switch is required. The separate review fixture uses seed 46. The game Lantern-Street.md guide records trial rates and limits.
+
+## The Breach | D01–D06
+
+AV14 places castle construction, survey, expeditions and defense in the shared Free Build map. Threats are optional and begin disabled. No change to the terrain v1 schema. FO-LAND7 holds whole castle sites, generated pieces, assigned residents, patrols, supplies, material sources, party, estate and response state. Keep, Refuge and Citadel are surface special buildings. Simulation definitions live in sim/src/meadow/estates.rs. AV15 and AV16 prioritize independent behavior, visible consequences and recovery across future content. Stone costs, four-tick work, Linn and Oren, the cave fox habitat, refuge capacity and quartermaster rates are trial choices in the game meadow modules. The game guide The-Breach.md describes controls and current scope.
