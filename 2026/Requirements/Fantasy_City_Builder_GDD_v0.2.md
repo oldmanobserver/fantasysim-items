@@ -1,11 +1,13 @@
 # Fantasy City Builder
+
+> **19 December 2026 | Desktop revision 1.** Requirements AV01–AV11 govern. Quick Start opens the empty paused map. Founding parties, camp walks and supply reviews elsewhere are scenario examples. Keep the histories of actual first residents. Private construction proceeds automatically. Civic buildings are placed individually. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
 ## Game design document • Full design draft • v0.2
 
 **Review 46 • Engine and procedural art direction** | December 18, 2026
 
 **Approved direction • Review 46**  |  Custom Rust engine with wgpu rendering. Windows desktop first. Phase G tests the procedural asset pipeline and stylized, hand-painted fantasy look before the first playable village. Browser delivery through WebAssembly and WebGPU depends on G12. This revision covers design only.
 
-**The game in one sentence.** Draw a road, decide who can build beside it and follow the lives, goods and memories that turn a founding camp into a civilization.
+**The game in one sentence.** Draw a road, decide who can build beside it and follow the lives, goods and memories that turn an empty valley into a civilization.
 
 **Decision status.** The six foundations, Chapters 1 and 2 and RC01 through RC04 contain the player's approved direction. The remainder is the recommended design developed under the instruction to proceed with the full GDD. Earlier explicit approvals still apply wherever those systems recur. Examples, numerical values, content lists and playtest targets illustrate the design. They remain adjustable. Earlier questions identify where a choice originated. Later chapters supply the working answer unless an issue is explicitly reserved for testing.
 
@@ -447,11 +449,11 @@ When the player arrives, earlier generations have already shaped the landscape a
 
 **Proposed checks.** Follow a landmark back to its builders, trace a dispute to its original event and verify that choosing a new ruler does not rewrite the world’s past. Keep undiscovered rooms and treasure hidden even if the chronicle mentions the castle. A beginner can found a settlement without reading the archive.
 
-#### GV05.2 • Founding the civilization | Confirmed
+#### GV05.2 • Optional expedition and historical founding rules
 
 | ID | Decision | Player experience |
 | --- | --- | --- |
-| FND01 | Distinct founding origins | New Frontier is the default. Origins change the starting circumstances. A reclamation expedition might return to an ancestral home with different supplies from a merchant expedition. |
+| FND01 | Distinct founding origins | Free Build is the default. New Frontier is an optional expedition. Origins change the starting circumstances. A reclamation expedition might return to an ancestral home with different supplies from a merchant expedition. |
 | FND02 | Configurable population | Start with one people or a mixed population. Choose demographics and professions or accept a generated expedition. |
 | FND03 | Reusable citizens and families | Customize individuals and family relationships. Save and reuse individual citizens or family templates. Record every original settler as a Founding Citizen. |
 | FND04 | Expedition budget | Accept a suggested loadout or allocate the available budget among supplies, equipment, livestock and funds. |
@@ -503,16 +505,16 @@ When the player arrives, earlier generations have already shaped the landscape a
 
 | ID | Decision | Player experience |
 | --- | --- | --- |
-| OPEN01 | A flexible opening sequence | Arrive, draw a road, zone homes, establish food and trade, encounter local fantasy, solve a manageable problem and choose a direction for growth. Timing is guidance. Players can pause, skip guidance or pursue another order. |
+| OPEN01 | A flexible opening sequence | Start paused on empty land, draw a road, zone homes, establish food and trade, encounter local fantasy, solve a manageable problem and choose a direction for growth. Timing is guidance. Players can pause, skip guidance or pursue another order. |
 | OPEN02 | Manage the city while paused | Place and edit construction, roads and zones, inspect citizens and make management decisions without advancing simulation time. |
 | OPEN03 | An early, optional fantasy encounter | Use geography, founding population and world history to offer a relevant discovery. Allow investigation, postponement or dismissal. |
 | OPEN04 | A first problem grounded in the simulation | Prefer an actual bottleneck or shortage. Explain the cause and offer multiple responses. A well-planned settlement can avoid it. |
 | OPEN05 | Progressive introductions | Introduce advanced features as they become useful. Experienced players can bypass guidance. Introduction timing does not change unlock requirements. |
 | OPEN06 | Configurable early protection | Allow players to disable or customize an initial grace period that eases pressure from major threats and temporary shortages. |
 | OPEN07 | Reversible construction and planning | Offer undo, refunds and a planning mode to preview layouts and costs for roads, districts and castles before committing funds. |
-| OPEN08 | Immediate personal exploration | From founding, the player can walk or ride through camp and return to planning at will. No Town Hall or tutorial completion is required. |
+| OPEN08 | Immediate personal exploration | When personal exploration is available, the player can walk or ride through the landscape and return to planning at will. No Town Hall or tutorial completion is required. |
 
-**Illustrative New Frontier session**
+**Optional New Frontier scenario only**
 
 | Approximate time | What a player might experience |
 | --- | --- |

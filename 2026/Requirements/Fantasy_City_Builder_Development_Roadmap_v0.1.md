@@ -1,5 +1,7 @@
 # Development Roadmap
 
+> **19 December 2026 | Desktop revision 1.** Start with §13 and the sibling game PLAN and TASKS. Requirements AV01–AV11 override earlier trial assumptions. P02 applies to East Ford. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
 Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.
 
@@ -85,16 +87,16 @@ Each ID below is a proposed work package. Within each phase the prerequisites ar
 
 ## 4. Milestone A • The Market Road
 
-**Demonstration.** Arrive with a mixed founding party. Draw a dirt road, paint homes, open a market, grow a first crop and watch a local delivery replace an import. Close one route, explain the shortage and recover. Save in the middle of the problem.
+**Demonstration.** Start paused on empty terrain with zero residents. Draw a dirt road, paint homes, open a market, grow a first crop and watch a local delivery replace an import. Close one route, explain the shortage and recover. Save in the middle of the problem.
 
 | ID | Band | Requires | Deliverable and observable acceptance |
 | --- | --- | --- | --- |
 | A01 | M | X02, X03, G11 | Shared clock, identity, commit history and save boundary. A pending action survives loading once. DA01, SIM01. |
-| A02 | M | A01, X04 | One valley, camp, founding families, provisional supplies and rights. Skipping arrival preserves all counts. UI04. |
+| A02 | M | A01, X04 | Empty paused valley in Free Build. Keep the original expedition as an optional scene. AV01–03. |
 | A03 | L | A02 | Dirt and cobblestone roads, one junction, manual closure and connected entrances. A wall prevents physical access. DA02. |
 | A04 | L | A02, A03 | Households, jobs, home selection, zoning and site reservations. Two applicants cannot claim one vacancy. DA03, SIM03–04. |
 | A05 | L | A04 | Farm, outside supplier, market, stock reservations and reachable customers. A missed delivery leaves goods with the carrier. SIM05–07. |
-| A06 | M | A03, A05 | Available funds, work orders, phase approval and cancellation. Completed work and consumed material stay accounted for. UI06. |
+| A06 | M | A03, A05 | Available funds, work orders, automatic progression and cancellation. Completed work and consumed material stay accounted for. UI06. |
 | A07 | M | A04, A05 | Inspector, alerts, family favorites, overhead and street observation. The same resident can be found after moving. UI05, UI08, UI14. |
 | A08 | M | A06, A07, X05 | Repeat the village with 100 synthetic residents, a save during closure and accelerated recovery. Record load and response times. |
 
@@ -160,12 +162,12 @@ Each ID below is a proposed work package. Within each phase the prerequisites ar
 | --- | --- | --- | --- |
 | F01 | L | E06 | World editor, templates, reusable roads, authoring history, validation and isolated tests. Publishing cannot change a source world. |
 | F02 | L | F01 | Visual scenario rules, persistent timers and objectives. Interrupt The Last Ferry on day 89 and prevent an obsolete reward. |
-| F03 | L | F01 | World packages, asset dependencies, attribution, independent branches and upgrade copies. An incompatible import leaves the original intact. |
+| F03 | L | F01 | World packages, asset dependencies, attribution, independent branches and safe current-format copies. An incompatible import leaves the original intact. |
 | F04 | L | E06 | Illustrated histories, labeled reconstruction, selectable time-lapse coverage, progress, cancellation and export validation. |
 | F05 | M | F02, F03, F04 | Repeat onboarding, large text, keyboard navigation, audio-off tasks, localization layout and immersive return controls. |
 | F06 | X | F05 | Long-session performance, disk exhaustion, interrupted saves, regression fixtures, recovery and release decision. Run V12, V13, V15 and the full prior suite. |
 
-**Gate F.** A second user can open a permitted shared world, start an independent civilization, understand missing assets, complete a scenario and export an account of play. Existing save upgrades preserve an untouched source. Recovery and accessibility are ongoing work from A, with a final integrated check here.
+**Gate F.** A second user can open a permitted shared world, start an independent civilization, understand missing assets, complete a scenario and export an account of play. Require current-format integrity. Cross-version upgrades remain deferred. Recovery and accessibility are ongoing work from A, with a final integrated check here.
 
 ## 10. Dependencies and scheduling
 
@@ -209,6 +211,20 @@ Any removal of approved gameplay, reduction in permanent records or change to mu
 
 ## 12. Evidence and closure
 
-For each gate retain the smallest reproducing world, relevant settings, action sequence, expected and observed outcomes, machine profile and summary metrics. Avoid accumulating repeated captures and lengthy logs. Preserve one small pre-upgrade save per supported version. Classify irreversible data loss, duplicated transactions, inaccessible mandatory controls and missing protected histories as blockers.
+For each gate retain the smallest reproducing world, relevant settings, action sequence, expected and observed outcomes, machine profile and summary metrics. Avoid accumulating repeated captures and lengthy logs. Keep one minimal reproducer for the current format. Classify irreversible data loss, duplicated transactions, inaccessible mandatory controls and missing protected histories as blockers.
 
-**The next design review** can be completed entirely on paper. Walk the founding budget, the interrupted East Gate payment and the miner's lantern across the four documents. Record disagreements about behavior before any implementation work. All technical investigations and playable milestones remain future work.
+## 13. Desktop delivery sequence
+
+Each row is a substantial integrated review. Work through packages inside the row without asking the player to approve individual IDs. Treat B–F as dependency groups with separate acceptance gates, not estimates of how much fits into one chat. Continue unfinished work in a fresh session using the game tracker. Run the relevant gate above before claiming completion. Keep human observation and sign-off separate from automated evidence.
+
+| Review | Scope and dependency | What the player should be able to demonstrate |
+| --- | --- | --- |
+| A extension • A17–A24 | Next. Build on Properties and reconcile A01–A16 trials. | Start from empty land, watch a neighborhood supply itself, interrupt delivery and correct the shortage. See the detailed game PLAN. Gate A remains open. |
+| B • Three Neighborhoods | After A, B01–B06 | Travel between surface, mine and canopy. Block one link and verify independent access, habitat and eligibility. Run V02–03 and the 1,000-resident trial. |
+| C • Lantern Street | After B, C01–C08 | Change a busy road, trace actual freight, tariffs and ownership, then recover a water or mana outage. Run V05, V07 and the 10,000-resident trial. |
+| D • The Breach | After C, D01–D06 | Build defenses, discover a site, follow an expedition, compare peaceful play and resolve injury or inheritance once. Run V08–09. |
+| E • Generations | After D, E01–E06 | Follow a family, governors and a traced artifact across settlements, succession and historical branches. Run V10, V11, V14. |
+| F • Creation and release | After E, F01–F06 | Author, validate and share a world, replay a scenario and export history. Check accessibility, recovery, V12, V13, V15 and regression gates. Apply AV11 until explicitly lifted. |
+| G12 • Conditional investigation | Independent after G10, only if browser work is requested | Record measured scope before promising browser play. Windows desktop remains primary. |
+
+The original P, X, G and A01–A08 tables describe objectives. The game TASKS log records actual trial coverage. A09–A16 added immediate editing, cached rendering, zoning, frontage, demand, automatic work, movement and responsiveness checks. Alder Vale and Properties supersede the small fixed roster and single-tile assumptions. Experiments and screenshots do not close the production gates. Preserve the original B–F package descriptions and use the revised entry and save rules throughout.

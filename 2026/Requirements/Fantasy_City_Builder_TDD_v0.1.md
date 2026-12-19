@@ -1,4 +1,6 @@
 # Fantasy City Builder
+
+> **19 December 2026 | Desktop revision 1.** Apply AV01–AV11. Historical upgrade, fallback and migration proposals are dormant. Current-build consistency, safe writes and deterministic replay remain required. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
 ## Technical Design Document • v0.1
 
 **December 18, 2026**  |  Architecture direction • Revision 2  |  PC, single-player  |  Design only
@@ -83,7 +85,7 @@ A **command** requests an action. A **commit** records related state changes tha
 | Domain | Exclusive responsibility | Other domains request |
 | --- | --- | --- |
 | World and land | Terrain revisions, deposits, boundaries, volumes, support anchors and environmental state | Survey, reserve a footprint, excavate, withdraw water |
-| Construction | Plans, dependencies, crew assignments, installed work and open/closed status | Approve phase, prioritize, suspend, cancel |
+| Construction | Plans, dependencies, crew assignments, installed work and open/closed status | Commit plan, prioritize, suspend, cancel |
 | Mobility | Traversable links, bookings, queues, journeys and movement | Quote trip, reserve passage, redirect, release |
 | Population | Person, vital state, household membership, activity and residence | Offer employment, propose move, request attendance |
 | Commerce | Orders, stock lots, custody, title to goods, recipes and fulfillment | Allocate, dispatch, receive, consume, transfer |
@@ -183,7 +185,7 @@ Generate a dependency graph in this order. Establish topology and geology, landf
 
 Generate long histories by resolving consequential regional events with a dated set of participants and physical effects. A siege can leave ruins, displaced households, a new boundary and a disputed deed. A protected family, title or artifact retains named continuity across coarse eras. Increase detail toward the playable date. Materialize missing local detail only within constraints consistent with known births, deaths, ownership, geography and surviving resources. Distinguish inferred background from documented evidence.
 
-**Founding gate.** Check legal land, water, viable shelter, food before reserves expire, access to material and compatible populations. Test isolated caverns and canopy settlements without a surface dependency. A blocked seed reports the failed requirement and offers adjusted supplies, location or regeneration. A difficult but viable seed stays selectable. Skipping the arrival sequence must produce the same roster and inventory.
+**Optional expedition gate.** Check legal land, water, viable shelter, food before reserves expire, access to material and compatible populations. Test isolated caverns and canopy settlements without a surface dependency. A blocked seed reports the failed requirement and offers adjusted supplies, location or regeneration. A difficult but viable seed stays selectable. Skipping the arrival sequence must produce the same roster and inventory.
 
 Save generation progress at settled boundaries. A checkpoint packages the current world, pending events and generator position. Selecting a historical year either opens a retained checkpoint or advances a compatible earlier one in a new branch. Where only historical evidence exists, offer historical viewing and clearly mark the absence of a playable starting state.
 
@@ -231,7 +233,7 @@ Request regional summaries ahead of the camera and prefetch along predicted trav
 
 Use a shared plan representation for roads, master plans, castles, utility runs and district edits. Each item stores geometry, allowed substitutions, dependencies, protected anchors, cost range and approval status. Drafts spend nothing. A legal reservation can exclude development without supplying access. An authorized phase holds funds and requests labor. A completed section opens only after access and safety validation.
 
-A dependency cycle, such as a material yard reachable only via its own unfinished bridge, points to the offending steps. Suggest a temporary pier, work camp or first-stage track. Partial approval includes prerequisite work explicitly. Canceling a project returns unused reservations. After a sale, occupancy or material transformation, undo becomes a priced compensating action.
+A dependency cycle, such as a material yard reachable only via its own unfinished bridge, points to the offending steps. Suggest a temporary pier, work camp or first-stage track. Partial approval includes prerequisite work explicitly. Canceling a project returns unused reservations. For future economic modes, evaluate compensation after an irreversible sale. Free Build retains complete snapshot undo under AV08.
 
 ### 7.2 Road geometry and behavior
 
@@ -432,7 +434,7 @@ A power loss may discard changes after the last durable point. Show its timestam
 
 ### 16.3 Compatibility and imports
 
-Use explicit schema versions per record family and a global rules revision. Migrate a copy in documented steps. Rebuild indexes and compare identities, population, obligations, balances, legal intervals and historical links before promoting it. A newer unsupported revision opens a compatibility message without changing the file. Preserve fixtures from every supported save version.
+Retain explicit current format and rules identifiers. Validate into temporary state before replacing the live world. Reject unsupported versions without rewriting. Exercise interruption and recovery within the same build. Cross-version support requires a new owner decision.
 
 For world sharing, export the chosen branch and all referenced dependencies it is permitted to include. Exclude unrelated branches, local paths, credentials, machine identifiers and personal annotations unless intentionally shared. Inspect package paths, size limits, format, integrity and dependency versions in isolation. Show creator attribution and permissions. A new founder inherits the physical world and appropriate knowledge, not the exporter’s private map. No shared write-back is implied.
 
@@ -482,7 +484,7 @@ Use the §17.1 reference scene and trial budgets, first with a cold cache and th
 | V01 | Replay identical orders at different render rates, worker counts and camera positions. | Same normalized commitments, identities, balances and scheduled outcomes. |
 | V02 | Move a caravan across a wrapped seam during an origin shift. Unload its departure cell. | One wagon, continuous location, no extra fee or renewed admission. |
 | V03 | Stack a tunnel, shop and canopy parcel. Remove the canopy link. | Only dependent routes lose access. Property rights and surface leases survive. |
-| V04 | Split an occupied road, approve a phased upgrade and cancel after selling excavated stone. | Occupants remain traceable. Sold material is absent from refunds. |
+| V04 | Split an occupied road, start an automatic phased upgrade and cancel after selling excavated stone. | Occupants remain traceable. Sold material is absent from refunds. |
 | V05 | Apply the exact East Gate fault matrix in §10. | All twelve crates reconcile, guild receives two and treasury nine for paid entry. |
 | V06 | Close a stair before a shift and add a new ore shipment. | Forge identifies missing staff. Reopening the stair fixes access. |
 | V07 | Block a water source, shed nonessential mana loads and disable storms. | Water balances close, safe descent is funded and no disabled storm occurs. |
@@ -490,7 +492,7 @@ Use the §17.1 reference scene and trial budgets, first with a cold cache and th
 | V09 | Attempt revival at the deadline and resume during an estate transfer. | Exactly one resolution. No double inheritance or duplicate citizen. |
 | V10 | Stop a jump at a favorite's wedding. Branch before a later conquest. | Correct date, preserved original branch, no subsequent conquest knowledge in the new state. |
 | V11 | Destroy a library. Compare day-9 and day-11 knowledge and render an incomplete replay. | Permanent records survive, evidence access changes and reconstruction is marked. |
-| V12 | Break an import dependency, interrupt migration and exhaust disk during save. | Original world and last verified checkpoint remain usable. |
+| V12 | Break an import dependency, interrupt a current-format write and exhaust disk during save. | Original world and last verified checkpoint remain usable. |
 | V13 | Restart The Last Ferry on day 89 and trigger a graph cycle. | No duplicated award. The invalid rule is isolated with a diagnostic. |
 | V14 | Run a peaceful underground settlement through succession, then a millennium archive query. | No forced surface link or warfare. Lineage, signatories, ownership and artifacts remain searchable. |
 | V15 | Complete the opening with audio muted, color removed and exploration unused. | Essential warnings, controls and outcomes remain available. |
@@ -505,7 +507,7 @@ Use the §17.1 reference scene and trial budgets, first with a cold cache and th
 | C • Lantern Street | Do trade, daily schedules and government reconcile? | V05 and V07, public purchase and sale, destination closure and cold-load tests. Benchmark 10,000 residents before promising city size. |
 | D • The Breach | Can discovery, fighting and optional magic operate without player takeover? | Castle excavation, party observation, peaceful alternatives and V08–V09. |
 | E • Generations | Can the world survive long advances, collapse and branching? | V10–V11 and V14. Measure ten years, then a century, then a millennium. Distinguish live advancement from generated history. |
-| F • Creator and release | Can a second player safely open a world and create a new story? | V12, V13 and V15, migration fixtures, exported history book and time-lapse coverage checks. |
+| F • Creator and release | Can a second player safely open a world and create a new story? | V12, V13 and V15, current-format recovery fixtures, exported history book and time-lapse coverage checks. |
 
 A failing integrity check blocks expansion of the affected domain. A missed speed target prompts a scope or architecture review. Keep long-duration runs separate from short correctness runs and cap retained test artifacts. Protect minimal reproductions and discard repeated high-volume captures.
 

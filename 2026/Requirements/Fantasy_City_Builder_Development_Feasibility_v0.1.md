@@ -1,7 +1,7 @@
 # Development Feasibility Assessment
 
 **Fantasy City Builder • v0.1 • December 18, 2026**  
-Design review against GDD Review 46, TDD revision 2, the 62-package roadmap, the illustrated art guide and the procedural asset design. This assessment evaluates a proposed build. No prototype, runtime benchmark, project staffing commitment or release estimate exists.
+Design review against GDD Review 46, TDD revision 2, the 62-package roadmap, the illustrated art guide and the procedural asset design. This assessment evaluates a proposed build. This assessment predates the working prototype. See the 19 December 2026 game TASKS entry for measured Properties evidence and the revised Roadmap §13 for delivery groups. Keep release estimates open. Treat migration costs as future considerations only until the owner requests compatibility.
 
 ## 1. Recommendation
 

@@ -1,5 +1,7 @@
 # Fantasy city builder | Design and requirements v0.1
 
+> **19 December 2026 | Desktop revision 1.** Section 2 governs normal play and prototype compatibility. The Development Roadmap governs sequencing. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+
 Working concept for discussion • December 18, 2026
 
 **Approved direction • Review 46**  |  Custom Rust engine with wgpu rendering. Windows desktop first. Phase G tests the procedural asset pipeline and stylized, hand-painted fantasy look before the first playable village. Browser delivery through WebAssembly and WebGPU depends on G12. This revision covers design only.
@@ -14,17 +16,34 @@ The player is a city planner. They decide where growth can happen, pay for publi
 
 **Proposed defaults** • Single-player PC sandbox, one persistent city, pause and variable speed, optional threats, indirect control of adventurers. These are design choices to test. All numbers below are prototype targets.
 
-## 2. First play session
+## 2. Default game and acceptance tests
 
-| Time | Player decision | Visible result |
+Alder Vale is the reference for ordinary new games. These decisions supersede conflicting opening examples in SET02, FND01–09, OPEN01–08, UI04, UI06 and A02/A06. Expedition budgets, camps and visible arrivals belong only to explicitly chosen scenarios. East Ford remains a separate test scene. A new city needs no founding ceremony, mandatory tutorial, entry road or pre-existing settlement. Preserve world history, advanced origins and later campaign options as separate design goals.
+
+| ID | Player experience | Acceptance test |
 | --- | --- | --- |
-| 0 to 5 minutes | Connect a town hall to the valley road. Paint homes and a market. | A moving cart arrives. Houses appear on eligible frontage. A stall opens using imported food. |
-| 5 to 10 | Zone fertile ground for farms. Inspect a food shipment. | A farm hires residents. Local deliveries replace costly imports. |
-| 10 to 15 | Accept a dwarven delegation. Connect a rocky slope and designate a dwarven residential district. | A hillside entrance appears. The first households commute into town. |
-| 15 to 25 | Open a mine and zone workshops. Follow a late food cart. | Ore traffic slows deliveries on the shared road. The market shows when it expects its next shipment. |
-| 25 to 30 | Upgrade the road, build a bypass or move future workshops closer to the mine. | Compare travel times, stockouts and the treasury before and after the change. |
+| AV01 | Start paused on natural terrain with room to expand. The current trial is 96 × 96 editable squares. World size remains a scaling question. | Start twice. Verify zero people, buildings, roads, zones, camp, store and well. Wait, move the camera and edit. No clock, construction, upkeep or migration advances. |
+| AV02 | Draw roads anywhere legal. Preview the whole drag and show its committed result immediately, including junctions. | While paused, lay intersecting dirt and stone roads. Paint homes green, commerce blue, industry yellow and agriculture orange. Provide labels as well as color. Undo and redraw before playing. |
+| AV03 | Draw private zones. Let builders choose legal sites and progress automatically when time runs. | Resume with homes by a road. Households arrive without approvals, spending prompts or a founder quota. Unserved land stays zoned. Restore access and observe growth without repainting. Inspect demand and site constraints separately. |
+| AV04 | One property can span multiple squares. Give each a road entrance, setbacks and usable grounds. | Inspect from opposite corners. Show one identity, one project and its footprint. Count a service or household once. Overlaps, map-edge wrapping, roads through occupied yards and partial demolition are invalid. Recompute access after a road change. |
+| AV05 | Housing capacity and arrivals determine population. Household sizes vary. Residents create demand for food, shops, employment, industry and specialized services. | Compare two neighborhoods on separate road networks. Change access and show who is served, pending or short. Explain the cause, units and remedy. Extra zone paint alone creates no customers. |
+| AV06 | Agriculture grows as an entire working farm. Reserve a farmhouse, barn, access yard, storage and cropped ground together. | A thin strip cannot become independent crop businesses. A fitting roadside site can develop with demand. Removing any constituent clears one farm. A farmhouse adds no residents unless explicitly occupied in the simulation. |
+| AV07 | Specialized buildings are individual player decisions. Keep the catalog extensible by service and local environmental need. | Preview one roadside footprint. An invalid placement changes nothing. Click or drag once to reserve one clinic or school. Show the entire pending site while paused. Build automatically on resume. Diagnose missing access or capacity. |
+| AV08 | Undo and redo a complete gesture. Preserve the prototype's whole-world rewind while it is used. | Erase from the garden, undo, redo and undo again. Restore the property, occupants, time and service totals consistently. Pause on restore. A new edit clears redo. Explain any intervening simulation rewind. Future economic compensation requires an explicit design change to this behavior. |
+| AV09 | Show camera and time controls in play. Keep scale believable from planning height down to doors and pedestrians. | Rotate, tilt, pan, zoom and reset. Picking stays under the cursor. A human fits through a doorway, dwarves are visibly shorter, and people remain grounded. Review intersections for overlaps and buildings for usable yards. |
+| AV10 | Input must remain responsive while paused and under growth. | Measure input to visible preview, commit latency, frame times and simulation work separately on Alder Vale. Compare like-for-like empty and populated runs at normal and accelerated speed. Record workload, hardware and outliers. A frame counter alone cannot establish responsiveness. |
+| AV11 | Support a fresh start on every build. Cross-version map and save support is suspended until the owner explicitly requests it. | Round-trip current state, including pending work. Reject incompatible or damaged input without modifying the live world or source file. No old-format readers, converters, upgrade fixtures or compatibility-only branches are required. This also governs later migration tasks until reactivated. |
 
-Allow players to keep building after the tutorial. A player who declines the delegation can continue growing a surface town.
+### Current trial values
+
+| Use | Frontage × depth in squares | Grounds and capacity |
+| --- | --- | --- |
+| Homes | 1×1, 1×2 or 1×3 | Set back the cottage even on compact sites. Use deeper land for lawns, gardens, paths and trees. One household of 1–6 in this trial. |
+| Commerce / industry | 1×1 through 2×3 as space permits | Stall, store or workshop with a working yard. Current coverage is 12 / 16 residents respectively. |
+| Farms | 3×2 or 2×3 minimum, up to 4×4 | One business serves 36 residents in the capacity model. |
+| Clinic / school | 2×2 / 3×2 | One building serves 30 / 24 residents respectively. |
+
+Treat these as tuning values. Alder Vale's current capacity counters and sample walkers demonstrate demand and movement. They do not establish actual goods delivery, staffing, wages or individual trips. The next playable test must make a shortage traceable from a household to a specific supplier and route.
 
 ## 3. Planning tools
 
@@ -39,7 +58,7 @@ Allow players to keep building after the tutorial. A player who declines the del
 | Workshops | Mills, smithies, breweries, enchanters | Orders for finished goods | Inputs, skills, traffic and disturbance |
 | Civic sites | Player places wells, bridges, gates, guard posts and guild halls | Coverage gaps | Capital, staffing and upkeep |
 
-Start with homes, commerce and farms. Reveal extraction and workshops together. Later allow homes above shops. Mixed land use and a mix of peoples are independent settings.
+Offer homes, commerce, industry and farms immediately. Add extraction when suitable resources exist. Later allow homes above shops. Mixed land use and a mix of peoples are independent settings.
 
 ### A zone has four independent choices
 
@@ -60,9 +79,9 @@ Before milestone A, evaluate G01–G12 from the Development Roadmap. Use the app
 
 Retain generator revisions, seeds, locked parts and authored modifications. Use curated character bases and animation where appropriate. Run rendering-independent simulation tests alongside graphics work. G11 evaluates desktop scale. G12 considers a browser edition separately. The P identifiers below refer to the original playable requirements, distinct from the roadmap preparation tasks.
 
-## 4. The first playable build
+## 4. Original playable targets and later integration
 
-Use one valley, one road connection to the outside world, farmland, a rocky slope and two peoples. Reuse validated village assets where available. Use simple stand-ins for unrelated tests. Each row is a feature that can be demonstrated independently.
+Use a valley with two peoples. Add trade links and slopes for the relevant economy and habitat tests. Reuse validated village assets where available. Use simple stand-ins for unrelated tests. Each row is a feature that can be demonstrated independently.
 
 | ID | Requirement | Acceptance check |
 | --- | --- | --- |
@@ -79,7 +98,7 @@ Use one valley, one road connection to the outside world, farmland, a rocky slop
 | P11 | Explain demand and shortages. | Selecting an empty lot or struggling market reveals a cause, highlights the relevant location and suggests a remedy. |
 | P12 | Save and reload a city. | Save during a delivery. Reload with the same zoning, occupants, balances, cargo and destination. The delivery completes once. |
 
-**First milestone** • Build P02, P03, P04, P05 and a simplified P06 with mock demand. Verify that changing the road or district changes the settlement. Add economic simulation only once this feels satisfying.
+Use the revised Development Roadmap for sequencing. These P IDs describe feature tests, separate from Roadmap P01–P05. Hillside access and community eligibility belong to B. The economy tests span A and C.
 
 ## 5. Depth to add in stages
 

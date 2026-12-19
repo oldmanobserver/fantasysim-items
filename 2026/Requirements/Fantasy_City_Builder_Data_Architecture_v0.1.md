@@ -1,5 +1,7 @@
 # Data Architecture Document
 
+> **19 December 2026 | Desktop revision 1.** AV04 and AV11 govern. Store one property owner, footprint, entrance and progress record. Rebuild cell lookups and validate bounds, non-overlap, use and membership before activation. Whole-property edits and history include associated reservations. Earlier-version fallbacks are deferred. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
 Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.
 
@@ -171,7 +173,7 @@ For one merchant entering with twelve crates, mobility owns queue position. Gove
 
 Keep the settlement fact or a compact settled marker for as long as a retry remains possible. Once routine detail expires, preserve reconciled totals and any protected receipt. A historical panel must indicate when the original invoice has been summarized.
 
-## 6. Storage, search and migration
+## 6. Storage, search and current-format recovery
 
 Persist world, branch, commit boundary and content dependencies in a single published manifest. Candidate storage consists of a transactional catalog and immutable blocks for terrain, recordings and large tables. Keep addressable primary data separate from disposable engine objects. For an export include the transitive closure of required references and the selected branch only.
 
@@ -186,7 +188,7 @@ Persist world, branch, commit boundary and content dependencies in a single publ
 
 **Archive policy.** Keep named people, records of ancestry, title, occupancy, major infrastructure and significant events permanently. Group routine movement and sales by place and period after reconciliation. A pin protects surviving evidence. It cannot recreate discarded poses. Estimate required bytes per simulated year before a jump. Insufficient storage stops advancement before mandatory records would be lost.
 
-**Recovery sequence.** Choose the last verified manifest. Resolve dependencies and validate required blocks. Apply only complete journal groups after its boundary for the intended recovery target. Rebuild disposable indexes. Compare counts, balances, legal shares, quantities and outstanding timers. If migration fails, keep the old world loadable. Never overwrite the only copy during conversion.
+**Recovery sequence.** Choose the last verified manifest. Resolve dependencies and validate required blocks. Apply only complete journal groups after its boundary for the intended recovery target. Rebuild disposable indexes. Compare counts, balances, legal shares, quantities and outstanding timers. Reject unsupported formats intact. Do not carry prior-map readers or migrators during prototyping.
 
 ## 7. Data acceptance gates
 

@@ -1,8 +1,8 @@
-# Phase 0 content contract
+# Fantasy Observer | Content contract
 
-Inspect existing conventions before choosing a path. Propose fixtures/observer/v1/terrain.json for a single deterministic preview definition. Keep the loader and validation tests in the game repository. No automatic edits to source content during builds.
+Use fixtures/observer/v1/terrain.json as the shared trial definition. Keep the live items Requirements §2 and Roadmap §13 in sync with design changes. Distinguish optional East Ford settings from Alder Vale values. Older loader notes below describe prior builds only. No experimental map migration is required. Keep the loader and validation tests in the game repository. No automatic edits to source content during builds.
 
-| Field | Proposed v1 rule |
+| Field | Trial v1 rule |
 |---|---|
 | schema_version | integer 1 |
 | id | stable string terrain.preview.valley |
@@ -87,3 +87,7 @@ The founding.phase_ticks integer sets the duration of each automatic constructio
 The v1 terrain file adds service_capacity, five integer residents-per-building capacities in farm, commerce, workshop, clinic and school order. The default is [36, 12, 16, 30, 24]. Each entry accepts 1 through 256. A connected network begins requesting each type at 1, 2, 4, 8 and 12 residents respectively. Public clinics and schools can open in advance. Unserved demand is calculated independently on each road network. Earlier fixtures default the array. Earlier strict readers require their original fixture. Install the new viewer, runner and items file together.
 
 Each connected property contributes capacity once, regardless of area. A working farm now provides food for 36 residents. Clinics and schools are placed individually.
+
+## Next integration
+
+Express new specialties through stable IDs, footprint, allowed entrance and site constraints, service, staffing and capacity with explicit units. Validate invalid dimensions, references and capacities before use. Keep the single-placement rule separate from private land use. Add game reader, items definition, test and documentation together. Current service_capacity entries are coverage values, never quantities of physical stock.

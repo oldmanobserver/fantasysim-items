@@ -1,5 +1,7 @@
 # User Interface Design Document
 
+> **19 December 2026 | Desktop revision 1.** Requirements AV01–AV11 govern the entry flow. No phase approval for routine construction. Keep consequential approvals for exceptional public commitments only. File names retain the original version for existing references. The dated Review 46 text below supplies background where consistent.
+
 **Fantasy City Builder  •  v0.1  •  December 18, 2026**  
 Design baseline • GDD v0.2 Review 46 and TDD v0.1 revision 2. Trial values require validation.
 
@@ -37,8 +39,9 @@ flowchart TD
     A --> C["Continue or load"]
     A --> D["Archives"]
     A --> E["Creative tools and scenarios"]
-    B --> F["Founding review"]
-    F --> G["Live city"]
+    B -->|Free Build| G["Paused map"]
+    B -->|Expedition| F["Founding review"]
+    F --> G
     C --> G
     G --> H["Build and plan"]
     G --> I["Inspect and follow"]
@@ -61,9 +64,9 @@ Back restores previous subject, map position, layer, selection, filters and scro
 | UI01 | Main menu | Continue the named world and civilization | Show latest verified date. Offer recovery when an interrupted save exists. |
 | UI02 | New game | Quick Start or Advanced Setup | Reuse a template or start a guided game that remains playable. |
 | UI03 | World Manager | Create, inspect, duplicate or import a world | Show source, branch, dependencies, size and missing content. |
-| UI04 | Founding review | Choose a viable site and arrive | Compare resources, initial risk and arrival party before spending. |
+| UI04 | Optional expedition review | Choose a viable site and arrive | Compare resources, initial risk and arrival party before spending. |
 | UI05 | City | Manage time, build, inspect and follow | Preserve control during pausing, alerts and layer switches. |
-| UI06 | Plans and construction | Draw, compare, reserve or authorize | Explain stale estimates, ownership and displacement before approval. |
+| UI06 | Plans and construction | Draw, preview and commit once | Explain stale estimates, ownership and displacement before approval. |
 | UI07 | Zoning and development | Paint frontage and inspect applications | Differentiate blocked, unaffordable and merely unchosen lots. |
 | UI08 | People and institutions | Follow, favorite, compare, appoint | Show consent, authority, family, tenure and knowledge limits. |
 | UI09 | Trade and transport | Trace a shipment or bottleneck | Show queue, detour, duty, owner and custodian independently. |
@@ -78,7 +81,7 @@ Back restores previous subject, map position, layer, selection, filters and scro
 
 Main menu secondary actions include scenarios, creative mode, community content, achievements, settings, credits and exit. An unavailable sharing service never blocks local play.
 
-## 4. Wireframe A • Founding review
+## 4. Wireframe A • Optional expedition review
 
 | World and history | Candidate site | Founding party |
 | --- | --- | --- |
@@ -105,7 +108,7 @@ At a trial 1920 × 1080 layout, use a compact top status bar, a collapsible left
 | **Council** | **Surface** · Above · Below · Section | **Inspect queue** |
 | **History** | **Pause** · Play · Faster · Advance to event | **Follow wagon** · **Compare routes** |
 
-**First session.** Open on the camp. Offer “Draw a road,” “Zone homes” and “Check food.” Each lesson can be dismissed or reopened. A player may plan the capital first. Show advice only when its preconditions exist. A village with dependable supplies never receives a fabricated starvation warning.
+**First session.** Open on empty land with time paused. Keep Space, speed, undo, redo, Q/E rotation, middle-drag orbit and tilt, right-drag pan, wheel zoom and R reset discoverable. Separate the four zone brushes from single-placement special buildings. Label footprint, entrance, blocked reason and service capacity. Show unmet needs in explicit units. Explain why extra painted land may stay vacant. Offer “Draw a road,” “Zone homes” and “Check food.” Each lesson can be dismissed or reopened. A player may plan the capital first. Show advice only when its preconditions exist. A village with dependable supplies never receives a fabricated starvation warning.
 
 **Alerts.** Clicking “West Market has food for two days” centers the market and expands the identified cause. Nested links open the delayed grain, East Gate and staffing roster. Return restores the same warning. Group dependent bakery and inn shortages underneath it. Keep critical notices available until reviewed or resolved.
 
