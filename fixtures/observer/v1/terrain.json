@@ -47,5 +47,17 @@
       ]
     ],
     "root_radius_cm": 145
+  },
+  "crossing": {
+    "version": 1,
+    "farm_grade": 0.075
+  },
+  "vegetation": {
+    "version": 1,
+    "seed": 606,
+    "grass_attempts": 240,
+    "flower_attempts": 54,
+    "wind": 0.82,
+    "detail_m": 24
   }
 }

@@ -36,3 +36,22 @@ Seed 804 controls surface variation independently of the world seed. Material la
 The optional cottage object in fixtures/observer/v1/terrain.json uses generator version 1. Set seed to a u32. footprints_cm holds three width and depth pairs in centimeters. Widths range from 640 to 900 and depths from 650 to 980. Each plot is 1200 by 1800. Keep root_radius_cm between 80 and 200. Depth plus 40 cm roof clearance plus the root radius must fit within 1200 cm. The mature tree stands 450 cm east and 1200 cm north of the front wall center. The west wall clears a 150 cm service lane. Widths under 720 cm use a shallow canopy.
 
 The default sixth house uses the first footprint (800 by 900), bay two and a 120 cm porch within a 400 cm front setback. Local positive Z faces the street. The generator tries eight candidates per plot before using a shallow fallback. Changes in the preview remain in memory until saved as local revisions. Use the G05 loader for this fixture.
+
+## G06 vegetation
+
+Use the G06 viewer and runner together with fixtures/observer/v1/terrain.json. The G06 loader accepts older fixtures without the optional vegetation object and supplies the defaults below. Older strict readers may reject this new object.
+
+| Field | Default | Range and effect |
+|---|---:|---|
+| version | 1 | Generator version 1 |
+| seed | 606 | Unsigned 32-bit seed for plant variation |
+| grass_attempts | 240 | 0 to 800 valley candidates per 32 m square |
+| flower_attempts | 54 | 0 to 240 valley candidates per 32 m square |
+| wind | 0.82 | 0 to 1, with 0 for still air |
+| detail_m | 24 | 12 to 40 metres before per-plant variation, multiplied by 1.65 for trees |
+
+The valley still uses valley.tree_attempts. Exclusion zones reduce actual counts. The cottage workshop has its own planting layout and ignores valley density settings. Restart the viewer after changes. Reuse the same seeds to reproduce a layout.
+
+## G07 farm crossing
+
+The optional crossing object in fixtures/observer/v1/terrain.json takes version 1 and farm_grade from 0.035 to 0.095. The default 0.075 gives a 7.5% rise toward the west field. The bridge approaches use a separate fixed 11% grade. The G07 loader supplies defaults for older fixtures. Update both repositories together because older readers reject the crossing key. Retain side_samples 33 and spacing_cm 100 for the reviewed terrain. The renderer fits the banks, road, crops and fence posts at startup.
