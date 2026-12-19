@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## Creator desktop contract
+
+FO-PLAY9 bundles a single FO-LAND9 city and a bounded manifest. Required dependencies are Valley terrain v1, its seed and service definitions and the LAND9 rules. Missing decorative variants use the bundled Meadow kit. The default attribution is Local Alder Vale creator with independent local play permission. Share only authorized local maps. No package may supply executable rule scripts. The desktop editor exposes the Village and Ferry templates, up to 128 copied road cells, a supply threshold, a continuous timer and a single title. The illustrative HTML export samples days and includes dated regional and title events. See the game Creator.md and target/reviews/20261219-141302-993 for the guest example and verification.
+
 ## Generations reference run
 
 Alder Vale H uses 365-day years, six optional generated eras and daily history with a fixed street snapshot. Live movement, work and local population remain on the simulation tick clock. Regional populations are aggregates. Descendants remain in the property archive. A small independent mine measured 11,130 bytes at 10 years, 18,281 at 100 and 86,077 at 1,000. Optimized projection times were 26, 247 and 2,524 microseconds respectively, excluding serialization. See game target/reviews/20261219-140446-518/generations-check.json. The interface estimates a 150,000-person limit, saves are capped at 64 MB and the millennium measurement does not establish large-world support.
