@@ -81,3 +81,7 @@ The v1 terrain fixture adds founding.works, four whole crown costs in cottage, f
 ## City Growth & Responsiveness | A09 to A16
 
 The founding.phase_ticks integer sets the duration of each automatic construction stage. The permitted range is 1 through 60 with a default of 3. The existing works array supplies private project costs and the public paving price. The default East Ford fixture supports eight households, one farm and one market. Use the supplied default timing and costs for the scripted captures. Old saves without phase_ticks inherit 3. Install this fixture together with the game update. The earlier strict loader rejects unknown keys.
+
+## Alder Vale | Free build
+
+The v1 terrain file adds service_capacity, five integer residents-per-building capacities in farm, commerce, workshop, clinic and school order. The default is [18, 12, 16, 30, 24]. Each entry accepts 1 through 256. A connected network begins requesting each type at 1, 2, 4, 8 and 12 residents respectively. Public clinics and schools can open in advance. Unserved demand is calculated independently on each road network. Earlier fixtures default the array. Earlier strict readers require their original fixture. Install the new viewer, runner and items file together.

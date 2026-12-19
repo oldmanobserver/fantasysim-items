@@ -71,3 +71,15 @@ The dwarves  look just as big as the humans.
 
 The number of people should be varied and based upon teh residental areas.   And they should have wants and needs to add (commerce, industrial and specialized buildings.)
 
+----------
+
+this is so much better than before.
+
+Note, everybody building doesn't have to be the size of one square.  Some buildings could take up multiple squares.
+
+None of the houses have rooms for yards, etc...  The take up the whole square.  This is true for all buildings.  
+
+I don't think we need zones for clinic and schools.  Those should be specialized buildings instead (and there will be many specialized buildings to meet specific needs of the environment.)
+
+Farms doesn't make sense to just be the farm land.  There should be a house and supporting infrastructure of a farm.  In fact, a single "farm" should naturally take up more than one square.
+
