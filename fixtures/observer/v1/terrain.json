@@ -1,6 +1,10 @@
 {
   "schema_version": 1,
   "service_capacity": [36, 12, 16, 30, 24],
+  "specialties": [
+    {"id":"clinic","service":"health","frontage":2,"depth":2,"entrance":"road","workers":1,"residents":30},
+    {"id":"school","service":"education","frontage":3,"depth":2,"entrance":"road","workers":1,"residents":24}
+  ],
   "id": "terrain.preview.valley",
   "seed": 46,
   "side_samples": 33,

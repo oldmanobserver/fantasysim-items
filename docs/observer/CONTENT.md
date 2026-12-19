@@ -86,8 +86,10 @@ The founding.phase_ticks integer sets the duration of each automatic constructio
 
 The v1 terrain file adds service_capacity, five integer residents-per-building capacities in farm, commerce, workshop, clinic and school order. The default is [36, 12, 16, 30, 24]. Each entry accepts 1 through 256. A connected network begins requesting each type at 1, 2, 4, 8 and 12 residents respectively. Public clinics and schools can open in advance. Unserved demand is calculated independently on each road network. Earlier fixtures default the array. Earlier strict readers require their original fixture. Install the new viewer, runner and items file together.
 
-Each connected property contributes capacity once, regardless of area. A working farm now provides food for 36 residents. Clinics and schools are placed individually.
+## Working Neighborhood | A17–A24
 
-## Next integration
+Each staffed site contributes coverage once. The farm value of 36 is planning coverage in residents. Meal stock, reservations, cargo and purchases are separate simulation quantities. See the game Alder-Vale.md for trial rates.
 
-Express new specialties through stable IDs, footprint, allowed entrance and site constraints, service, staffing and capacity with explicit units. Validate invalid dimensions, references and capacities before use. Keep the single-placement rule separate from private land use. Add game reader, items definition, test and documentation together. Current service_capacity entries are coverage values, never quantities of physical stock.
+The specialties array contains clinic/health followed by school/education. Each definition names its stable id and service, frontage and depth in cells (2–6), entrance (road), workers (one assigned resident) and residents (1–256 covered per staffed site). Both may replace any unclaimed private zone paint inside their footprint. They prefer an existing road and can be planned before one exists. Construction and service require a road at the fixed entrance. The loader checks the two supported bindings and applies the authored coverage over the final two service_capacity slots. The shipped dimensions are 2×2 and 3×2 respectively. Use individual placement. A new specialty needs a catalog binding and presentation, with no private zone brush.
+
+Alder Vale saves use FO-LAND3 only. Change fixtures deliberately and begin with a fresh city.
