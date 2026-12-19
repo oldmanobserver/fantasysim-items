@@ -61,3 +61,9 @@ The optional crossing object in fixtures/observer/v1/terrain.json takes version 
 Install fixtures/observer/v1/terrain.json with the matching game reader. The optional village object defaults to version 1, wardrobe_seed 841 (unsigned 32-bit), mill_rpm 7 (2 through 16) and marker_plot 0 (zero-based index 0 through 11). The seed selects clothing colors. The marker tracks the generated door. The existing cottage kit and crossing grade control the buildings and terrace height. Older definitions load with defaults. Older strict readers reject this new object. Restart the viewer after edits. The verified camera route uses the supplied defaults.
 
 The town and the separate workshop each start from the authored cottage kit. Workshop revisions are local experiments and do not alter the streamed scene. The original visual rigs, windmill, camera path and site geometry are generated in the game repository. No third-party model installation is required.
+
+## Engine Validation
+
+The optional validation object in fixtures/observer/v1/terrain.json uses version 1. The default households array is [250, 2500, 12500, 50000]. Supply four strictly increasing positive counts up to 100000. Each household represents four residents. The second and fourth sizes also drive the fixed-geometry G11 population tests. The X05 stress ladder is separate and ends at 3200000 households.
+
+history_mib sets the protected facts budget from 16 to 1024 MiB, default 256. fast_day_ms sets the accelerated throughput target from 1 to 1000 milliseconds per simulated day, default 1. These values configure validation only. The new loader defaults missing settings. Update the game reader alongside the items fixture because earlier strict readers reject the new key.

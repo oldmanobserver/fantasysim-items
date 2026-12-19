@@ -48,6 +48,12 @@
     ],
     "root_radius_cm": 145
   },
+  "validation": {
+    "version": 1,
+    "households": [250, 2500, 12500, 50000],
+    "history_mib": 256,
+    "fast_day_ms": 1
+  },
   "village": {
     "version": 1,
     "wardrobe_seed": 841,
