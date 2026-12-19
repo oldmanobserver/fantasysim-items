@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## Generations reference run
+
+Alder Vale H uses 365-day years, six optional generated eras and daily history with a fixed street snapshot. Live movement, work and local population remain on the simulation tick clock. Regional populations are aggregates. Descendants remain in the property archive. A small independent mine measured 11,130 bytes at 10 years, 18,281 at 100 and 86,077 at 1,000. Optimized projection times were 26, 247 and 2,524 microseconds respectively, excluding serialization. See game target/reviews/20261219-140446-518/generations-check.json. The interface estimates a 150,000-person limit, saves are capped at 64 MB and the millennium measurement does not establish large-world support.
+
 Use fixtures/observer/v1/terrain.json as the shared trial definition. Keep the live items Requirements §2 and Roadmap §13 in sync with design changes. Distinguish optional East Ford settings from Alder Vale values. Older loader notes below describe prior builds only. No experimental map migration is required. Keep the loader and validation tests in the game repository. No automatic edits to source content during builds.
 
 | Field | Trial v1 rule |
