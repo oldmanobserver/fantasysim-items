@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "id": "terrain.preview.valley",
+  "seed": 46,
+  "side_samples": 33,
+  "spacing_cm": 100,
+  "valley": {
+    "river_width_m": 4.5,
+    "tree_attempts": 72,
+    "hour": 15.5,
+    "flow_mps": 1.35
+  },
+  "materials": {
+    "version": 1,
+    "seed": 804,
+    "stone": [
+      223,
+      189,
+      136
+    ],
+    "timber": [
+      145,
+      81,
+      42
+    ],
+    "roof": [
+      200,
+      76,
+      39
+    ]
+  }
+}
