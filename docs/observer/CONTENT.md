@@ -30,3 +30,9 @@ Generation uses 32 m tiles normalized to the preview scale. Keep side_samples at
 The optional materials object in fixtures/observer/v1/terrain.json uses version 1, a u32 seed and three sRGB byte triplets named stone, timber and roof. Each channel is 0 to 255. An omitted block uses the shipped palette. If present, all fields are required. Earlier loaders reject the added field, so merge the game and items changes together.
 
 Seed 804 controls surface variation independently of the world seed. Material layers use separate random streams. Color changes leave terrain, simulation, building positions and courses intact. Restart the viewer after editing the palette. Very dark or low-contrast palettes may fail the swatch checks.
+
+## G05 cottage row
+
+The optional cottage object in fixtures/observer/v1/terrain.json uses generator version 1. Set seed to a u32. footprints_cm holds three width and depth pairs in centimeters. Widths range from 640 to 900 and depths from 650 to 980. Each plot is 1200 by 1800. Keep root_radius_cm between 80 and 200. Depth plus 40 cm roof clearance plus the root radius must fit within 1200 cm. The mature tree stands 450 cm east and 1200 cm north of the front wall center. The west wall clears a 150 cm service lane. Widths under 720 cm use a shallow canopy.
+
+The default sixth house uses the first footprint (800 by 900), bay two and a 120 cm porch within a 400 cm front setback. Local positive Z faces the street. The generator tries eight candidates per plot before using a shallow fallback. Changes in the preview remain in memory until saved as local revisions. Use the G05 loader for this fixture.
