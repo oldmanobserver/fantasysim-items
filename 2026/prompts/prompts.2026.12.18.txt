@@ -45,3 +45,29 @@ I do want this to look great, not simple polygon images and if possible generate
 
 Everything seems to be working well. Can you go ahead and implement the next milestone and give me a zip of just the changed files for both repos, including the Windows executables?   I
 
+
+
+---
+
+
+I think this is important to get this phase working correctly before moving onto the next phases.
+
+I don't understand the purpose of the tents on the left and the building on the right and the waterwell.
+
+There shouldn't be anything at all except the land.  and the game should start paused.   So the person and layout the initial roads and zones (the roads can show right away and the zones should be the correct color)
+
+I don't understand the found settlement starting concept.  
+
+
+we need an undo feature.
+
+The starting area seems WAY too small for a fantasy sim like sim city (there should be much more land to start with).
+
+I cant' figure out how to rotate the camera.
+
+I don't feel things are porportional to each other.  The people look WAY to big compared to the housing. 
+
+The dwarves  look just as big as the humans.  
+
+The number of people should be varied and based upon teh residental areas.   And they should have wants and needs to add (commerce, industrial and specialized buildings.)
+

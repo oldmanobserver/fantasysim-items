@@ -77,3 +77,7 @@ The A01 reader defaults the object for earlier fixtures. Older strict readers ca
 ## City Construction | A04 to A08
 
 The v1 terrain fixture adds founding.works, four whole crown costs in cottage, farm, market and road upgrade order. Defaults are [32, 64, 56, 16]. Each entry must be 12 through 500. Approval one spends half rounded down, approval two spends the rest. A cottage needs a household able to pay rent equal to one sixth of the price rounded up. Verification uses the supplied prices and charter. Earlier fixtures and First Playable saves default the missing array. Changing prices changes save compatibility. Install the new reader and fixture together because older readers reject the extra field.
+
+## City Growth & Responsiveness | A09 to A16
+
+The founding.phase_ticks integer sets the duration of each automatic construction stage. The permitted range is 1 through 60 with a default of 3. The existing works array supplies private project costs and the public paving price. The default East Ford fixture supports eight households, one farm and one market. Use the supplied default timing and costs for the scripted captures. Old saves without phase_ticks inherit 3. Install this fixture together with the game update. The earlier strict loader rejects unknown keys.

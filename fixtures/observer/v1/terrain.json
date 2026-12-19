@@ -50,6 +50,7 @@
   },
   "founding": {
     "version": 1,
+    "phase_ticks": 3,
     "works": [32, 64, 56, 16],
     "food": 720,
     "crowns": 1000,
