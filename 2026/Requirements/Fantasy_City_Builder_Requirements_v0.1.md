@@ -34,6 +34,7 @@ Alder Vale is the reference for ordinary new games. These decisions supersede co
 | AV10 | Input must remain responsive while paused and under growth. | Measure input to visible preview, commit latency, frame times and simulation work separately on Alder Vale. Compare like-for-like empty and populated runs at normal and accelerated speed. Record workload, hardware and outliers. A frame counter alone cannot establish responsiveness. |
 | AV11 | Support a fresh start on every build. Cross-version map and save support is suspended until the owner explicitly requests it. | Round-trip current state, including pending work. Reject incompatible or damaged input without modifying the live world or source file. No old-format readers, converters, upgrade fixtures or compatibility-only branches are required. This also governs later migration tasks until reactivated. |
 | AV12 | Build underground and canopy neighborhoods directly in Alder Vale Free Build. | Start empty. Choose the addresses, extend tunnels and decks, connect roads, place services and grow households. Switch layers in the same town. Share time, population, undo, save and load. A separate prepared scenario cannot substitute for player construction. |
+| AV13 | Build Lantern Street directly in Alder Vale Free Build. | Mark streets in the existing town, set trade sites, inspect receipts and manage utilities across the shared city. Keep the empty paused start, layer controls, common clock, undo and save. Use populated examples for verification only. |
 
 ### Current trial values
 
