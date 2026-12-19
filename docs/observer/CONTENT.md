@@ -93,3 +93,9 @@ Each staffed site contributes coverage once. The farm value of 36 is planning co
 The specialties array contains clinic/health followed by school/education. Each definition names its stable id and service, frontage and depth in cells (2–6), entrance (road), workers (one assigned resident) and residents (1–256 covered per staffed site). Both may replace any unclaimed private zone paint inside their footprint. They prefer an existing road and can be planned before one exists. Construction and service require a road at the fixed entrance. The loader checks the two supported bindings and applies the authored coverage over the final two service_capacity slots. The shipped dimensions are 2×2 and 3×2 respectively. Use individual placement. A new specialty needs a catalog binding and presentation, with no private zone brush.
 
 Alder Vale saves use FO-LAND3 only. Change fixtures deliberately and begin with a fresh city.
+
+## Three Neighborhoods | B01–B06
+
+The optional F4 scenario uses the same terrain definition and renderer as Alder Vale. No new terrain fields are required. Its two prepared populations, transfer lines and lease bids live in game sim/src/heights/{land,travel}.rs for this trial. Keep these distinct from owner-approved content and Free Build tuning. FO-TIER1 stores the district ledger separately from FO-LAND3.
+
+At zero-based 48,48 the mine, forge, tenant and canopy use distinct rights. One protected tree at 44,47 tests conservation. Excavation yields four construction stone, a support costs two and the lift transports four ore crates from a repeating source. Ore crates and recovered construction stone are different units. Eligibility applies to an intact household. Tree names are player input in the scenario save. The handoff and player guide in the game repository record the current limits.
