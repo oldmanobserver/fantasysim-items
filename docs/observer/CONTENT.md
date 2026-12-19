@@ -55,3 +55,9 @@ The valley still uses valley.tree_attempts. Exclusion zones reduce actual counts
 ## G07 farm crossing
 
 The optional crossing object in fixtures/observer/v1/terrain.json takes version 1 and farm_grade from 0.035 to 0.095. The default 0.075 gives a 7.5% rise toward the west field. The bridge approaches use a separate fixed 11% grade. The G07 loader supplies defaults for older fixtures. Update both repositories together because older readers reject the crossing key. Retain side_samples 33 and spacing_cm 100 for the reviewed terrain. The renderer fits the banks, road, crops and fence posts at startup.
+
+## Living Village | G08 to G10 and X04
+
+Install fixtures/observer/v1/terrain.json with the matching game reader. The optional village object defaults to version 1, wardrobe_seed 841 (unsigned 32-bit), mill_rpm 7 (2 through 16) and marker_plot 0 (zero-based index 0 through 11). The seed selects clothing colors. The marker tracks the generated door. The existing cottage kit and crossing grade control the buildings and terrace height. Older definitions load with defaults. Older strict readers reject this new object. Restart the viewer after edits. The verified camera route uses the supplied defaults.
+
+The town and the separate workshop each start from the authored cottage kit. Workshop revisions are local experiments and do not alter the streamed scene. The original visual rigs, windmill, camera path and site geometry are generated in the game repository. No third-party model installation is required.

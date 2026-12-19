@@ -48,6 +48,12 @@
     ],
     "root_radius_cm": 145
   },
+  "village": {
+    "version": 1,
+    "wardrobe_seed": 841,
+    "mill_rpm": 7,
+    "marker_plot": 0
+  },
   "crossing": {
     "version": 1,
     "farm_grade": 0.075
