@@ -48,6 +48,14 @@
     ],
     "root_radius_cm": 145
   },
+  "founding": {
+    "version": 1,
+    "food": 720,
+    "crowns": 1000,
+    "hold": 600,
+    "shelters": 12,
+    "families": ["Alder", "Reed", "Barley", "Vale", "Moss", "Stonehand", "Ironhill", "Deepwell"]
+  },
   "validation": {
     "version": 1,
     "households": [250, 2500, 12500, 50000],

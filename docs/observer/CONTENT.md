@@ -67,3 +67,9 @@ The town and the separate workshop each start from the authored cottage kit. Wor
 The optional validation object in fixtures/observer/v1/terrain.json uses version 1. The default households array is [250, 2500, 12500, 50000]. Supply four strictly increasing positive counts up to 100000. Each household represents four residents. The second and fourth sizes also drive the fixed-geometry G11 population tests. The X05 stress ladder is separate and ends at 3200000 households.
 
 history_mib sets the protected facts budget from 16 to 1024 MiB, default 256. fast_day_ms sets the accelerated throughput target from 1 to 1000 milliseconds per simulated day, default 1. These values configure validation only. The new loader defaults missing settings. Update the game reader alongside the items fixture because earlier strict readers reject the new key.
+
+## First Playable | East Ford
+
+The optional founding object in fixtures/observer/v1/terrain.json contains version 1, food in person-days (24 to 24000), crowns (0 to 99999), hold (0 to crowns), shelters (8 to 20 household places) and exactly eight distinct family names (1 to 12 ASCII letters). Default values are 720, 1000, 600 and 12 respectively. Each family has three named founders. The first five families are human and the last three are dwarven. Resident IDs use the world seed and the stable roster position.
+
+The A01 reader defaults the object for earlier fixtures. Older strict readers cannot read the updated fixture. Install both repositories together. Editing the world seed or founding object prevents loading saves made under another charter. The trial uses a fixed East Ford scene. Its founding parameters and food reserve are separate from the synthetic X05 workload.
