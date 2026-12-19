@@ -41,4 +41,7 @@ I'm leaning towards number 4 because I won't ever maintain the code myself and t
 I do want this to look great, not simple polygon images and if possible generate all graphics and models for the game dynamically / procedurally.
 
 
+----
+
+Everything seems to be working well. Can you go ahead and implement the next milestone and give me a zip of just the changed files for both repos, including the Windows executables?   I
 

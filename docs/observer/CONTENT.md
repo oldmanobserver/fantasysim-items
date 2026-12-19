@@ -73,3 +73,7 @@ history_mib sets the protected facts budget from 16 to 1024 MiB, default 256. fa
 The optional founding object in fixtures/observer/v1/terrain.json contains version 1, food in person-days (24 to 24000), crowns (0 to 99999), hold (0 to crowns), shelters (8 to 20 household places) and exactly eight distinct family names (1 to 12 ASCII letters). Default values are 720, 1000, 600 and 12 respectively. Each family has three named founders. The first five families are human and the last three are dwarven. Resident IDs use the world seed and the stable roster position.
 
 The A01 reader defaults the object for earlier fixtures. Older strict readers cannot read the updated fixture. Install both repositories together. Editing the world seed or founding object prevents loading saves made under another charter. The trial uses a fixed East Ford scene. Its founding parameters and food reserve are separate from the synthetic X05 workload.
+
+## City Construction | A04 to A08
+
+The v1 terrain fixture adds founding.works, four whole crown costs in cottage, farm, market and road upgrade order. Defaults are [32, 64, 56, 16]. Each entry must be 12 through 500. Approval one spends half rounded down, approval two spends the rest. A cottage needs a household able to pay rent equal to one sixth of the price rounded up. Verification uses the supplied prices and charter. Earlier fixtures and First Playable saves default the missing array. Changing prices changes save compatibility. Install the new reader and fixture together because older readers reject the extra field.
