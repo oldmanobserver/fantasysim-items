@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P60 Optional conflict and reconstruction
+
+P > Diplomacy > Frontier controls a seven-day campaign against Copperdeep. War starts off and requires both enabling war and ordering a march. Staffed castles, citadel supplies and a Haven alliance support commanders. A ceasefire preserves the current frontier. A victory can secure a crossing if Claim land was selected. Defeat risks losing one. Peaceful purchase needs 65 goodwill, open trade and 420 crowns. Control affects tolls on the regional road. Sieges and four or more points of damage block customs and textile trade. Repairs cost 20 crowns per point per live day. This is strategic control of the ford and pass. Homes and property on the 96x96 map stay intact. P61 Seasons follows.
+
 ## P59 Alliances and rival claims
 
 P > Diplomacy > Alliances offers an 84-day exclusive charter for 90 crowns with Haven or Copperdeep at 55 goodwill and an open route. Returns depend on towns, reserves and access. An excluded rival loses goodwill and suspends regional exchange. Mediate for 45 crowns to reopen access. The funded test checked exclusion, settlement, mediation, expiration and identical replay. Distant powers retain their existing treaties.
@@ -22,7 +26,7 @@ P > Peoples reports human guild fairs, dwarven forge craft and elven grove tendi
 
 ## P54 Economic cycles and bridge funding
 
-F > Economy > Economic cycles shows the live demand score, household hardship, idle firms, trade access and debt pressure. Prosperity at +35 raises cottage pay by one crown per home. Recession at -8 cuts it by one. At -12 with at least 4,000 debt, arrears or receivership, private credit freezes and cottage pay falls by two. A 200-crown bridge payment goes to up to ten firms with the least cash. It supports demand and unfreezes private credit for ten live days. Wait 30 live days between payments. Restore exports and reduce debt for lasting recovery. The historical projection uses the current rate and does not advance the live cycle. P55 Cultures is next.
+F > Economy > Economic cycles shows the live demand score, household hardship, idle firms, trade access and debt pressure. Prosperity at +35 raises cottage pay by one crown per home. Recession at -8 cuts it by one. At -12 with at least 4,000 debt, arrears or receivership, private credit freezes and cottage pay falls by two. A 200-crown bridge payment goes to up to ten firms with the least cash. It supports demand and unfreezes private credit for ten live days. Wait 30 live days between payments. Restore exports and reduce debt for lasting recovery. The historical projection uses the current rate and does not advance the live cycle.
 
 ## P53 Department budgets and repairs
 
