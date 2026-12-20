@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P12 Market square and lantern light
+
+Keep the market on its existing commercial parcel. Preserve the selling stall and keep all ornaments off the carriageway. Lamp glass, jet highlights and colored spill distinguish daytime markets from Lantern Street.
+
 ## P11 Street life and river valley
 
 Use pages 3, 4, 7 and 10 for arched crossings, planted banks, leaf masses, tiled eaves and the street crowd. Keep idle figures tied to real households. At eye level check both daylight and evening at the same location.
