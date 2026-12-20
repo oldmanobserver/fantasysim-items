@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P6 Illustrated streets and native rendering
+
+Compare pages 3, 4, 7, 10, 12 and 13 with the matched daytime and evening street views. Keep material strokes anchored in the world, separate the legible toolbar from the scene, and preserve road continuity across carved banks.
+
 ## P5 Households and civic life
 
 Haven applications open on day two of a live week and settlement needs a connected host on day seven. Public training costs 20 crowns per class. Council prioritizes poor households and guilds favor payroll rescue. Disputes are optional. Relations below 30 percent can suspend exports and arrivals. Validate the effects on resident decisions during live play.
