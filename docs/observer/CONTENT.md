@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P18 Rolling terrain and branching woodland
+
+Keep streets and developed lots level. Grade surrounding hills toward the valley and preserve build access. Use irregular forks with layered clusters and paired leaves on the rim.
+
 ## P17 River vegetation and light
 
 Use folded leaves near the water, petals in the bridge planters and warm highlights over cool shadows. Compare-Art generates an offline gallery using the corresponding plates in the companion archive. Preserve the foliage budget.
