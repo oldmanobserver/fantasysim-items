@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P30 Retiling after inheritance
+
+Inheritances on a deterministic subset of surface cottages add two courses of contrasting tiles. Use the current heir’s acquisition day from the deed. Projection and restore must preserve the date, base mesh, doorway, and parcel. Weather cannot trigger a repair.
+
 ## P29 The garden cottage journey
 
 Retain seeded pink orchard blossom, petal beds and sheltered entrances in deep gardens. Capture the same occupied western red cottage from the bridge and at the door. Keep the door reachable after a reload.
