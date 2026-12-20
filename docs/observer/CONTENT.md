@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P42 Recover deliveries during lift outages
+
+Freight routes follow the current cart position after pickup. Closed lifts release uncollected reservations. A stocked cart can divert to a reachable staffed market or wait for reconnection. Passenger stairs let residents collect food on other levels independently. Both mine and canopy isolation tests recovered with stairs, a restored lift or paid emergency imports. No changes to authored assets or pricing.
+
 ## P41 Feed neighborhoods across freight lifts
 
 Lifts move farm carts between levels. Each separate walking district needs a staffed market. Dispatch now ranks next-meal shortages ahead of reserves and accounts for pantries, shoppers and inbound loads. Households share first servings before collecting reserves. In nine seed 46 layouts the first twelve meals went from 102 missed portions in total to zero. All 36 combinations of farm level, largest neighborhood and seed (46, 7, 23, 91) passed with no imports, borrowing, arrears or unlimited funds. Run cargo test --locked -p observer-sim --test supply -- --nocapture.
