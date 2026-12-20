@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P4 Goals and civilization progression
+
+Six petitions check sustained conditions over three days. Agriculture, metallurgy and medicine need 90 study each. The Great Forge consumes 40 workshop years with two workshops contributing at most. Seven honors enter dated histories. These are starting values for balance review.
+
 ## P3 Specialized buildings and services
 
 Town Hall, bank, granary, hospital, university, guild hall, temple, library, arcane academy, dwarven forge, elven grove, watch house and fire station use the same authoritative reservation and local staffing rules. Safety is a service rating. It does not simulate individual fire incidents.
