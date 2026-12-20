@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P66 Scale and balance
+
+Alder Vale uses district urgency and reserves first, then estimated freight distance. Preserve funded rapid growth and long live checks alongside Ledger projections. Run the scale66 example with 60 25 for six districts per seed, 60 live days, 25 projected years, save timings, process memory and deterministic continuation. Keep startup meal misses visible. Section 14 is implemented through P66. Independent observation, extended balance and release review remain open.
+
 ## P65 Living history and rewind
 
 H defaults to Living. Advance a day, month, year, decade or to a wedding. Each jump runs every street tick, including births, meals, succession, work and regional responses. Stop between ticks, compare cash and population or rewind the most recent jump before leaving H. Pin today for a durable save. Switch Mode to Ledger for fast long projections with street activity held. Living can take much longer in large cities. A funded year matched ordinary play exactly, including save restoration and rewind.
