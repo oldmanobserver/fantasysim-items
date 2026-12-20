@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P64 Living goals and achievements
+
+O > Living goals unlocks six parallel challenges as the town grows, diversifies, enters winter or faces crises, regional competition and tax unrest. Streaks reset after setbacks. Each achievement keeps its date and adds ten fame. Enabling unlimited funds disqualifies the treasury challenge only. Tested funded emergency recovery, replay and a full import-free winter through the first morning of spring.
+
 ## P63 Council factions and rebellion
 
 P > Peoples > Politics shows the household and guild ballot, current chair and tax resistance. Sustained heavy levies can unseat the chair and halt household tax receipts. Concessions divide 60 crowns among up to six poor households for fourteen days of calm. Lower taxes to address the cause. Tested elections, strike, aid, reform and replay with a normal treasury.
