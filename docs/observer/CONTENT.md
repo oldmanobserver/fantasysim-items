@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P31 Food supply and market relief
+
+Alder Vale keeps local supply by default. L > Food enables standing orders of up to 24 or 96 portions citywide per meal interval of 96 street ticks. Subtract home supplies, returning baskets and staffed market stock from local demand. Distribute imports in rounds among connected districts for two crowns per portion, waived with unlimited funds. Market collection remains autonomous. These limits are tuning values. Projection holds street time. Use fresh worlds.
+
 ## P30 Retiling after inheritance
 
 Inheritances on a deterministic subset of surface cottages add two courses of contrasting tiles. Use the current heir’s acquisition day from the deed. Projection and restore must preserve the date, base mesh, doorway, and parcel. Weather cannot trigger a repair.

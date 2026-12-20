@@ -215,6 +215,8 @@ For each gate retain the smallest reproducing world, relevant settings, action s
 
 ## 13. Desktop delivery sequence
 
+**Owner direction, 20 December 2026.** The current graphics are sufficient to continue gameplay development. Keep the original PDF as a visual reference. Prioritize simulation and player decisions in Alder Vale.
+
 **Priority across milestones.** Apply AV15–16 to new work. Demonstrate autonomous progress, a disruption, an observable consequence and recovery in the shared city. Prefer richer resident, institutional and economic behavior over additional placement controls. Preserve strategic choices and optional authoring. In Generations, observe households forming ties, inheriting and adapting to change without directing each family event.
 
 Each row is a substantial integrated review. Work through packages inside the row without asking the player to approve individual IDs. Treat B–F as dependency groups with separate acceptance gates, not estimates of how much fits into one chat. Continue unfinished work in a fresh session using the game tracker. Run the relevant gate above before claiming completion. Keep human observation and sign-off separate from automated evidence.
