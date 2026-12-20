@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P26 Customs at street level
+
+Draw only the actual customs wagon and porter. Wagon sacks depend on the current trade custody record. Handheld goods remain attached to the hand at rest.
+
 ## P25 Blossoms and working wharves
 
 Blossoms vary deterministically. Dock goods are set dressing. Froth uses ferry motion within the same channel. Keep decorations inside the available rows.
