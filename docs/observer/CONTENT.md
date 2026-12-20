@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P13 Illustrated tools and road planning
+
+Use the sun emblem, ten illustrated tools and stone and dirt samples. The quote follows the planned endpoint. Trees remain visible until the build is confirmed.
+
 ## P12 Market square and lantern light
 
 Keep the market on its existing commercial parcel. Preserve the selling stall and keep all ornaments off the carriageway. Lamp glass, jet highlights and colored spill distinguish daytime markets from Lantern Street.
