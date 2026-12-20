@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P10 Resident histories and regional diplomacy
+
+Record up to nine recent events per resident at live midnight. Each person can establish one reciprocal friendship through local encounters. Surplus meals can pass between connected friends while relief is enabled. Amber Coast, Green Court and Iron League accept trade, research, culture or mutual aid clauses. Offers expire after seven days. Treaties last 84 days with weekly settlement. Track disputes by signed revision.
+
 ## P9 Studies wonders and city records
 
 Irrigation, trade law, clockwork, sanitation, printing and astronomy extend the original three fields. Grants cost 120 crowns and commissions cost 800. Each new wonder requires a staffed host type and two studies. The five voluntary pledges and three new wonders award 15 and 50 fame respectively.
