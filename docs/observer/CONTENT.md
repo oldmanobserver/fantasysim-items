@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P14 Blue spires and the farming village
+
+Retain distinct towers for each castle type, stone courses and gold finials. Mill sails follow the simulation clock. Riverbanks mix reeds, blossoms, foliage and weathered rocks. No new placement steps.
+
 ## P13 Illustrated tools and road planning
 
 Use the sun emblem, ten illustrated tools and stone and dirt samples. The quote follows the planned endpoint. Trees remain visible until the build is confirmed.
