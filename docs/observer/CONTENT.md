@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P2 Treasury and city management
+
+Financial accounts are denominated in crowns. Road and public construction charges settle on placement. Private development pays from incoming capital. Finance trials reconcile city, households, firms and outside flows and replay policy choices. Use the matching LANDA package.
+
 ## P1 Graphics and interface
 
 Compare the game review images to Art Direction pages 3, 4, 7, 10 and 12. Preserve legible paths and property boundaries at street and planning distances. The river treatment is decorative and does not simulate flooding.
