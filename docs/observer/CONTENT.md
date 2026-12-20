@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P49 Textile production across districts
+
+F > Economy shows flax from staffed farms, cloth woven by industry and coats finished at markets. Each stage handles one family batch per live midnight across connected freight routes. Stores hold twelve batches. Oldest unfilled orders take priority. A household gains five joy for fourteen live days. Select a firm to diagnose missing inputs. Transfers use district connectivity, without separate visible wagons. A funded village test interrupted the farm road, observed stalled weaving and recovered after reconnection with matching save replay.
+
 ## P48 Public safety and household reports
 
 P > Households > Justice reports property thefts, patrol access and claims. A staffed watch gathers evidence. Town hall access shortens hearings. Six crowns leave and return only on successful restitution. Cases close after 14 days or a new claimant. The repeat theft cooldown is 120–210 days after case closure. First child opportunities are annual following the initial month, then births are spaced at least two years apart. See the P43–P66 roadmap in section 14. P49 is next.
