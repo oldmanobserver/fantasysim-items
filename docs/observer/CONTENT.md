@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P11 Street life and river valley
+
+Use pages 3, 4, 7 and 10 for arched crossings, planted banks, leaf masses, tiled eaves and the street crowd. Keep idle figures tied to real households. At eye level check both daylight and evening at the same location.
+
 ## P10 Resident histories and regional diplomacy
 
 Record up to nine recent events per resident at live midnight. Each person can establish one reciprocal friendship through local encounters. Surplus meals can pass between connected friends while relief is enabled. Amber Coast, Green Court and Iron League accept trade, research, culture or mutual aid clauses. Offers expire after seven days. Treaties last 84 days with weekly settlement. Track disputes by signed revision.
