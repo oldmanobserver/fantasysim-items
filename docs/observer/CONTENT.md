@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P28 Lantern light and living faces
+
+Lamps and windows use different radii. Repeated geometry at one source must never amplify the glow. Eye motion uses pose time and the existing resident seed.
+
 ## P27 Citadel cliffs and country lanes
 
 Keep the gate on the road plane and raise the inner court only on the built surface citadel. F10 retains its cutaway. Dirt road tracks encode the four cardinal connections in the paving material.
