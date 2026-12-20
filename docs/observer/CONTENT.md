@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P41 Feed neighborhoods across freight lifts
+
+Lifts move farm carts between levels. Each separate walking district needs a staffed market. Dispatch now ranks next-meal shortages ahead of reserves and accounts for pantries, shoppers and inbound loads. Households share first servings before collecting reserves. In nine seed 46 layouts the first twelve meals went from 102 missed portions in total to zero. All 36 combinations of farm level, largest neighborhood and seed (46, 7, 23, 91) passed with no imports, borrowing, arrears or unlimited funds. Run cargo test --locked -p observer-sim --test supply -- --nocapture.
+
 ## P40 Faster daily settlement in Generations
 
 Generations reuses street and supplier data only within a single projection. Keep daily accounts, changing food stock and quotes, and historical outcomes equivalent to advancing one day at a time. No content schema change. See the game projection and growth examples for regular-funds regression runs.
