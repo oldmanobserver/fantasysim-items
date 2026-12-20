@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P7 Banking and financial recovery
+
+Credit advances 100 crowns. The private syndicate charges 12 and the staffed local bank charges 5. Service payments are 7 per day with default after 30 days. Court supervision freezes borrowing for 90 days. Haven aid is limited to 1000 per year.
+
 ## P6 Illustrated streets and native rendering
 
 Compare pages 3, 4, 7, 10, 12 and 13 with the matched daytime and evening street views. Keep material strokes anchored in the world, separate the legible toolbar from the scene, and preserve road continuity across carved banks.
