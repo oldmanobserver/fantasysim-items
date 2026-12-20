@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P9 Studies wonders and city records
+
+Irrigation, trade law, clockwork, sanitation, printing and astronomy extend the original three fields. Grants cost 120 crowns and commissions cost 800. Each new wonder requires a staffed host type and two studies. The five voluntary pledges and three new wonders award 15 and 50 fame respectively.
+
 ## P8 Civic landmarks and service coverage
 
 Each of thirteen facilities has its own roofline or trade detail. The Elven grove depends on connected elves and the dwarven forge on dwarves. Count places per service, with no double counting across providers of the same service. Recompute reach and upkeep immediately when funding changes.
