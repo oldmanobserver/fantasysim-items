@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P43 Aging and population in Free Build
+
+Roadmap section 14 adds P43–66. Open P > Households > Population. Live midnights age residents. Children consume food and join the workforce at 18. Initial adults have staggered ages. The starting lifespan is 80 years with active duty delaying removal. A new adult takes over a home without an adult. Historical jumps still freeze the street. Funded tests covered a natural birth on the 32nd midnight, replay, food conservation and an accelerated old-age death.
+
 ## P42 Recover deliveries during lift outages
 
 Freight routes follow the current cart position after pickup. Closed lifts release uncollected reservations. A stocked cart can divert to a reachable staffed market or wait for reconnection. Passenger stairs let residents collect food on other levels independently. Both mine and canopy isolation tests recovered with stairs, a restored lift or paid emergency imports. No changes to authored assets or pricing.

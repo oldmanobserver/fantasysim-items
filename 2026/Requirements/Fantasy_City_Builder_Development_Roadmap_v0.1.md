@@ -232,3 +232,37 @@ Each row is a substantial integrated review. Work through packages inside the ro
 | G12 • Conditional investigation | Independent after G10, only if browser work is requested | Record measured scope before promising browser play. Windows desktop remains primary. |
 
 The original P, X, G and A01–A08 tables describe objectives. The game TASKS log records actual trial coverage. A09–A16 added immediate editing, cached rendering, zoning, frontage, demand, automatic work, movement and responsiveness checks. Alder Vale and Properties supersede the small fixed roster and single-tile assumptions. Experiments and screenshots do not close the production gates. Preserve the original B–F package descriptions and use the revised entry and save rules throughout.
+
+
+## 14. Living civilization | P43–P66
+
+Continue in Alder Vale Free Build. Keep the normal 20,000 crown treasury, automatic private development and shared levels. Test decisions, consequences, recovery and current-build save replay. Record evidence in the game tracker. These are planned outcomes. Earlier prototypes and automated checks leave player acceptance open.
+
+| Milestone | Playable outcome |
+|---|---|
+| P43 Population | Births, aging and deaths change the live population, mouths to feed and available workers. |
+| P44 Families | Follow marriages, parents, heirs and household inheritance through a generational change. |
+| P45 Housing | See neighborhood desirability, overcrowding and homelessness create demand and watch families find housing. |
+| P46 Careers | Observe education and employment develop skilled labor and improve productivity. |
+| P47 Wealth | Track poverty, class distribution and mobility through changing family accounts. |
+| P48 Justice | Trace crime, policing, case outcomes and public safety back to local conditions. |
+| P49 Production | Follow raw materials through multiple industries and diagnose a missing input. |
+| P50 Regional markets | Trade imports and exports at changing commodity prices. |
+| P51 Enterprises | Follow firms from formation to expansion, competition and possible bankruptcy. |
+| P52 Institutions | Expand specialist services in response to new needs. |
+| P53 Public budgets | Allocate departmental funding and observe maintenance backlogs and recovery. |
+| P54 Economic cycles | Respond to recessions, prosperity and credit crises. |
+| P55 Cultures | Distinguish the needs, preferences and traditions of different peoples and mixed communities. |
+| P56 Magic | Sustain magical professions and institutions through the mana economy. |
+| P57 Culture | Follow religion, festivals and changing traditions across generations. |
+| P58 Neighbors | Observe neighboring civilizations grow and respond autonomously. |
+| P59 Diplomacy | Pursue alliances and treaties and resolve competing interests. |
+| P60 Optional conflict | Compare peace with war, sieges, territorial changes and reconstruction. |
+| P61 Seasons | Adapt to weather and seasonal agriculture. |
+| P62 Crises | Contain disease and respond to disasters and emergencies. |
+| P63 Politics | Follow factions, elections, changes of leadership and rebellion. |
+| P64 Objectives | Pursue dynamic goals and achievements shaped by the civilization. |
+| P65 Continuity | Carry live generational change and its consequences through historical time. |
+| P66 Scale and balance | Profile long large-city sessions, saves and memory, then balance diverse funded campaigns. |
+
+P43–48 cover living residents. P49–54 deepen economic management. P55–60 expand the fantasy world. P61–66 address long-term play. Keep the release and independent observation gates in section 13.
