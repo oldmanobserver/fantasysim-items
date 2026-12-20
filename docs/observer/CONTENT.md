@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P48 Public safety and household reports
+
+P > Households > Justice reports property thefts, patrol access and claims. A staffed watch gathers evidence. Town hall access shortens hearings. Six crowns leave and return only on successful restitution. Cases close after 14 days or a new claimant. The repeat theft cooldown is 120–210 days after case closure. First child opportunities are annual following the initial month, then births are spaced at least two years apart. See the P43–P66 roadmap in section 14. P49 is next.
+
 ## P47 Household wealth and social mobility
 
 P > Households > Wealth shows last live midnight cash per resident, class changes and the cash share of the richest fifth of homes. The bands start at 0, 8, 30 and 100 crowns. These describe cash reserves and exclude property and debt. With Mutual aid on, affluent homes can share up to eight crowns of daily surplus with a household after two poor days. A funded test redistributed existing household cash to simulate concentrated wealth, verified movement both ways, conserved the total and checked the disabled policy and save replay.
