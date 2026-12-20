@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P15 Copperdeep and the elven canopy
+
+Use copper roofs, crystal seams and warm windows underground. Elven homes have swept green ridges, hanging flowers and ivory walls. Preserve the existing mine and canopy controls.
+
 ## P14 Blue spires and the farming village
 
 Retain distinct towers for each castle type, stone courses and gold finials. Mill sails follow the simulation clock. Riverbanks mix reeds, blossoms, foliage and weathered rocks. No new placement steps.
