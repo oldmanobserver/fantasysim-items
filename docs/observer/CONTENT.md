@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P39 Get groceries home before the meal
+
+Shoppers account for baskets already headed to a stall, prefer enough stock for the family, include the return distance and can stop on their way home or retry at another stall. Arrivals at serving time count once. Stock still changes hands only on pickup and delivery. Seed 46 missed 24 portions in rapid expansion and 19 with staged housing before this change. The regular treasury village grew from seven to 58 homes with zero missed portions during days 8–30 in both openings on seeds 46, 7, 23 and 91. Repeat with cargo run --release -p observer-sim --example growth. Genuine shortfalls and disconnected roads still need supply or relief.
+
 ## P38 Paid wonders and a regular treasury campaign
 
 Ordinary funds govern campaign verification. A wonder needs 800 crowns plus a 1000-crown reserve to start. Pay 10 crowns per crew per working day and an extra 30 for a second shift. Allocate regular shifts before overtime. Pause work during arrears or by choice. Chartered city and later promotions require at most 25% of homes in financial hardship. The comparison holds the F1 street snapshot after day 31 while posting finances daily. Verify both shift schedules, household distress, treasury floor, pause and restart, save replay and resuming street time.
