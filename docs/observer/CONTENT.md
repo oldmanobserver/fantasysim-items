@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P23 Village faces and painted stone
+
+Cottage profiles, residents and planted beds use stable seeds. Keep the 96 cottage and 288 resident variants within geometry budgets and crops inside their own beds.
+
 ## P22 Grazing fields in Alder Vale
 
 Surface farms share a rear strip between crops and grazing when the parcel is at least three cells wide and three deep. Animal poses follow game time and remain inside the property. Preserve ground clearance, road access and the clock when visiting.
