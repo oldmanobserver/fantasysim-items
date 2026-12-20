@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P17 River vegetation and light
+
+Use folded leaves near the water, petals in the bridge planters and warm highlights over cool shadows. Compare-Art generates an offline gallery using the corresponding plates in the companion archive. Preserve the foliage budget.
+
 ## P16 Mounted streets and the ferry quay
 
 Keep the rider below the road sightline. Towers yield to placed lots. Dock details fit the unoccupied area around the ferry. The compact channel differs from the sweeping harbor illustration.
