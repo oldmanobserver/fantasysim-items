@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P40 Faster daily settlement in Generations
+
+Generations reuses street and supplier data only within a single projection. Keep daily accounts, changing food stock and quotes, and historical outcomes equivalent to advancing one day at a time. No content schema change. See the game projection and growth examples for regular-funds regression runs.
+
 ## P39 Get groceries home before the meal
 
 Shoppers account for baskets already headed to a stall, prefer enough stock for the family, include the return distance and can stop on their way home or retry at another stall. Arrivals at serving time count once. Stock still changes hands only on pickup and delivery. Seed 46 missed 24 portions in rapid expansion and 19 with staged housing before this change. The regular treasury village grew from seven to 58 homes with zero missed portions during days 8–30 in both openings on seeds 46, 7, 23 and 91. Repeat with cargo run --release -p observer-sim --example growth. Genuine shortfalls and disconnected roads still need supply or relief.
