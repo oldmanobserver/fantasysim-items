@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P32 Work shifts and evenings out
+
+In P > Journals follow a resident or change the city between six and eight hour shifts. Starts rotate between 06:00, 08:00 and 10:00. Farm attendance earns extra meals every four ticks while storage permits. Baseline production and services still run on assigned staffing. Shopping takes priority. Fed residents can visit a connected market from 16:00 on short shifts or 18:00 on regular shifts and head home at 21:00. Inspect shows their current activity. Projection holds street time.
+
 ## P31 Food supply and market relief
 
 Alder Vale keeps local supply by default. L > Food enables standing orders of up to 24 or 96 portions citywide per meal interval of 96 street ticks. Subtract home supplies, returning baskets and staffed market stock from local demand. Distribute imports in rounds among connected districts for two crowns per portion, waived with unlimited funds. Market collection remains autonomous. These limits are tuning values. Projection holds street time. Use fresh worlds.
