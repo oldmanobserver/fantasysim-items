@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P24 High gardens and foundry walks
+
+Foundry walks follow the actual excavated north cut and disappear when mined. Canopy lookout rings and upper forges are scenic. They add no jobs, roads or traversable levels.
+
 ## P23 Village faces and painted stone
 
 Cottage profiles, residents and planted beds use stable seeds. Keep the 96 cottage and 288 resident variants within geometry budgets and crops inside their own beds.
