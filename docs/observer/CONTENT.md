@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P27 Citadel cliffs and country lanes
+
+Keep the gate on the road plane and raise the inner court only on the built surface citadel. F10 retains its cutaway. Dirt road tracks encode the four cardinal connections in the paving material.
+
 ## P26 Customs at street level
 
 Draw only the actual customs wagon and porter. Wagon sacks depend on the current trade custody record. Handheld goods remain attached to the hand at rest.
