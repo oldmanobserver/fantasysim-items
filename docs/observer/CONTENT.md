@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P19 Gabled streets and orchard courts
+
+Vary the roof and side wings independently. Keep eaves within the parcel, give windows depth and retain the stall alongside the fountain.
+
 ## P18 Rolling terrain and branching woodland
 
 Keep streets and developed lots level. Grade surrounding hills toward the valley and preserve build access. Use irregular forks with layered clusters and paired leaves on the rim.
