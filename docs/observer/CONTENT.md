@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P1 Graphics and interface
+
+Compare the game review images to Art Direction pages 3, 4, 7, 10 and 12. Preserve legible paths and property boundaries at street and planning distances. The river treatment is decorative and does not simulate flooding.
+
 ## Creator desktop contract
 
 FO-PLAY9 bundles a single FO-LAND9 city and a bounded manifest. Required dependencies are Valley terrain v1, its seed and service definitions and the LAND9 rules. Missing decorative variants use the bundled Meadow kit. The default attribution is Local Alder Vale creator with independent local play permission. Share only authorized local maps. No package may supply executable rule scripts. The desktop editor exposes the Village and Ferry templates, up to 128 copied road cells, a supply threshold, a continuous timer and a single title. The illustrative HTML export samples days and includes dated regional and title events. See the game Creator.md and target/reviews/20261219-141302-993 for the guest example and verification.
