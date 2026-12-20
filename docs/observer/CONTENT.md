@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P16 Mounted streets and the ferry quay
+
+Keep the rider below the road sightline. Towers yield to placed lots. Dock details fit the unoccupied area around the ferry. The compact channel differs from the sweeping harbor illustration.
+
 ## P15 Copperdeep and the elven canopy
 
 Use copper roofs, crystal seams and warm windows underground. Elven homes have swept green ridges, hanging flowers and ivory walls. Preserve the existing mine and canopy controls.
