@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P3 Specialized buildings and services
+
+Town Hall, bank, granary, hospital, university, guild hall, temple, library, arcane academy, dwarven forge, elven grove, watch house and fire station use the same authoritative reservation and local staffing rules. Safety is a service rating. It does not simulate individual fire incidents.
+
 ## P2 Treasury and city management
 
 Financial accounts are denominated in crowns. Road and public construction charges settle on placement. Private development pays from incoming capital. Finance trials reconcile city, households, firms and outside flows and replay policy choices. Use the matching LANDA package.
