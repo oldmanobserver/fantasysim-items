@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P8 Civic landmarks and service coverage
+
+Each of thirteen facilities has its own roofline or trade detail. The Elven grove depends on connected elves and the dwarven forge on dwarves. Count places per service, with no double counting across providers of the same service. Recompute reach and upkeep immediately when funding changes.
+
 ## P7 Banking and financial recovery
 
 Credit advances 100 crowns. The private syndicate charges 12 and the staffed local bank charges 5. Service payments are 7 per day with default after 30 days. Court supervision freezes borrowing for 90 days. Haven aid is limited to 1000 per year.
