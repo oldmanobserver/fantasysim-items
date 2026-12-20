@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P29 The garden cottage journey
+
+Retain seeded pink orchard blossom, petal beds and sheltered entrances in deep gardens. Capture the same occupied western red cottage from the bridge and at the door. Keep the door reachable after a reload.
+
 ## P28 Lantern light and living faces
 
 Lamps and windows use different radii. Repeated geometry at one source must never amplify the glow. Eye motion uses pose time and the existing resident seed.
