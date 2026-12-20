@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P38 Paid wonders and a regular treasury campaign
+
+Ordinary funds govern campaign verification. A wonder needs 800 crowns plus a 1000-crown reserve to start. Pay 10 crowns per crew per working day and an extra 30 for a second shift. Allocate regular shifts before overtime. Pause work during arrears or by choice. Chartered city and later promotions require at most 25% of homes in financial hardship. The comparison holds the F1 street snapshot after day 31 while posting finances daily. Verify both shift schedules, household distress, treasury floor, pause and restart, save replay and resuming street time.
+
 ## P37 Daily accounts and a working village
 
 F1 > Start village now connects seven homes, a farm, a market and a workshop on the same street. Residents prefer nearby stocked markets. The seed 46 starter reached Borough on day 8 and missed no portions over the first fortnight. The previous layout had no suppliers and all seven homes were in hardship by day 120. Projections now post every day and carry fractional taxes forward. F shows the thirty-day operating trend, including the effect of tax above 15% on cottage income. Repaying a private account blocks another draw until tomorrow. The regular-funds trials replace the unlimited overrides. Run cargo run --locked --release -p observer-sim --example balance for the tax comparison with live streets through day 15. The larger layout at 75% funding stayed solvent at 15% and 20% tax, but 25% put 43 homes in hardship by day 365. These are layout-specific results.
