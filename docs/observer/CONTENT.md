@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P5 Households and civic life
+
+Haven applications open on day two of a live week and settlement needs a connected host on day seven. Public training costs 20 crowns per class. Council prioritizes poor households and guilds favor payroll rescue. Disputes are optional. Relations below 30 percent can suspend exports and arrivals. Validate the effects on resident decisions during live play.
+
 ## P4 Goals and civilization progression
 
 Six petitions check sustained conditions over three days. Agriculture, metallurgy and medicine need 90 study each. The Great Forge consumes 40 workshop years with two workshops contributing at most. Seven honors enter dated histories. These are starting values for balance review.
