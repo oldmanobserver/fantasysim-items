@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P36 Civilization and lasting traditions
+
+Four successive promotions take 7, 30, 180 and 730 qualifying days. Daily reviews check residents, food businesses, public services, solvency, studies, a pledge and a wonder in stages. Stewardship adds six places to farms and clinics, Guilds adds six to shops and workshops, Learning adds twelve to schools. These rewards stack at promotion. Each adds 20 prestige and a dated civic honor. The latest household review contributes one quarter of base happiness. Use fresh worlds.
+
 ## P35 Council hearings and civic decisions
 
 P > Hearings or an alert opens cases about bread, medical access, industry, schooling and welcoming neighbors. From day two the council gives three days to choose, then resolves the issue without spending public funds. The next case can open 14 days after a ruling. Decisions affect happiness and prosperity for ten days. Some fund study or transfer money to poorer homes. Family grants cannot create food. Historical projections use the latest street conditions.
