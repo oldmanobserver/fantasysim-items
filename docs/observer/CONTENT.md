@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P54 Economic cycles and bridge funding
+
+F > Economy > Economic cycles shows the live demand score, household hardship, idle firms, trade access and debt pressure. Prosperity at +35 raises cottage pay by one crown per home. Recession at -8 cuts it by one. At -12 with at least 4,000 debt, arrears or receivership, private credit freezes and cottage pay falls by two. A 200-crown bridge payment goes to up to ten firms with the least cash. It supports demand and unfreezes private credit for ten live days. Wait 30 live days between payments. Restore exports and reduce debt for lasting recovery. The historical projection uses the current rate and does not advance the live cycle. P55 Cultures is next.
+
 ## P53 Department budgets and repairs
 
 F > Economy > Departments cycles roads, care, schools and safety through 100%, 50% and 150% of the city rate. Cuts reduce costs and coverage. Road maintenance arrears slow farm carts to 75% or 50%. Restore full city funding and set roads to 150% to clear arrears. The paid trial saved 12 crowns in six days, delayed a shipment, then matched baseline costs and delivery time after repairs.
@@ -22,7 +26,7 @@ F > Economy shows flax from staffed farms, cloth woven by industry and coats fin
 
 ## P48 Public safety and household reports
 
-P > Households > Justice reports property thefts, patrol access and claims. A staffed watch gathers evidence. Town hall access shortens hearings. Six crowns leave and return only on successful restitution. Cases close after 14 days or a new claimant. The repeat theft cooldown is 120–210 days after case closure. First child opportunities are annual following the initial month, then births are spaced at least two years apart. See the P43–P66 roadmap in section 14. P49 is next.
+P > Households > Justice reports property thefts, patrol access and claims. A staffed watch gathers evidence. Town hall access shortens hearings. Six crowns leave and return only on successful restitution. Cases close after 14 days or a new claimant. The repeat theft cooldown is 120–210 days after case closure. First child opportunities are annual following the initial month, then births are spaced at least two years apart. See the P43–P66 roadmap in section 14.
 
 ## P47 Household wealth and social mobility
 
