@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P25 Blossoms and working wharves
+
+Blossoms vary deterministically. Dock goods are set dressing. Froth uses ferry motion within the same channel. Keep decorations inside the available rows.
+
 ## P24 High gardens and foundry walks
 
 Foundry walks follow the actual excavated north cut and disappear when mined. Canopy lookout rings and upper forges are scenic. They add no jobs, roads or traversable levels.
