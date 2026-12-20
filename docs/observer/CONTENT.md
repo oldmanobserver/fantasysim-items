@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P22 Grazing fields in Alder Vale
+
+Surface farms share a rear strip between crops and grazing when the parcel is at least three cells wide and three deep. Animal poses follow game time and remain inside the property. Preserve ground clearance, road access and the clock when visiting.
+
 ## P21 Soft light and orchard detail
 
 Use rounded forms on foliage and residents while retaining hard edges on masonry and timber. Match older captures by name in the comparison gallery when available.
