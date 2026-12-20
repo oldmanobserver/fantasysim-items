@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P20 Residents at street level
+
+Give residents varied facial features, clothes, hair, bags and boots. Use a planted stance when idle and articulated steps in motion. Preserve the cost limits for the three distances.
+
 ## P19 Gabled streets and orchard courts
 
 Vary the roof and side wings independently. Keep eaves within the parcel, give windows depth and retain the stall alongside the fountain.
