@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## P21 Soft light and orchard detail
+
+Use rounded forms on foliage and residents while retaining hard edges on masonry and timber. Match older captures by name in the comparison gallery when available.
+
 ## P20 Residents at street level
 
 Give residents varied facial features, clothes, hair, bags and boots. Use a planted stance when idle and articulated steps in motion. Preserve the cost limits for the three distances.
