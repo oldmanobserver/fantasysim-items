@@ -266,3 +266,20 @@ Continue in Alder Vale Free Build. Keep the normal 20,000 crown treasury, automa
 | P66 Scale and balance | Profile long large-city sessions, saves and memory, then balance diverse funded campaigns. |
 
 P43–48 cover living residents. P49–54 deepen economic management. P55–60 expand the fantasy world. P61–66 address long-term play. Keep the release and independent observation gates in section 13.
+
+## 15. Road to 1.0 | Alder Vale Free Build
+
+These are review milestones. Keep the existing city, normal 20,000-crown opening, automatic development and AV11 fresh starts. Run funded regression checks and record evidence for every local main commit. Use section 13 for the release decision. Keep open gates visible even when an implementation lands.
+
+| Review | Work and exit evidence |
+| --- | --- |
+| R4 Design audit | Map the original GDD, AV01–16 and V01–15 to playable paths and unproven details. Establish a funded baseline. |
+| R5 Management | Make a recurring city dilemma actionable, show its costs and alternatives and verify autonomous response and recovery. |
+| R6 Economic balance | Give mature towns a meaningful budget constraint. Compare normal and challenging conditions over multiple years, including reload. |
+| R7 Food and infrastructure | Exercise rapid expansion, freight interruption and recovery. Trace missed portions, custody and staffing without free relief. |
+| R8 Population and performance | Measure active population, simulation time, memory, save and continuation at scale. Target 10,000 active residents and record any limits. |
+| R9 Civilizations and late game | Introduce distinct cultural choices with long-term consequences and verify divergent outcomes. |
+| R10 Onboarding and accessibility | Guide the first household through live evidence and recovery. Test keyboard and grayscale and observe an unaided newcomer. |
+| R11 Presentation and sound | Improve visible feedback, provide optional audio and preserve silent play. Check captures and audition on hardware. |
+| R12 Extended beta | Run repeatable funded campaigns across seeds and disruptions, stress saves and fix regressions. Record independent human impressions separately. |
+| R13 Release candidate | Package and retest the extracted Windows build. Decide go or hold against A–F, accessibility, scale, independent player and clean-machine evidence. Do not declare 1.0 with open release gates. |
