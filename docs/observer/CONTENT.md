@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R28 Teach Free Build drags with visible controls
+
+First settlement keeps the normal toolbar, prices and icons visible. Only the outlined gameplay action and Skip are enabled. Roads and zones use the Free Build mouse handler, brush preview and actual endpoints. Hold the left button, drag and release inside the outline. Partial drags leave unfinished tiles marked. Overlap painted cells to finish a gap. A click or Enter cannot paint a road or zone. The clinic and inspection use a single target square.
+
 ## R27 Funded tutorial and family neighborhood playtest
 
 The original strip attracted no dwarves and the clinic was partly blocked at 1024 by 768. The revised 26-step route includes an extra frontage tile, responsive framing and guided Mine, Canopy and Surface visits. Family projects can use planted trees, respect reserved street sites and report interrupted access under Land. Stars remain for repairs until a site is cleared.
