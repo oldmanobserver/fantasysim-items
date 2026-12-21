@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R18 Independent stacked household leases
+
+Inspect a settled home. F > Leases sets an optional municipal rent of one to three crowns daily after food and tax. Change floors at the same address to manage each lease. Inaccessible homes and households short of cash owe no back rent. Freight lifts cannot replace foot access.
+
 ## R17 Expedition heir and revival deadline
 
 C > Expedition > Name heir home identifies a resident before sponsorship. Pay 60 crowns initially and 20 on repeat. Return the relic for eight research. Revival requires a recovered body and eight essence before the third day expires. Probate transfers the purse once to the chosen household or guild fallback. See The-Breach.md.
