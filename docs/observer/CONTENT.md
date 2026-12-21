@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R34 Line developed riverbanks with stone retaining walls
+
+Homes and shops now get curved bridge masonry, a paved edge and coping where their private landings clear foliage. Other banks retain the natural treatment. No save format or simulation changes.
+
 ## R33 Open Alder Vale on Home with local save slots and settings
 
 Home shows a preview village, Continue for the newest verified save, two new game choices and six local slots. Slot one keeps the original save. Confirm replacement and quit. Settings persist display, audio, gameplay and eight shortcut assignments. Steam Cloud remains deferred.
