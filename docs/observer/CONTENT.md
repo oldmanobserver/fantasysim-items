@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R19 Inherited ancestry in living families
+
+Look in Population and Families for inherited human, dwarf and elf roots. Children retain both parents’ backgrounds after relocation. Mixed heritage supports story sharing at libraries. Neighborhood headcounts continue to track settlement origins. Projected history remains separate.
+
 ## R18 Independent stacked household leases
 
 Inspect a settled home. F > Leases sets an optional municipal rent of one to three crowns daily after food and tax. Change floors at the same address to manage each lease. Inaccessible homes and households short of cash owe no back rent. Freight lifts cannot replace foot access.
