@@ -314,3 +314,5 @@ R28 keeps normal controls visible through First settlement. Highlight and enable
 R29 integrates homes with each level. Set Mine entrances into the rock with lit arches and stone paths. Wrap Canopy galleries around living trunks and connect them with plank walks. Show actual occupied lots, traversable links and family landings in both First settlement and Free Build.
 
 R30 shows real elven homes, walks and traffic above the surface town. Surface navigation reaches the galleries with Inspect and mouse wheel zoom. Keep Canopy for elevated editing. Mark dwarf entrances with illuminated stone portals and working locations for lifts. Inspect opens the corresponding underground shaft.
+
+R31 pulses the current tutorial target while keeping every label visible. Support steady outlines, optional Windows speech, original music, location ambience, audible tool feedback and silent play. Ensure gown hems cover the moving knee and boot tops throughout the walk cycle.

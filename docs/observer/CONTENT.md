@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R31 Pulse lesson targets, narrate steps and score the town
+
+Tutorial controls and remaining tiles pulse while paused. Backtick toggles steady outlines. F11 cycles audio levels and F12 toggles Windows tutorial narration. An original instrumental loop accompanies forest, town and mine ambience. Selection and placement have distinct sounds. Covered knees stay inside gowns with tucked boots and a shorter lift.
+
 ## R30 Visit tree homes and mine entrances from the street
 
 Surface shows the real elven homes, walks and residents above the street. With Inspect active, scroll over a tree home or click it to rise to the gallery. Pan and orbit there or scroll out to descend. Canopy remains available for editing. Click a mine entrance to visit its underground landing. Each lift adds a copper wheel.
