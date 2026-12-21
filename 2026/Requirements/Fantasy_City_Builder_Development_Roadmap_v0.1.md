@@ -283,3 +283,22 @@ These are review milestones. Keep the existing city, normal 20,000-crown opening
 | R11 Presentation and sound | Improve visible feedback, provide optional audio and preserve silent play. Check captures and audition on hardware. |
 | R12 Extended beta | Run repeatable funded campaigns across seeds and disruptions, stress saves and fix regressions. Record independent human impressions separately. |
 | R13 Release candidate | Package and retest the extracted Windows build. Decide go or hold against A–F, accessibility, scale, independent player and clean-machine evidence. Do not declare 1.0 with open release gates. |
+
+## 16. Follow-up to the original design audit
+
+Alder Vale remains a single fresh Free Build city with a normal treasury. Keep the original audit visible. Track human acceptance separately from the automated trials.
+
+| Delivery | Evidence required |
+| --- | --- |
+| R14 Street works | Account for stone after sale and cancellation. Restore a stranded forge. |
+| R15 Regional circuit | Follow payment, wrap, interruption and reload. |
+| R16 Gate and lift safety | Exercise fault boundaries and both remedies. Reserve descent power. |
+| R17 Expedition | Compare timely revival and inheritance. |
+| R18 Leases | Compare stacked rent with and without foot access. |
+| R19 Families | Retain parental roots through relocation. |
+| R20 History | Replay dated events with camera controls and export. |
+| R21 Advisors | Appoint trained residents and protect career records during a move. |
+| R22 River | Balance reservoir, irrigation and cargo passage. |
+| R23 Workers | Compare route builds with serial and parallel walks. |
+| R24 Save recovery | Lock real slots and recover from failed writes. |
+| R25 Candidate | Repeat funded endurance, capture, extraction and active-city tests. Maintain the release hold until independent acceptance. |

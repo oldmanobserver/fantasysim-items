@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R25 Alder Vale Windows candidate 0.2.0-rc.2
+
+Extract the local ZIP and start Play.cmd. Start fresh with FO-LANDF in Meadow-v15. Review docs/observer/Road-to-1.md and items Roadmap section 16 for R14 through R25. The release remains on hold. Regional simulation covers a moving chart and one watershed. Three animated archive events are reconstructions. Counselors give advice only.
+
 ## R24 Protect saves during Windows file contention
 
 Saving stops if an existing primary cannot be read for backup. Close the application holding the slot and retry. A readable corrupt primary can still be replaced while retaining a good backup.
