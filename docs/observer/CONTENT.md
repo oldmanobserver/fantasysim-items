@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R27 Funded tutorial and family neighborhood playtest
+
+The original strip attracted no dwarves and the clinic was partly blocked at 1024 by 768. The revised 26-step route includes an extra frontage tile, responsive framing and guided Mine, Canopy and Surface visits. Family projects can use planted trees, respect reserved street sites and report interrupted access under Land. Stars remain for repairs until a site is cleared.
+
 ## R26 First settlement and landscape
 
 Start Play.cmd on 0.2.0-rc.3 with a fresh 124 by 124 valley. Follow 23 gold prompts or skip with Esc. Zoning leaves the river open between bridges. Clear waterfront homes and shops can gain scenic piers and boats. Hills keep their grade beneath roads, walkers and stepped lots. Dwarf and elf households develop the mine and canopy automatically. Select a starred level to visit or pause growth under Land. Manual tools remain available.
