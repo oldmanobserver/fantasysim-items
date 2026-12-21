@@ -324,3 +324,5 @@ R33 opens Alder Vale on Home. Offer Continue for the most recent verified town, 
 R34 follows the river curve with bridge-style stone retaining walls and coping along cleared residential and commercial landings. Preserve natural banks outside these sites and keep docks, boats and bridge openings clear.
 
 R35 staggers daytime visits between nearby homes along connected roads. Keep household shoppers and staff available, preserve evening market outings and return visitors home. Rotate the residents visible at their doorsteps.
+
+R36 allows planting across open ground, vacant zones and finished residential back gardens. Preserve zoning and reserve planted tiles until tree removal. Skip occupied and unsafe locations during drags.

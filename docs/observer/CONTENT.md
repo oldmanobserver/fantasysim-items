@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R36 Plant trees across vacant zones and residential gardens
+
+Plant trees by click or drag on open land, vacant zones and finished home gardens. Skip blocked tiles, preserve underlying paint and allow construction after removal. Use varied woodland models and fit garden trees to the raised plot surface.
+
 ## R35 Give idle residents daytime visits along nearby streets
 
 Stagger neighbor visits between connected homes during daylight and rotate doorstep gatherings. Reserve household shoppers and staff. Use existing trip and save state. The 42-home morning test had 24 of 148 residents walking at 10:30.
