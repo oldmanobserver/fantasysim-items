@@ -312,3 +312,5 @@ R27 tests the same opening with the normal treasury. Check that new players can 
 R28 keeps normal controls visible through First settlement. Highlight and enable only the requested gameplay action. Roads and zones must use the Free Build left-button drag, preview and release. A click or Enter cannot fill a road or zone. Keep unfinished tiles highlighted and retain Skip.
 
 R29 integrates homes with each level. Set Mine entrances into the rock with lit arches and stone paths. Wrap Canopy galleries around living trunks and connect them with plank walks. Show actual occupied lots, traversable links and family landings in both First settlement and Free Build.
+
+R30 shows real elven homes, walks and traffic above the surface town. Surface navigation reaches the galleries with Inspect and mouse wheel zoom. Keep Canopy for elevated editing. Mark dwarf entrances with illuminated stone portals and working locations for lifts. Inspect opens the corresponding underground shaft.

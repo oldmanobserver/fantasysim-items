@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R30 Visit tree homes and mine entrances from the street
+
+Surface shows the real elven homes, walks and residents above the street. With Inspect active, scroll over a tree home or click it to rise to the gallery. Pan and orbit there or scroll out to descend. Canopy remains available for editing. Click a mine entrance to visit its underground landing. Each lift adds a copper wheel.
+
 ## R29 Carved halls and living canopy galleries
 
 Mine homes have recessed arches, glowing windows and basalt chambers. Rock galleries follow the excavated edges. Canopy homes wrap lit galleries around living trees with plank walks to the landing. First settlement and Free Build share the landing view. Refresh the mine as projects grow and show survey marks during construction. Existing simulation rules and costs remain in effect.
