@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R13 Windows candidate 0.2.0-rc.1 and release hold
+
+Extract the complete Alder-Vale-0.2.0-rc.1.zip and launch Play.cmd. This candidate uses FO-LANDE and Meadow-v14 to isolate the new controls and saved state. Public 1.0 remains on hold. See Playtest.md for independent evaluation. Certification needs human onboarding, extended play, accessibility and audio feedback, a second recipient, clean installation and representative hardware. Review remaining design commitments in docs/observer/Road-to-1.md before a final release decision.
+
 ## R12 Extended beta and large city rendering
 
 Four ten-year villages completed 160 quarterly replay checks. Both rapid cities had no missed portions across 30 live days. The 11,699-resident rendering trial caught a 512 MiB allocation exceeding the 256 MiB device limit. Dynamic meshes now split at triangle boundaries. Large cities simplify distant buildings and skip offscreen figures while keeping all residents active. The 1080p offscreen benchmark matched headless state at pause, 1x and 12x. At 12x the 95th percentile update plus frame took 50.7 ms on this PC. This excludes display latency.
