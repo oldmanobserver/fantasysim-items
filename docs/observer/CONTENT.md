@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R1 Independent food supply review
+
+L > Food > Last shortage cycles through affected addresses from the most recent missed meal, even after a delivery or reload. Next short home checks current stock. The report now identifies incoming carts and disconnected farms after workers lose access. In an independent automated start on seed 73, cutting the road left seven homes short. Restoring one road tile restarted local delivery without imports and replayed identically from a save.
+
 ## P66 Scale and balance
 
 Alder Vale uses district urgency and reserves first, then estimated freight distance. Preserve funded rapid growth and long live checks alongside Ledger projections. Run the scale66 example with 60 25 for six districts per seed, 60 live days, 25 projected years, save timings, process memory and deterministic continuation. Keep startup meal misses visible. Section 14 is implemented through P66. Independent observation, extended balance and release review remain open.
