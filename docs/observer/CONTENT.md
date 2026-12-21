@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R26 First settlement and landscape
+
+Start Play.cmd on 0.2.0-rc.3 with a fresh 124 by 124 valley. Follow 23 gold prompts or skip with Esc. Zoning leaves the river open between bridges. Clear waterfront homes and shops can gain scenic piers and boats. Hills keep their grade beneath roads, walkers and stepped lots. Dwarf and elf households develop the mine and canopy automatically. Select a starred level to visit or pause growth under Land. Manual tools remain available.
+
 ## R25 Alder Vale Windows candidate 0.2.0-rc.2
 
 Extract the local ZIP and start Play.cmd. Start fresh with FO-LANDF in Meadow-v15. Review docs/observer/Road-to-1.md and items Roadmap section 16 for R14 through R25. The release remains on hold. Regional simulation covers a moving chart and one watershed. Three animated archive events are reconstructions. Counselors give advice only.

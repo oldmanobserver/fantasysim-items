@@ -302,3 +302,7 @@ Alder Vale remains a single fresh Free Build city with a normal treasury. Keep t
 | R23 Workers | Compare route builds with serial and parallel walks. |
 | R24 Save recovery | Lock real slots and recover from failed writes. |
 | R25 Candidate | Repeat funded endurance, capture, extraction and active-city tests. Maintain the release hold until independent acceptance. |
+
+## 17. First settlement and landscape
+
+R26 follows the owner playtest. Expand Alder Vale to 124 by 124 tiles per level. Retain hills beneath occupied land. Reserve the river for water, road bridges and riverside details. Lead the player through a skippable interactive opening on their actual empty map. Let dwarf and elf families start connected underground and canopy neighborhoods automatically. Keep optional player controls. These directions supersede the original fixed map size and manual-only workflow.
