@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R29 Carved halls and living canopy galleries
+
+Mine homes have recessed arches, glowing windows and basalt chambers. Rock galleries follow the excavated edges. Canopy homes wrap lit galleries around living trees with plank walks to the landing. First settlement and Free Build share the landing view. Refresh the mine as projects grow and show survey marks during construction. Existing simulation rules and costs remain in effect.
+
 ## R28 Teach Free Build drags with visible controls
 
 First settlement keeps the normal toolbar, prices and icons visible. Only the outlined gameplay action and Skip are enabled. Roads and zones use the Free Build mouse handler, brush preview and actual endpoints. Hold the left button, drag and release inside the outline. Partial drags leave unfinished tiles marked. Overlap painted cells to finish a gap. A click or Enter cannot paint a road or zone. The clinic and inspection use a single target square.

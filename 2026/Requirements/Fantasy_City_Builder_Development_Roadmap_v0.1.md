@@ -310,3 +310,5 @@ R26 follows the owner playtest. Expand Alder Vale to 124 by 124 tiles per level.
 R27 tests the same opening with the normal treasury. Check that new players can reach every highlighted plot, visit occupied dwarf and elf settlements, return to the surface and continue for a month after saving. Retain the option to skip at any step. Show broken access on family sites and allow canopy development on existing trees while respecting root protection.
 
 R28 keeps normal controls visible through First settlement. Highlight and enable only the requested gameplay action. Roads and zones must use the Free Build left-button drag, preview and release. A click or Enter cannot fill a road or zone. Keep unfinished tiles highlighted and retain Skip.
+
+R29 integrates homes with each level. Set Mine entrances into the rock with lit arches and stone paths. Wrap Canopy galleries around living trunks and connect them with plank walks. Show actual occupied lots, traversable links and family landings in both First settlement and Free Build.
