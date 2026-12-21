@@ -322,3 +322,5 @@ R32 ships short English neural voice clips for all 26 tutorial steps and the pau
 R33 opens Alder Vale on Home. Offer Continue for the most recent verified town, guided and empty starts, six independent local save slots with backups, persistent display, sound, gameplay and key settings, and confirmed quit. Retain the original slot. Defer Steam Cloud integration.
 
 R34 follows the river curve with bridge-style stone retaining walls and coping along cleared residential and commercial landings. Preserve natural banks outside these sites and keep docks, boats and bridge openings clear.
+
+R35 staggers daytime visits between nearby homes along connected roads. Keep household shoppers and staff available, preserve evening market outings and return visitors home. Rotate the residents visible at their doorsteps.

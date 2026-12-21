@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R35 Give idle residents daytime visits along nearby streets
+
+Stagger neighbor visits between connected homes during daylight and rotate doorstep gatherings. Reserve household shoppers and staff. Use existing trip and save state. The 42-home morning test had 24 of 148 residents walking at 10:30.
+
 ## R34 Line developed riverbanks with stone retaining walls
 
 Homes and shops now get curved bridge masonry, a paved edge and coping where their private landings clear foliage. Other banks retain the natural treatment. No save format or simulation changes.
