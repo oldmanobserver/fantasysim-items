@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R3 Windows playtest readiness
+
+Unzip the entire Windows playtest and run Play.cmd. Saves and world packages use FO-LANDD, with fresh local storage in Meadow-v13. Pinned history and the source timeline now use verified staged writes and separate previous-good backups. Recovery reports when a backup was used. Forking and returning clear the temporary rewind point.
+
 ## R2 Extended seasonal balance
 
 Seasons now charges three crowns per outdoor field on adverse days. Underground farms already produce at full rate and are exempt. Four matched five-year live runs on seeds 46 and 91 compared autonomous villages with farm aid and automatic crews. No meals were missed, cash stayed at or above 19,946 and all 80 quarterly reload checks matched the following day. In the severe, frequent trial, 42 crew dispatches cost 2,520 crowns and prevented 5,304 crowns of household losses. Farm aid cost another 2,520 without changing missed meals in this well-supplied village. The previous large-city opening risk remains.
