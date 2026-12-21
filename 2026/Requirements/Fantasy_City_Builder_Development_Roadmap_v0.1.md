@@ -318,3 +318,5 @@ R30 shows real elven homes, walks and traffic above the surface town. Surface na
 R31 pulses the current tutorial target while keeping every label visible. Support steady outlines, optional Windows speech, original music, location ambience, audible tool feedback and silent play. Ensure gown hems cover the moving knee and boot tops throughout the walk cycle.
 
 R32 ships short English neural voice clips for all 26 tutorial steps and the paused reminder. Keep playback offline and leave quiet gaps between ambient events. Check pronunciation, music balance and hiss on speakers and headphones.
+
+R33 opens Alder Vale on Home. Offer Continue for the most recent verified town, guided and empty starts, six independent local save slots with backups, persistent display, sound, gameplay and key settings, and confirmed quit. Retain the original slot. Defer Steam Cloud integration.

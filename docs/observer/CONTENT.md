@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R33 Open Alder Vale on Home with local save slots and settings
+
+Home shows a preview village, Continue for the newest verified save, two new game choices and six local slots. Slot one keeps the original save. Confirm replacement and quit. Settings persist display, audio, gameplay and eight shortcut assignments. Steam Cloud remains deferred.
+
 ## R32 Bundle neural tutorial narration and remove ambient hiss
 
 Ship 27 offline English tutorial clips rendered with Kokoro v1.0 af_heart. Use scripts/Render-Voice.py for regeneration. Preserve F12 replay and cancellation. Remove continuous filtered noise from town, forest and mine loops while retaining individual events and the original music.
