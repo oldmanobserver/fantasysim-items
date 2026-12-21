@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R17 Expedition heir and revival deadline
+
+C > Expedition > Name heir home identifies a resident before sponsorship. Pay 60 crowns initially and 20 on repeat. Return the relic for eight research. Revival requires a recovered body and eight essence before the third day expires. Probate transfers the purse once to the chosen household or guild fallback. See The-Breach.md.
+
 ## R16 Gate recovery and emergency lift reserve
 
 Managed freight lifts charge five crowns to start and hold five mana for a safe descent separate from ten drive mana. After an outage check L > Utilities for the landing and rearm status. A closed market can be bypassed or repaired and allowed to pack down.
