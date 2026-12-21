@@ -1,5 +1,9 @@
 # Fantasy Observer | Content contract
 
+## R32 Bundle neural tutorial narration and remove ambient hiss
+
+Ship 27 offline English tutorial clips rendered with Kokoro v1.0 af_heart. Use scripts/Render-Voice.py for regeneration. Preserve F12 replay and cancellation. Remove continuous filtered noise from town, forest and mine loops while retaining individual events and the original music.
+
 ## R31 Pulse lesson targets, narrate steps and score the town
 
 Tutorial controls and remaining tiles pulse while paused. Backtick toggles steady outlines. F11 cycles audio levels and F12 toggles Windows tutorial narration. An original instrumental loop accompanies forest, town and mine ambience. Selection and placement have distinct sounds. Covered knees stay inside gowns with tucked boots and a shorter lift.

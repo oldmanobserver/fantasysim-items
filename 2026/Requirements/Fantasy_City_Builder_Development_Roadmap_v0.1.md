@@ -316,3 +316,5 @@ R29 integrates homes with each level. Set Mine entrances into the rock with lit 
 R30 shows real elven homes, walks and traffic above the surface town. Surface navigation reaches the galleries with Inspect and mouse wheel zoom. Keep Canopy for elevated editing. Mark dwarf entrances with illuminated stone portals and working locations for lifts. Inspect opens the corresponding underground shaft.
 
 R31 pulses the current tutorial target while keeping every label visible. Support steady outlines, optional Windows speech, original music, location ambience, audible tool feedback and silent play. Ensure gown hems cover the moving knee and boot tops throughout the walk cycle.
+
+R32 ships short English neural voice clips for all 26 tutorial steps and the paused reminder. Keep playback offline and leave quiet gaps between ambient events. Check pronunciation, music balance and hiss on speakers and headphones.
