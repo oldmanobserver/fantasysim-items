@@ -112,3 +112,10 @@ Return a zip file of just the updated files.
 Here are a few things I want.
 
 1) When I build across the river, they just seem to take over and build over the river.  I'd rather the land take advantage of the river.  Like the plots that are on the river should have a nice plots with maybe a dock and small boat or somnething.  I do like the bridges that get created with roads.  Those are great!
+
+2) When starting a new game we need a tutorial.   So, you have an empty map and the game should tell you to do a with only that option available and clear highlights.  This should take the user though all of the basic steps to understand the game and major goals.   I'm pretty sure simcity and city skyline have those as well so use those as examples.
+
+3) Maps are still too small.  Can we start with larger?  Again see SimCity and City Skyline as examples.
+
+4) I don't understand how to do underground and above ground stuff?  I wonder if those should just be part of the simulation?  I.E.  if the zoning has drawves then they naturally dig underground and you can just see what they have done.  Same with Elfs, they build/plant trees and build up the trees.   
+
